@@ -1,0 +1,22 @@
+settings set auto-confirm true
+settings set target.disable-aslr false
+breakpoint set --name main --shlib Typora
+run
+breakpoint disable 1
+expression -l objective-c++ -- @import Foundation;
+expression -l objective-c++ -- id $manager = (id)[(id)NSClassFromString(@"LicenseManager") alloc];
+expression -l objective-c++ -- NSData *$data = [NSData dataWithContentsOfFile:@"/Users/hongyubin/IdeaProjects/leetcode/typora-lab/signed-payload.json"];
+expression -l objective-c++ -- NSMutableDictionary *$payload = (NSMutableDictionary *)[NSJSONSerialization JSONObjectWithData:$data options:NSJSONReadingMutableContainers error:nullptr];
+expression -l objective-c++ -- (BOOL)[$manager verifySig:$payload]
+expression -l objective-c++ -- (BOOL)[$manager quickValidateLicense:[$payload objectForKey:@"license"]]
+expression -O -l objective-c++ -- (id)[$manager genCheckSum:[(NSString *)[$payload objectForKey:@"license"] stringByReplacingOccurrencesOfString:@"-" withString:@""]]
+expression -l objective-c++ -- (BOOL)[$manager quickValidateLicense:@"36LVJH-57YAAS-93D88F-5Z6WLL"]
+expression -l objective-c++ -- @import ObjectiveC;
+expression -l objective-c++ -- (void)method_setImplementation(class_getInstanceMethod(NSClassFromString(@"LicenseManager"), sel_registerName("recordFilePathNew")), imp_implementationWithBlock(^id(id obj) { return @"/Users/hongyubin/IdeaProjects/leetcode/typora-lab/runtime/license-new.bin"; }));
+expression -l objective-c++ -- (void)method_setImplementation(class_getInstanceMethod(NSClassFromString(@"LicenseManager"), sel_registerName("recordFilePathOld")), imp_implementationWithBlock(^id(id obj) { return @"/Users/hongyubin/IdeaProjects/leetcode/typora-lab/runtime/license-old.bin"; }));
+expression -l objective-c++ -- [(NSObject *)$manager setValue:[NSMutableDictionary dictionary] forKey:@"licenseDict"];
+expression -l objective-c++ -- NSString *$json = [[NSString alloc] initWithData:$data encoding:NSUTF8StringEncoding];
+expression -l objective-c++ -- (void)[$manager offlineActivation:$json callback:^(BOOL ok, id err, id email, id license) { printf("OFFLINE_CALLBACK=%d\n", (int)ok); }];
+expression -l objective-c++ -- (BOOL)[$manager hasLicense]
+process kill
+quit

@@ -1,7 +1,5 @@
 package com.hyb.leetcode;
 
-import org.junit.Test;
-
 import java.util.Arrays;
 
 /**
@@ -45,7 +43,6 @@ public class CoinChange322 {
           coinChange(index-1,coins,left,needCount+k);
       }
     }
-    @Test
     public void test(){
         int[] coins ={1,2,5};
         int count = coinChange(coins,11);

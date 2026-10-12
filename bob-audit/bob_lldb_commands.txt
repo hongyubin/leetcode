@@ -1,0 +1,8 @@
+settings set target.process.thread.step-avoid-regexp ".*"
+command script import /Users/hongyubin/IdeaProjects/leetcode/bob-audit/bob_lldb_trace.py
+command script add -f bob_lldb_trace.install bob_install
+command script add -f bob_lldb_trace.run bob_run
+target create /tmp/bob-ctf-audit/Bob-audit.app/Contents/MacOS/Bob
+bob_install
+bob_run
+quit

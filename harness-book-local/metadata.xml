@@ -1,0 +1,9 @@
+<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="BookId">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <dc:identifier id="BookId">urn:isbn:978-7-115-70180-0</dc:identifier>
+    <dc:title>Harness工程实战：从零开始驾驭AI软件工程</dc:title>
+    <dc:creator>张建飞</dc:creator>
+    <dc:language>zh-CN</dc:language>
+    <dc:publisher>人民邮电出版社</dc:publisher>
+  </metadata>
+</package>

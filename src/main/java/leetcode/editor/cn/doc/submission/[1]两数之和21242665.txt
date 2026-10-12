@@ -1,0 +1,15 @@
+class Solution {
+   public int[] twoSum(int[] nums, int target) {
+        int count = 0;
+        while(count<nums.length){
+        for(int i=count+1;i<nums.length;i++){
+            if(target == nums[count] + nums[i])
+                return new int []{count,i};
+        }
+        count++;
+    }
+    return null;
+    }
+}
+//runtime:54 ms
+//memory:37.2 MB

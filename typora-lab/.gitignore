@@ -1,0 +1,13 @@
+Typora-Test.app/
+*.pem
+activation-token.txt
+signed-payload.json
+signature.bin
+signed-message.bin
+manifest.json
+*.log
+runtime/
+Typora-Install.app/
+backups/
+install-manifest.json
+dist/

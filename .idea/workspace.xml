@@ -1,10 +1,381 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="bc0ebbd8-9f2d-441c-a657-e4287cb5eaa6" name="Default Changelist" comment="" />
-    <ignored path="$PROJECT_DIR$/out/" />
-    <ignored path="$PROJECT_DIR$/target/" />
-    <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
+    <list default="true" id="bc0ebbd8-9f2d-441c-a657-e4287cb5eaa6" name="Default Changelist" comment="">
+      <change afterPath="$PROJECT_DIR$/.codex/config.toml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.epubit-screens/shot1-left.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.epubit-screens/shot1-right.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.epubit-screens/shot2-left.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.epubit-screens/shot2-right.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Harness工程实战：从零开始驾驭AI软件工程.epub" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bob-audit/2026-09-28_ctf-Bob-pro-trial-audit-report.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bob-audit/2026-09-28_reverse-Bob-report.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bob-audit/bob_lldb_commands.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bob-audit/bob_lldb_trace.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bob-audit/bob_lldb_verify.lldb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bob-audit/debug-entitlements.plist" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/epubit_harness_export.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/Harness工程实战.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/README.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/completeness-audit.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/00c9a6a1296b98123d35.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/06daccb690506ae4d76f.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/0a7bb375148e2cd3ea32.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/0b8ee4a2e643f8377532.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/0b9eec95815e8963ad29.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/0dd84dfc005d958472fb.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/10782194043ca8289c20.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/16641f24e6fca5630034.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/2140e87b80b47b1486f2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/2405c0007f390c926109.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/2b14cf6c1f117e2e8435.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/34cb9882aa8b54ed5027.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/36b401d588e87399ecf9.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/3cffe72d976b1444bf90.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/3d8f148ff8d434d90ccf.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/4a4055ff6bae66cabaab.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/55f7f73922840732ac14.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/56f0e9722f4b40fea56a.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/5871a78540fa0b04cdf4.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/5c6008a6ba91310e4d71.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/5e78bd664afad6b953b4.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/689bde0c3abe3237173f.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/6bb3c5e0503e56204c9d.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/766c5faa0a13a284f6fc.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/78ec5bd108f171df4b49.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/796250754b887c62c324.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/80f31885f066ed23474f.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/8acd000cdc94646a9046.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/aa42defbc450d5f464e5.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/ab33bd9639a3dd71bf10.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/ad65d39a26688d2ccb1c.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/ad820776295cb65ee8d9.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/bcc9386f495171ef9ea8.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/c9a3e30c820831e6c6a7.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/cc5f109a9be46d43c257.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/cd99265225d6a2157190.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/cfe3fc9fd7113c1e8c8a.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/dad60ed96fae21121e0e.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/e5e201ddb5baf0f3d49e.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/f1743779cbbfcf5aff15.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/f9cd14e580e1d9c37e26.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/images/fcd263ccbb6d17b2a741.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/metadata.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/asset_failures.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/ebookFolderTree.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/project.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0001-7d63e9b9-d8c7-4809-83b2-3a51c95c34a6.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0002-e1d253bf-ad43-4b26-a62e-812e7a74eceb.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0003-bb6a13d7-c137-440f-a5b7-d7c17ccb33da.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0004-fba1d0cc-b845-4c38-b23d-f0acbfcd9eb9.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0005-10b74609-5cea-4050-8b27-b3e65cefe9dc.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0006-924b87e4-3988-477a-ac0a-e39120f44ece.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0007-ef9f9260-75e7-469e-8cf8-971db7fd7800.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0008-1149d385-e44e-4a5f-86e0-f73ad2f4b1ff.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0009-29182227-f2fd-4474-baeb-2341988ccb09.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0010-da48c9e2-5401-4a7c-86b8-04eb9da71ffd.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0011-87590314-04d5-430b-b3c3-9cde2dd166f9.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0012-e81c47a3-7500-444c-ab08-55daeac5ea5c.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0013-090f9142-b9b6-438a-a2ed-494f2644403a.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0014-dc87ea5b-f883-4e8e-8a30-01f610805cc5.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0015-cf19a33b-668a-4d1e-9624-e1243a8cdbe2.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0016-0c8f5908-7326-4389-b837-f0e85234ab9c.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0017-a9efdbee-4c01-4510-88fd-8f14930b8cf1.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0018-84e5afc9-6848-4663-a8ff-5afe955236f4.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0019-5d76de39-f579-4910-aaff-1d9422177a7a.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0020-beb3015d-271a-4308-8855-1e10f4134f75.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0021-c7547de7-9044-4a8e-82f6-d0526dd1e029.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0022-adc9c864-4fe7-42ec-8e52-05cf1e590f8e.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0023-66126b3a-70a1-4c35-9a0c-9e402945f3f1.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0024-5d8c330c-e2fc-4a56-b0c6-d1147d51febf.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0025-83d049bf-bf7b-4ea0-b0a7-2fe4c7e5b198.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0026-456a5c10-ebf3-4514-aa02-0eb830a9d2f7.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0027-eb275cb3-df12-414c-ab26-9003c8188808.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0028-10eaa7e4-ab51-4e73-8de2-e8993c9a7e2b.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0029-e1c5b566-8c83-4c9d-af5a-17966ea21a67.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0030-63045363-7dce-4f6f-9e20-c79ffc39091d.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0031-526606b1-32a9-464d-99b6-5322de3eae6e.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0032-33b431b1-1d02-4bb8-ba82-3d364050c622.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0033-bb1a046e-19c1-4985-8888-323ae96609f4.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0034-915a90f2-0d9c-459b-a8ad-fae1922a4e8d.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0035-93975e95-f033-4759-ab66-83a340bc6007.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0036-0385efc8-5b26-4504-8724-887ce1fe47f7.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0037-72d8c2a8-a710-4609-9aad-22a888387498.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0038-71065ba2-878f-476a-8205-9c6045354800.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0039-762675a2-5714-46c9-a9a7-38aaf8184164.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0040-324676b6-ec71-4558-8cd1-ad04df90938a.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0041-a0a1b4a3-23f4-4e7e-ac9c-956c2602d692.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0042-75fe64fa-adf9-4994-9127-f1e5f5db8174.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0043-8f3e7d4c-568b-4f99-9759-89b2e8663c90.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0044-e5d432ea-5be8-49bd-b969-78726da3c810.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0045-fde90dc6-0474-4330-a913-3f783c019328.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0046-165b559e-e570-4b15-8129-e81c562f8390.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0047-69155492-3794-4d7b-8d6f-92b2bf4c04c1.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0048-66f7296a-8444-4118-ab26-c72d3ecf43d4.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0049-925224c2-e776-41e6-85c9-077c727cd1e0.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0050-1f736e0d-4f0a-4b79-8547-966a3585b570.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0051-ebf5d760-0bd1-4e32-a3e0-36c26e4e2446.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0052-ca6a0d65-5c3d-494d-b262-fe735241a520.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0053-b5b0ab5c-18ff-4ae3-859e-155c7ce46d76.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0054-0239fabf-002b-4938-89d0-8fa5bb9424a0.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0055-9ceb808d-c59e-4cdb-b964-1d8990f83154.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0056-d6387696-62ff-4b2b-b507-01e917ee7576.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0057-838ac2a5-a363-46a2-992f-e1caaff8e100.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0058-eb279add-bd71-433d-971c-169b1fe3bb4f.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0059-e98405a2-5860-42d9-b074-aaaf331e6d39.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0060-28ff5dba-cce7-48b9-9624-2e7fd6e91778.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0061-382836e5-5f00-44dd-a6c8-df0b6d04ac17.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0062-e7484074-3365-4b48-a4a4-24f515ed2139.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0063-b288bffa-6370-454d-b79b-cf4a0225bd69.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0064-7e32c5f0-7ee2-4f33-b199-c67b47940f29.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0065-52a5d39e-335f-4493-b6e3-9310d0615732.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0066-8f553437-16ae-4dc2-bf74-4ed2e6dedbae.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0067-bd22a77c-7f5b-47ab-ab1e-5bf06fffeed0.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0068-99b946ff-5224-441e-a36e-95a899e4ceb7.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0069-153b4c24-b6de-41a7-aee1-771dfebafa88.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0070-2ea119e7-8e38-4e06-9405-7d2c74bef3bc.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0071-e80d10fc-1bbe-42a8-bd47-a084f5a34cc2.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0072-0caed890-e049-4dd2-b470-f05664eb0aa0.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0073-a8b013fc-6b35-45a7-874b-d88895ab3cf5.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0074-53f0f501-c912-4021-b3fd-d3be7a1740e8.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0075-dc383cab-8d28-4f82-9064-43ccf818ca3c.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0076-72657b6a-f7f7-45b3-8866-8c04029623fd.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0077-2e961550-1625-4409-84a4-a5429b62ff72.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0078-5f1bc4d1-8b36-447e-a1c3-dff8430402eb.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0079-b9e8ad74-1377-405c-b923-787ffe837638.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0080-ec8c5863-346e-451d-a561-03302d101429.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0081-c098e2f9-0572-4374-aa58-a55ceaa0d674.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0082-99dbfca6-1cfc-48b5-9013-3229f7d03db4.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0083-dd626d40-c0ec-41f0-9672-a2288a3ac1b1.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0084-b27d8edb-d163-4a4e-9b97-ada1831758ed.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0085-837b55eb-5ceb-4ad3-8ae8-c7d94c1a6b9f.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0086-29d1fd4f-34bf-4a95-8717-0bb7f59cda44.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0087-e0f86602-62f8-4c6e-89a8-6a8e129ef734.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0088-07fbb391-b306-4553-a126-e12cb42b1f69.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0089-bb90ee57-a888-4048-ad5a-bf3b99664845.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0090-b453571a-e522-47b0-88ad-43b8f74d076d.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0091-2bf7b24f-7b75-4676-85b3-444d678bf79e.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0092-620c7625-aab7-4c51-a9e5-0c86ef5ce0d5.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0093-5c0d6b13-1de7-44bd-b429-3feb9115663b.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0094-6026843c-1366-4785-a7f8-17eee18bf9fd.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0095-7fc809eb-1603-42a3-adf0-d5d10dd20874.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0096-9ff1c57a-10c3-4c46-8722-1f805f875f19.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0097-8966c1b0-f65f-4019-88c0-d014d1a3e3cc.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0098-f5d36b71-5b9c-4655-8a41-e6172a72b3d8.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0099-7f306b0c-b71b-4c9a-9b73-99e79b78e3bd.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0100-56abbfe4-c803-41ad-98da-e586ffce31b7.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0101-dd8fa303-087f-4b0d-befb-aa56dbc90ffc.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0102-0c644bae-7224-4828-8d43-f5d7de68ad11.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0103-3e7a30d7-72d6-4e35-aeba-9fe3621fe85d.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0104-fe2980f3-ddf8-4983-9bc5-948cc54a9716.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0105-a98d2c5b-4639-4cfd-852e-b79eb37fc8e9.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0106-d032e674-7581-4a65-b1b4-1c6613ef8cc0.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0107-359513e0-fc05-4953-84e4-37fbf2cc2be1.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0108-4d3ceadc-6d0f-451f-88b8-1b68b59ebcc8.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0109-4e711251-863a-4d3b-a905-0dd0ee024cbf.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0110-998ab4db-f46a-4787-be0f-27060af269a1.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0111-098ec3d9-814d-435a-8e41-51ba7c4af548.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0112-ec694ec1-ac98-4322-acc1-fb8cfbf8d173.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0113-b0f136f8-d2fb-48ad-8441-d53823a35aa9.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0114-c90b60da-0fb8-4b4e-b9b7-017e4ad0f815.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0115-244646e4-1f06-48b4-9d53-6e73cdc68409.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0116-d27a2362-40cc-4a1a-9bbe-ad913e77c240.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0117-92ac433b-6486-4dc2-8441-545530bbd5f9.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0118-c82248c9-2200-4087-a6a8-a016d6722c38.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0119-5ed31b21-d8ce-4fbe-9bb7-dce352aeae11.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0120-0d7dab62-1a4a-4b2f-854f-25cc705dba63.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0121-ca8ad9aa-c6e1-4531-bdef-0f28a27566ac.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0122-c1901b59-6369-4d10-a456-eb7d0d2d2ddb.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0123-bb9e6e2e-4bd1-4bdb-9b0b-a2834f4461d4.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0124-20d7bc5f-c637-448f-8218-576b8844c479.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0125-935fd437-d6a0-481b-8377-bcfaf7ced71b.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0126-c3badedf-40ad-4334-9031-e95a21c2fc57.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0127-ccf2f290-5e6a-455b-bbc8-a59b3a4325bb.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0128-a033ea33-f208-432f-9da2-03a538dfb2b0.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0129-1e753ac9-3b5b-48b1-bea3-05698944437f.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0130-daa8ec53-7f52-4d9e-b203-e5d3ca470780.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0131-633ce8f0-8640-461c-8369-d0b527eff919.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0132-ea46941f-e56f-498b-ad55-02ac2b3ea38b.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0133-1881848d-dca5-4c24-858d-c3b937de6f82.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0134-42af8f43-324a-42cf-a6c6-e8fd11a75898.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0135-e2d3f41b-1cad-4c80-a621-6cee9f2519ca.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0136-e091bb7e-ec73-4661-893f-80f9740249d7.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0137-4c1e63c2-ec8f-49bc-b2b6-24cc0fdd2c31.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0138-e3171571-aa74-4568-87e0-67a72fb7cfa4.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0139-a3049425-ed41-46f6-b044-eb4537918246.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0140-9837d882-12d4-46e0-987b-a740589c27a0.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0141-fc0567d8-c0ab-45b2-9e6a-e6244f12f6d5.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0142-a279ae04-42a7-4b6a-8edc-db59e294a46e.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0143-8183c3d5-91aa-4c36-bd22-54b8a24e2589.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0144-7c0572e4-05c4-4fae-bdc1-de736b2a126b.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0145-bd105589-fffb-4ee2-a76f-3368b36a6100.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0146-24beac60-56a7-43fe-8cdd-21f70d6b3843.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0147-f3ebd73a-a625-496d-b63b-97f32ef2507f.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0148-06180fa5-033a-427e-aa69-e0a8c47543a5.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0149-e49e5d19-6cbf-48a5-bdc9-f060affe91ff.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0150-741f9893-5c7b-473a-913f-3ac5d5a5cf3d.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0151-ee9ada25-5353-4671-9710-ec6a0d4b0bc9.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0152-fc940566-a240-42ac-8f02-67ac571480c6.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0153-bff1933b-7fd2-438c-8cc8-491923ff5d6e.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0154-b1f31729-57fe-4b84-8c77-b5dfc51fd9d2.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0155-5f2643a8-9409-4964-b0d5-4b7713762522.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0156-121f741a-84f5-4321-95ec-6b39e326ed6f.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0157-42e2bbe3-7b62-4ae2-ab0f-22869e9a3c50.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0158-e8f4469e-afde-4e95-84ec-d39ebb21998d.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0159-0ab1c12e-d3db-4c5d-9258-059b0e4fdf8d.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0160-f74d492b-9024-4903-b182-8b92486f29b8.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0161-fc1a9f69-9832-49b3-9b61-97154b2934e1.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0162-7422f8bb-bbaf-45e7-ac83-c6b1db13ee72.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0163-9e27c137-466e-43bb-8bf5-8ecd13c4e959.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0164-9e4df911-d242-4cf6-ba3a-d11a7ac2b3bb.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0165-8d910764-ff96-48c5-a193-177b2c27b093.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0166-2f9120bd-c52f-4017-903d-261958a946ea.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0167-3e99e2a7-a59a-4a66-82e5-35fcb5f40220.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0168-ff83e01e-638a-4122-84cc-562462edb29c.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0169-2104fa36-84a5-4463-a43a-ee4f44588d70.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0170-a97a7ce8-12bb-439f-99d3-ad4ec4c88226.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0171-e2e944d2-aca9-46dd-9a65-a01104084def.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0172-0167aacc-e0d7-400e-a0c5-a46789a53597.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0173-7f699d1b-e539-480b-b13e-eca9af60017b.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0174-54514c91-aa78-4c93-a449-b66303b2ce76.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0175-18471d2e-98ab-43de-9c62-1c919b61aa33.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0176-da96ccdf-4cdb-4476-8d32-ca546501ec70.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0177-37da3c78-7b29-43fc-98aa-91eb42661129.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0178-dbead80e-3e0d-40b8-8cea-42382183a3c1.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0179-0e2d11ed-a003-4620-b809-33561745b098.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0180-0660c89b-883c-4113-ae67-f3c3579292ab.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0181-b2da5ea2-5283-47f7-8e7d-7ad679093af1.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0182-f74ae8b5-bc39-4f37-bfa0-166029675670.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0183-cbe12e49-6139-46e5-8587-f09db8d8e5cf.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0184-ffc05e7c-290e-4f44-b92c-22c0165c1eb9.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0185-3dad14ad-f025-40f5-a891-bb81c52ed5ff.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0186-b79a9b21-e66c-4511-9881-10fb283d16a0.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0187-a5d006cd-7df0-4324-af53-d2b85b5ad2eb.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0188-ac4df108-2a06-473b-864c-eef2b668253c.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0189-d0aa0973-8306-4d9b-9a94-08d6a8048ae5.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0190-f536b7e4-6113-4d7c-b27f-a65827352664.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0191-d9e6c75d-480e-46e2-9c9f-f50c85960808.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0192-9ebc3c64-997d-4059-adaa-25beac6a98a6.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0193-81ccd0de-b6c5-46fa-baa5-8c97b4ebf8ee.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0194-54aeb693-c25f-49ac-a6b8-31b1a35ad9f7.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0195-27e2373e-5576-4b3a-88c5-d781327eba2f.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0196-2dd9025a-aed6-489a-8366-d91e2bda333d.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0197-78cdfa24-3101-4975-92f3-8a2fdd8e6869.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0198-72fe9373-6e34-4026-9b00-340738e979f1.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0199-412f8ff6-566c-49b0-9b97-ea13a3105c96.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0200-be47b06d-b318-4158-b4e9-a88536082f2a.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0201-5fc2b3c7-bac1-4b22-a067-99f53134f36c.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0202-f57fc085-b185-48a5-87dc-ec1eebb92d01.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0203-9d277b0e-a8c0-4a1e-b52a-a163022d6629.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0204-4b31aba1-c0cc-451c-a676-04bd32fed465.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0205-44dfae1a-a6e2-4216-9a0a-3a90bdfc6cbe.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0206-ef3296e1-6db7-4aa8-815e-5cba9bf7757a.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0207-0ea65d3a-9d10-437d-a907-3f2d7b98dbda.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0208-5f5854dc-abba-4cef-a8c1-8a80c832b185.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0209-31f7a3b6-8218-4121-a9a7-c336155650fc.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0210-5b5424b4-d465-40dc-8711-be744022f012.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0211-16733021-ab21-4011-a3a1-32b22b868b4e.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0212-ef541a22-f94b-48a2-83bf-94f954c122ac.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0213-8036d05b-c75a-46c2-a149-e1280c87374e.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0214-ae9aac70-ac0b-4282-8fef-8b36ab8c1ed5.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0215-1420131c-45a1-4f2a-a772-44affce6a43e.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0216-c22118cc-2e63-4896-9615-7cc4a378f130.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/raw/sections/0217-d660a09c-d749-4e87-a817-51cfe246d9dd.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/harness-book-local/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hyb/algorithm/SkipList.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hyb/algorithm/search/Search.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/hyb/algorithm/sort/Sort.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/HanotaLcci.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/P11_ContainerWithMostWater.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/P128_LongestConsecutiveSequence.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/P141_LinkedListCycle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/P146_LruCache.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/P15_ThreeSum.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/P169_MajorityElement.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/P1728_CatAndMouseIi.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/P17_LetterCombinationsOfAPhoneNumber.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/P1_TwoSum.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/P206_ReverseLinkedList.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/P20_ValidParentheses.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/P22_GenerateParentheses.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/P283_MoveZeroes.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/P2_addTwoNumbers.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/P449_SerializeAndDeserializeBst.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/P462_MinimumMovesToEqualArrayElementsIi.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/P49_GroupAnagrams.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/P668_KthSmallestNumberInMultiplicationTable.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/P70_ClimbingStairs.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/P942_DiStringMatch.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/P944_DeleteColumnsToMakeSorted.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/P953_VerifyingAnAlienDictionary.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/PMST0406_SuccessorLcci.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/all.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/content/P11_ContainerWithMostWater.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/content/P128_LongestConsecutiveSequence.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/content/P141_LinkedListCycle.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/content/P146_LruCache.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/content/P155_MinStack.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/content/P15_ThreeSum.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/content/P169_MajorityElement.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/content/P1728_CatAndMouseIi.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/content/P17_LetterCombinationsOfAPhoneNumber.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/content/P1_TwoSum.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/content/P206_ReverseLinkedList.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/content/P20_ValidParentheses.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/content/P22_GenerateParentheses.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/content/P239_SlidingWindowMaximum.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/content/P283_MoveZeroes.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/content/P40_CombinationSumIi.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/content/P449_SerializeAndDeserializeBst.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/content/P462_MinimumMovesToEqualArrayElementsIi.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/content/P49_GroupAnagrams.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/content/P51_NQueens.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/content/P668_KthSmallestNumberInMultiplicationTable.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/content/P70_ClimbingStairs.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/content/P84_LargestRectangleInHistogram.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/content/P942_DiStringMatch.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/content/P944_DeleteColumnsToMakeSorted.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/content/P953_VerifyingAnAlienDictionary.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/content/P剑指 Offer II 114_Jf1JuT.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/content/P面试题 04.06_SuccessorLcci.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/content/P面试题 08.06_HanotaLcci.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/content/[2]两数相加.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/note/P206_ReverseLinkedList.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/note/P40_CombinationSumIi.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/note/[20]有效的括号.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/solution/70-pa-lou-ti-dong-tai-gui-hua-qing-xi-tu-ruwa.lcv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/solution/liang-shu-zhi-he-by-leetcode-solution.lcv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/solution/pa-lou-ti-by-leetcode-solution.lcv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/submission/[1]两数之和142317795.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/submission/[1]两数之和21242665.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/submission/[20]有效的括号312724533.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/leetcode/editor/cn/doc/translation.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/typora-lab/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/typora-lab/ACTIVATION.zh-CN.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/typora-lab/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/typora-lab/deploy_install.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/typora-lab/install-entitlements.plist" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/typora-lab/package_app.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/typora-lab/prepare.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/typora-lab/prepare_install.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/typora-lab/test-entitlements.plist" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/typora-lab/verify-runtime.lldb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/typora-license-analysis.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/typora-license-evidence.asm" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/leetcode/editor.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/leetcode/editor.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/leetCode.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyb/leetcode/CoinChange322.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/hyb/leetcode/CoinChange322.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/hyb/leetcode/LongestCommonPrefix14.java" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -13,18 +384,35 @@
   <component name="CodeInsightWorkspaceSettings">
     <option name="optimizeImportsOnTheFly" value="true" />
   </component>
-  <component name="FileEditorManager">
-    <leaf>
-      <file pinned="false" current-in-tab="true">
-        <entry file="file://$PROJECT_DIR$/pom.xml">
-          <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="300">
-              <caret line="12" column="42" lean-forward="true" selection-start-line="12" selection-start-column="42" selection-end-line="12" selection-end-column="42" />
-            </state>
-          </provider>
-        </entry>
-      </file>
-    </leaf>
+  <component name="CodeStyleSettingsInfer">
+    <option name="done" value="true" />
+  </component>
+  <component name="ComposerSettings">
+    <execution />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitSEFilterConfiguration">
+    <file-type-list>
+      <filtered-out-file-type name="LOCAL_BRANCH" />
+      <filtered-out-file-type name="REMOTE_BRANCH" />
+      <filtered-out-file-type name="TAG" />
+      <filtered-out-file-type name="COMMIT_BY_MESSAGE" />
+    </file-type-list>
+  </component>
+  <component name="GitToolBoxStore">
+    <option name="projectConfigVersion" value="5" />
+  </component>
+  <component name="GoLibraries">
+    <option name="indexEntireGoPath" value="true" />
   </component>
   <component name="IdeDocumentHistory">
     <option name="CHANGED_PATHS">
@@ -33,23 +421,36 @@
       </list>
     </option>
   </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
   <component name="MavenImportPreferences">
     <option name="generalSettings">
       <MavenGeneralSettings>
-        <option name="mavenHome" value="G:/apache-maven-3.6.0" />
+        <option name="customMavenHome" value="/usr/local/apache-maven-3.8.1" />
+        <option name="localRepository" value="/usr/local/apache-maven-3.8.1/repo" />
+        <option name="mavenHomeTypeForPersistence" value="CUSTOM" />
+        <option name="userSettingsFile" value="/usr/local/apache-maven-3.8.1/settings.xml" />
       </MavenGeneralSettings>
     </option>
-    <option name="importingSettings">
-      <MavenImportingSettings>
-        <option name="importAutomatically" value="true" />
-      </MavenImportingSettings>
-    </option>
   </component>
+  <component name="PhpWorkspaceProjectConfiguration" interpreter_name="/opt/homebrew/Cellar/php/8.1.12/bin/php" />
+  <component name="ProjectCodeStyleSettingsMigration">
+    <option name="version" value="2" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 0
+}</component>
   <component name="ProjectFrameBounds" extendedState="6">
     <option name="x" value="471" />
     <option name="y" value="82" />
     <option name="width" value="1400" />
     <option name="height" value="1000" />
+  </component>
+  <component name="ProjectId" id="1zMeTY3AYJj84DmWpS0KRe6fvor" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
   </component>
   <component name="ProjectView">
     <navigator proportions="" version="1">
@@ -71,26 +472,149 @@
       <pane id="Scope" />
     </panes>
   </component>
-  <component name="PropertiesComponent">
-    <property name="WebServerToolWindowFactoryState" value="false" />
-    <property name="aspect.path.notification.shown" value="true" />
-    <property name="last_opened_file_path" value="$PROJECT_DIR$/.." />
-    <property name="nodejs_interpreter_path.stuck_in_default_project" value="undefined stuck path" />
-    <property name="nodejs_npm_path_reset_for_default_project" value="true" />
-    <property name="settings.editor.selected.configurable" value="MavenSettings" />
+  <component name="ProjectViewState">
+    <option name="autoscrollFromSource" value="true" />
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
   </component>
-  <component name="RunDashboard">
-    <option name="ruleStates">
-      <list>
-        <RuleState>
-          <option name="name" value="ConfigurationTypeDashboardGroupingRule" />
-        </RuleState>
-        <RuleState>
-          <option name="name" value="StatusDashboardGroupingRule" />
-        </RuleState>
-      </list>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.HanotaLcci.executor": "Run",
+    "Application.P1_TwoSum.executor": "Debug",
+    "Application.P49_GroupAnagrams.executor": "Debug",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.go.formatter.settings.were.checked": "true",
+    "RunOnceActivity.go.migrated.go.modules.settings": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "go.import.settings.migrated": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/hongyubin/IdeaProjects/leetcode",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.27011493",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/bob-audit" />
+    </key>
+  </component>
+  <component name="RunAnythingCache">
+    <option name="myCommands">
+      <command value="open szy-hms" />
+      <command value="open yunb-note" />
+      <command value="open AMS" />
+      <command value="open JavaTest" />
+      <command value="open szy-im-server" />
+      <command value="open test-config-repository" />
     </option>
   </component>
+  <component name="RunManager" selected="Application.P49_GroupAnagrams">
+    <configuration name="HanotaLcci" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="leetcode.editor.cn.HanotaLcci" />
+      <module name="leetCode" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="leetcode.editor.cn.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="P1_TwoSum" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="leetcode.editor.cn.P1_TwoSum" />
+      <module name="leetCode" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="leetcode.editor.cn.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="P49_GroupAnagrams" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="leetcode.editor.cn.P49_GroupAnagrams" />
+      <module name="leetCode" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="leetcode.editor.cn.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Search" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.hyb.algorithm.search.Search" />
+      <module name="leetcode" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.hyb.algorithm.search.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Sort" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.hyb.algorithm.sort.Sort" />
+      <module name="leetcode" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.hyb.algorithm.sort.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="leetcode" />
+      <option name="filePath" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Sort" />
+        <item itemvalue="Application.Search" />
+        <item itemvalue="Application.P49_GroupAnagrams" />
+        <item itemvalue="Application.P1_TwoSum" />
+        <item itemvalue="Application.HanotaLcci" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-34e2839f716b-intellij.indexing.shared.core-IU-262.9437.185" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.9437.185" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="SvnConfiguration">
     <configuration>C:\Users\think\AppData\Roaming\Subversion</configuration>
   </component>
@@ -102,6 +626,120 @@
       <option name="presentableId" value="Default" />
       <updated>1583642898434</updated>
       <workItem from="1583642903089" duration="1400000" />
+      <workItem from="1633962394840" duration="1227000" />
+      <workItem from="1640005984500" duration="106000" />
+      <workItem from="1640006108002" duration="47000" />
+      <workItem from="1642240517757" duration="804000" />
+      <workItem from="1642382826298" duration="615000" />
+      <workItem from="1644911878998" duration="977000" />
+      <workItem from="1647676065255" duration="1488000" />
+      <workItem from="1647870428898" duration="2600000" />
+      <workItem from="1647910848961" duration="393000" />
+      <workItem from="1647955840683" duration="5445000" />
+      <workItem from="1648694118270" duration="1199000" />
+      <workItem from="1651547578440" duration="3680000" />
+      <workItem from="1651757554076" duration="3359000" />
+      <workItem from="1651798633014" duration="2046000" />
+      <workItem from="1651840663895" duration="2288000" />
+      <workItem from="1651884835949" duration="291000" />
+      <workItem from="1651902191593" duration="636000" />
+      <workItem from="1652016550208" duration="631000" />
+      <workItem from="1652062337803" duration="766000" />
+      <workItem from="1652063307545" duration="54000" />
+      <workItem from="1652063371355" duration="203000" />
+      <workItem from="1652063670020" duration="16000" />
+      <workItem from="1652063700994" duration="3458000" />
+      <workItem from="1652072822321" duration="378000" />
+      <workItem from="1652073413673" duration="5585000" />
+      <workItem from="1652093911711" duration="2000" />
+      <workItem from="1652093924984" duration="4005000" />
+      <workItem from="1652103456024" duration="1996000" />
+      <workItem from="1652107173067" duration="1526000" />
+      <workItem from="1652144911042" duration="597000" />
+      <workItem from="1652146180992" duration="37000" />
+      <workItem from="1652146222036" duration="2829000" />
+      <workItem from="1652231728094" duration="4000" />
+      <workItem from="1652231749030" duration="3636000" />
+      <workItem from="1652237993023" duration="9000" />
+      <workItem from="1652238221506" duration="11608000" />
+      <workItem from="1652280790910" duration="1363000" />
+      <workItem from="1652323426483" duration="60000" />
+      <workItem from="1652323495615" duration="2580000" />
+      <workItem from="1652363439075" duration="3652000" />
+      <workItem from="1652405337051" duration="631000" />
+      <workItem from="1652662640689" duration="9000" />
+      <workItem from="1652668093143" duration="2268000" />
+      <workItem from="1652778858686" duration="2663000" />
+      <workItem from="1652796742904" duration="35000" />
+      <workItem from="1652859233936" duration="460000" />
+      <workItem from="1652859810069" duration="1829000" />
+      <workItem from="1652874625867" duration="1242000" />
+      <workItem from="1652947468261" duration="3032000" />
+      <workItem from="1653008644377" duration="21000" />
+      <workItem from="1653008837185" duration="1133000" />
+      <workItem from="1653113215474" duration="175000" />
+      <workItem from="1653269397232" duration="3302000" />
+      <workItem from="1653314461196" duration="815000" />
+      <workItem from="1653361844179" duration="70000" />
+      <workItem from="1653362071236" duration="608000" />
+      <workItem from="1653402934907" duration="1886000" />
+      <workItem from="1653441771683" duration="694000" />
+      <workItem from="1653558790932" duration="1408000" />
+      <workItem from="1653615786498" duration="1707000" />
+      <workItem from="1653812352629" duration="1223000" />
+      <workItem from="1653968015950" duration="414000" />
+      <workItem from="1653968437801" duration="9897000" />
+      <workItem from="1654066891685" duration="425000" />
+      <workItem from="1654071911936" duration="250000" />
+      <workItem from="1655175958339" duration="2918000" />
+      <workItem from="1658455500226" duration="539000" />
+      <workItem from="1668146893634" duration="767000" />
+      <workItem from="1685781796643" duration="377000" />
+      <workItem from="1687761274776" duration="716000" />
+      <workItem from="1687833851884" duration="3084000" />
+      <workItem from="1690007791575" duration="6557000" />
+      <workItem from="1690097545865" duration="599000" />
+      <workItem from="1690164417148" duration="4885000" />
+      <workItem from="1690183818509" duration="7716000" />
+      <workItem from="1690254847412" duration="1932000" />
+      <workItem from="1690274459157" duration="1195000" />
+      <workItem from="1690333871249" duration="193000" />
+      <workItem from="1690350702724" duration="922000" />
+      <workItem from="1690531189240" duration="2800000" />
+      <workItem from="1697590857427" duration="2962000" />
+      <workItem from="1706078430434" duration="27000" />
+      <workItem from="1706078463714" duration="71000" />
+      <workItem from="1708765242472" duration="861000" />
+      <workItem from="1708822774005" duration="6000" />
+      <workItem from="1708822854613" duration="52000" />
+      <workItem from="1708822911734" duration="8000" />
+      <workItem from="1708823274466" duration="602000" />
+      <workItem from="1708907758251" duration="761000" />
+      <workItem from="1708995543108" duration="21000" />
+      <workItem from="1709280551607" duration="1971000" />
+      <workItem from="1709711835935" duration="2850000" />
+      <workItem from="1709772880811" duration="3854000" />
+      <workItem from="1721377521688" duration="619000" />
+      <workItem from="1722331099766" duration="1746000" />
+      <workItem from="1728628510807" duration="169000" />
+      <workItem from="1739240448876" duration="304000" />
+      <workItem from="1739500832722" duration="1204000" />
+      <workItem from="1747190482279" duration="2029000" />
+      <workItem from="1747203416812" duration="166000" />
+      <workItem from="1747203597774" duration="1287000" />
+      <workItem from="1747273579867" duration="599000" />
+      <workItem from="1747317982861" duration="6755000" />
+      <workItem from="1747790621976" duration="4183000" />
+      <workItem from="1748049990094" duration="463000" />
+      <workItem from="1748593589709" duration="3210000" />
+      <workItem from="1748913343672" duration="599000" />
+      <workItem from="1748998918310" duration="596000" />
+      <workItem from="1752543120200" duration="1985000" />
+      <workItem from="1753061266329" duration="3644000" />
+      <workItem from="1786420063307" duration="13111000" />
+      <workItem from="1786670485670" duration="5019000" />
+      <workItem from="1787121579969" duration="1308000" />
+      <workItem from="1787122930780" duration="8733000" />
     </task>
     <servers />
   </component>
@@ -143,7 +781,39 @@
     </layout>
   </component>
   <component name="TypeScriptGeneratedFilesManager">
-    <option name="version" value="1" />
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
+  </component>
+  <component name="VgoProject">
+    <integration-enabled>false</integration-enabled>
+    <settings-migrated>true</settings-migrated>
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/leetcode/editor/cn/P17_LetterCombinationsOfAPhoneNumber.java</url>
+          <line>56</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/leetcode/editor/cn/P17_LetterCombinationsOfAPhoneNumber.java</url>
+          <line>76</line>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/com/hyb/algorithm/sort/Sort.java</url>
+          <line>137</line>
+          <option name="timeStamp" value="12" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
   </component>
   <component name="editorHistoryManager">
     <entry file="file://$PROJECT_DIR$/pom.xml">

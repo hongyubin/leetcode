@@ -1,0 +1,27 @@
+class Solution {
+
+    public boolean isValid(String s) {
+    	Map<Character,Character>  characterMap = new HashMap<Character,Character>(){{
+			put(')', '(');
+			put(']', '[');
+			put('}', '{');
+		}};
+		char[] chars = s.toCharArray();
+		Deque<Character> stack = new LinkedList();
+		for (Character c : chars) {
+			
+			if(characterMap.containsKey(c)
+					&&!stack.isEmpty()
+					&&stack.peek().equals(characterMap.get(c))){
+				stack.pop();
+				continue;
+			}
+			stack.push(c);
+		}
+
+		return stack.isEmpty();
+    }
+}
+
+//runtime:2 ms
+//memory:39.8 MB

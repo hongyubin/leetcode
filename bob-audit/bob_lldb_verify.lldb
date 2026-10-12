@@ -1,0 +1,16 @@
+target create /tmp/bob-ctf-audit/Bob-audit.app/Contents/MacOS/Bob
+breakpoint set --shlib Bob --address 0x10006520c
+breakpoint set --shlib Bob --address 0x1000649b0
+process launch --no-stdio
+frame info
+register read x0 x20 x21
+memory read -f x -s 8 -c 1 `$x0+0x10`
+process continue
+frame info
+register read x20 x21
+memory read -f x -s 1 -c 1 `$x20+0x10`
+memory read -f x -s 1 -c 1 `$x20+0x11`
+memory read -f x -s 8 -c 1 `$x20+0x18`
+memory read -f x -s 1 -c 1 `$x21+0x30`
+process detach
+quit

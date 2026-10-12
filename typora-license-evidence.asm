@@ -1,0 +1,4604 @@
++[Crypto rawHash:]:
+0000000100020478	stp	x22, x21, [sp, #-0x30]!
+000000010002047c	stp	x20, x19, [sp, #0x10]
+0000000100020480	stp	x29, x30, [sp, #0x20]
+0000000100020484	add	x29, sp, #0x20
+0000000100020488	mov	x19, x2
+000000010002048c	adrp	x8, 212 ; 0x1000f4000
+0000000100020490	ldr	x20, [x8, #0x438] ; Objc class ref: _OBJC_CLASS_$_NSMutableData
+0000000100020494	mov	x0, x2
+0000000100020498	bl	0x1000885e4 ; symbol stub for: _objc_retain
+000000010002049c	mov	x0, x20
+00000001000204a0	mov	w2, #0x20
+00000001000204a4	bl	"_objc_msgSend$dataWithLength:"
+00000001000204a8	mov	x29, x29
+00000001000204ac	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000204b0	mov	x20, x0
+00000001000204b4	mov	x0, x19
+00000001000204b8	mov	w2, #0x4
+00000001000204bc	bl	"_objc_msgSend$dataUsingEncoding:"
+00000001000204c0	mov	x29, x29
+00000001000204c4	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000204c8	mov	x21, x0
+00000001000204cc	mov	x0, x19
+00000001000204d0	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000204d4	mov	x0, x21
+00000001000204d8	bl	0x1000885f0 ; symbol stub for: _objc_retainAutorelease
+00000001000204dc	bl	_objc_msgSend$bytes
+00000001000204e0	mov	x19, x0
+00000001000204e4	mov	x0, x21
+00000001000204e8	bl	_objc_msgSend$length
+00000001000204ec	mov	x22, x0
+00000001000204f0	mov	x0, x20
+00000001000204f4	bl	0x1000885f0 ; symbol stub for: _objc_retainAutorelease
+00000001000204f8	bl	_objc_msgSend$mutableBytes
+00000001000204fc	mov	x2, x0
+0000000100020500	mov	x0, x19
+0000000100020504	mov	x1, x22
+0000000100020508	bl	0x100087edc ; symbol stub for: _CC_SHA256
+000000010002050c	mov	x0, x21
+0000000100020510	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100020514	mov	x0, x20
+0000000100020518	ldp	x29, x30, [sp, #0x20]
+000000010002051c	ldp	x20, x19, [sp, #0x10]
+0000000100020520	ldp	x22, x21, [sp], #0x30
+0000000100020524	b	0x100088500 ; symbol stub for: _objc_autoreleaseReturnValue
+
++[Crypto hash:]:
+0000000100020528	stp	x22, x21, [sp, #-0x30]!
+000000010002052c	stp	x20, x19, [sp, #0x10]
+0000000100020530	stp	x29, x30, [sp, #0x20]
+0000000100020534	add	x29, sp, #0x20
+0000000100020538	bl	"_objc_msgSend$rawHash:"
+000000010002053c	mov	x29, x29
+0000000100020540	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100020544	mov	x19, x0
+0000000100020548	mov	w2, #0x20
+000000010002054c	bl	"_objc_msgSend$base64EncodedStringWithOptions:"
+0000000100020550	mov	x29, x29
+0000000100020554	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100020558	mov	x20, x0
+000000010002055c	mov	w2, #0xa
+0000000100020560	bl	"_objc_msgSend$substringToIndex:"
+0000000100020564	mov	x29, x29
+0000000100020568	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+000000010002056c	mov	x21, x0
+0000000100020570	mov	x0, x20
+0000000100020574	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100020578	mov	x0, x19
+000000010002057c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100020580	mov	x0, x21
+0000000100020584	ldp	x29, x30, [sp, #0x20]
+0000000100020588	ldp	x20, x19, [sp, #0x10]
+000000010002058c	ldp	x22, x21, [sp], #0x30
+0000000100020590	b	0x100088500 ; symbol stub for: _objc_autoreleaseReturnValue
+
++[Crypto verify:with:]:
+0000000100020594	sub	sp, sp, #0x90
+0000000100020598	stp	x24, x23, [sp, #0x50]
+000000010002059c	stp	x22, x21, [sp, #0x60]
+00000001000205a0	stp	x20, x19, [sp, #0x70]
+00000001000205a4	stp	x29, x30, [sp, #0x80]
+00000001000205a8	add	x29, sp, #0x80
+00000001000205ac	mov	x20, x3
+00000001000205b0	mov	x19, x2
+00000001000205b4	mov	x0, x2
+00000001000205b8	bl	0x1000885e4 ; symbol stub for: _objc_retain
+00000001000205bc	mov	x0, x20
+00000001000205c0	bl	0x1000885e4 ; symbol stub for: _objc_retain
+00000001000205c4	mov	w23, #0x0
+00000001000205c8	cbz	x19, 0x100020758
+00000001000205cc	cbz	x20, 0x100020758
+00000001000205d0	mov	x0, x19
+00000001000205d4	bl	_objc_msgSend$length
+00000001000205d8	cbz	x0, 0x100020688
+00000001000205dc	mov	x0, x20
+00000001000205e0	bl	_objc_msgSend$length
+00000001000205e4	cbz	x0, 0x100020688
+00000001000205e8	str	xzr, [sp]
+00000001000205ec	adrp	x8, 212 ; 0x1000f4000
+00000001000205f0	ldr	x0, [x8, #0x1e8] ; Objc class ref: _OBJC_CLASS_$_NSData
+00000001000205f4	bl	0x1000884dc ; symbol stub for: _objc_alloc
+00000001000205f8	mov	x2, x20
+00000001000205fc	mov	x3, #0x0
+0000000100020600	bl	"_objc_msgSend$initWithBase64EncodedString:options:"
+0000000100020604	mov	x21, x0
+0000000100020608	adrp	x0, 178 ; 0x1000d2000
+000000010002060c	add	x0, x0, #0xbb8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100020610	mov	w2, #0x4
+0000000100020614	bl	"_objc_msgSend$dataUsingEncoding:"
+0000000100020618	mov	w9, #0x2
+000000010002061c	mov	w8, #0xa
+0000000100020620	stp	w8, w9, [x29, #-0x38]
+0000000100020624	str	xzr, [sp, #0x40]
+0000000100020628	movi.2d	v0, #0000000000000000
+000000010002062c	stp	q0, q0, [sp, #0x20]
+0000000100020630	str	q0, [sp, #0x10]
+0000000100020634	str	xzr, [sp, #0x8]
+0000000100020638	sub	x2, x29, #0x38
+000000010002063c	sub	x3, x29, #0x34
+0000000100020640	add	x5, sp, #0x10
+0000000100020644	add	x7, sp, #0x8
+0000000100020648	mov	x1, #0x0
+000000010002064c	mov	w4, #0x0
+0000000100020650	mov	x6, #0x0
+0000000100020654	bl	0x1000881d0 ; symbol stub for: _SecItemImport
+0000000100020658	cbz	w0, 0x100020690
+000000010002065c	adrp	x8, 172 ; 0x1000cc000
+0000000100020660	ldr	x8, [x8, #0x348] ; literal pool symbol address: _kCFErrorDomainOSStatus
+0000000100020664	ldr	x1, [x8]
+0000000100020668	sxtw	x2, w0
+000000010002066c	mov	x0, #0x0
+0000000100020670	mov	x3, #0x0
+0000000100020674	bl	0x100087f18 ; symbol stub for: _CFErrorCreate
+0000000100020678	str	x0, [sp]
+000000010002067c	cbz	x0, 0x1000206a4
+0000000100020680	mov	w23, #0x0
+0000000100020684	b	0x100020740
+0000000100020688	mov	w23, #0x0
+000000010002068c	b	0x100020758
+0000000100020690	ldr	x0, [sp, #0x8]
+0000000100020694	cbz	x0, 0x1000206a4
+0000000100020698	mov	x1, #0x0
+000000010002069c	bl	0x100087ef4 ; symbol stub for: _CFArrayGetValueAtIndex
+00000001000206a0	bl	0x100087f30 ; symbol stub for: _CFRetain
+00000001000206a4	mov	x2, sp
+00000001000206a8	mov	x1, x21
+00000001000206ac	bl	0x1000881f4 ; symbol stub for: _SecVerifyTransformCreate
+00000001000206b0	mov	x22, x0
+00000001000206b4	ldr	x8, [sp]
+00000001000206b8	cbnz	x8, 0x100020730
+00000001000206bc	mov	x0, x19
+00000001000206c0	mov	w2, #0x4
+00000001000206c4	bl	"_objc_msgSend$dataUsingEncoding:"
+00000001000206c8	mov	x2, x0
+00000001000206cc	adrp	x8, 172 ; 0x1000cc000
+00000001000206d0	ldr	x8, [x8, #0x18] ; literal pool symbol address: _kSecTransformInputAttributeName
+00000001000206d4	ldr	x1, [x8]
+00000001000206d8	mov	x3, sp
+00000001000206dc	mov	x0, x22
+00000001000206e0	bl	0x1000881e8 ; symbol stub for: _SecTransformSetAttribute
+00000001000206e4	adrp	x8, 172 ; 0x1000cc000
+00000001000206e8	ldr	x8, [x8, #0x10] ; literal pool symbol address: _kSecDigestTypeAttribute
+00000001000206ec	ldr	x1, [x8]
+00000001000206f0	adrp	x8, 172 ; 0x1000cc000
+00000001000206f4	ldr	x8, [x8, #0x8] ; literal pool symbol address: _kSecDigestSHA2
+00000001000206f8	ldr	x2, [x8]
+00000001000206fc	mov	x3, sp
+0000000100020700	mov	x0, x22
+0000000100020704	bl	0x1000881e8 ; symbol stub for: _SecTransformSetAttribute
+0000000100020708	adrp	x8, 172 ; 0x1000cc000
+000000010002070c	ldr	x8, [x8] ; literal pool symbol address: _kSecDigestLengthAttribute
+0000000100020710	ldr	x1, [x8]
+0000000100020714	adrp	x2, 192 ; 0x1000e0000
+0000000100020718	add	x2, x2, #0x1a8
+000000010002071c	mov	x3, sp
+0000000100020720	mov	x0, x22
+0000000100020724	bl	0x1000881e8 ; symbol stub for: _SecTransformSetAttribute
+0000000100020728	ldr	x8, [sp]
+000000010002072c	cbz	x8, 0x100020784
+0000000100020730	mov	w23, #0x0
+0000000100020734	cbz	x22, 0x100020740
+0000000100020738	mov	x0, x22
+000000010002073c	bl	0x100087f24 ; symbol stub for: _CFRelease
+0000000100020740	ldr	x0, [sp]
+0000000100020744	cbz	x0, 0x100020750
+0000000100020748	bl	0x100087f6c ; symbol stub for: _CFShow
+000000010002074c	str	xzr, [sp]
+0000000100020750	mov	x0, x21
+0000000100020754	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100020758	mov	x0, x20
+000000010002075c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100020760	mov	x0, x19
+0000000100020764	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100020768	mov	x0, x23
+000000010002076c	ldp	x29, x30, [sp, #0x80]
+0000000100020770	ldp	x20, x19, [sp, #0x70]
+0000000100020774	ldp	x22, x21, [sp, #0x60]
+0000000100020778	ldp	x24, x23, [sp, #0x50]
+000000010002077c	add	sp, sp, #0x90
+0000000100020780	ret
+0000000100020784	mov	x1, sp
+0000000100020788	mov	x0, x22
+000000010002078c	bl	0x1000881dc ; symbol stub for: _SecTransformExecute
+0000000100020790	bl	_objc_msgSend$boolValue
+0000000100020794	mov	x23, x0
+0000000100020798	cbnz	x22, 0x100020738
+000000010002079c	b	0x100020740
+
++[Crypto encryptAES:]:
+00000001000207a0	sub	sp, sp, #0x80
+00000001000207a4	stp	x28, x27, [sp, #0x20]
+00000001000207a8	stp	x26, x25, [sp, #0x30]
+00000001000207ac	stp	x24, x23, [sp, #0x40]
+00000001000207b0	stp	x22, x21, [sp, #0x50]
+00000001000207b4	stp	x20, x19, [sp, #0x60]
+00000001000207b8	stp	x29, x30, [sp, #0x70]
+00000001000207bc	add	x29, sp, #0x70
+00000001000207c0	mov	x21, x2
+00000001000207c4	mov	x19, x0
+00000001000207c8	adrp	x8, 212 ; 0x1000f4000
+00000001000207cc	ldr	x20, [x8, #0x1d8] ; Objc class ref: LicenseManager
+00000001000207d0	mov	x0, x2
+00000001000207d4	bl	0x1000885e4 ; symbol stub for: _objc_retain
+00000001000207d8	mov	x0, x20
+00000001000207dc	bl	_objc_msgSend$rawMachineId
+00000001000207e0	mov	x29, x29
+00000001000207e4	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000207e8	mov	x20, x0
+00000001000207ec	adrp	x2, 178 ; 0x1000d2000
+00000001000207f0	add	x2, x2, #0xbd8 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000207f4	bl	"_objc_msgSend$stringByAppendingString:"
+00000001000207f8	mov	x29, x29
+00000001000207fc	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100020800	mov	x22, x0
+0000000100020804	mov	x0, x19
+0000000100020808	mov	x2, x22
+000000010002080c	bl	"_objc_msgSend$rawHash:"
+0000000100020810	mov	x29, x29
+0000000100020814	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100020818	mov	x19, x0
+000000010002081c	mov	x0, x22
+0000000100020820	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100020824	mov	x0, x20
+0000000100020828	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010002082c	adrp	x28, 212 ; 0x1000f4000
+0000000100020830	ldr	x20, [x28, #0x1e8] ; Objc class ref: _OBJC_CLASS_$_NSData
+0000000100020834	mov	x0, x19
+0000000100020838	bl	0x1000885f0 ; symbol stub for: _objc_retainAutorelease
+000000010002083c	bl	_objc_msgSend$bytes
+0000000100020840	mov	x2, x0
+0000000100020844	mov	x0, x20
+0000000100020848	mov	w3, #0x80
+000000010002084c	bl	"_objc_msgSend$dataWithBytes:length:"
+0000000100020850	mov	x29, x29
+0000000100020854	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100020858	mov	x20, x0
+000000010002085c	str	xzr, [sp, #0x18]
+0000000100020860	mov	x0, x21
+0000000100020864	bl	_objc_msgSend$length
+0000000100020868	add	x23, x0, #0x10
+000000010002086c	mov	x0, x23
+0000000100020870	bl	0x1000884a0 ; symbol stub for: _malloc
+0000000100020874	mov	x24, x0
+0000000100020878	ldr	x0, [x28, #0x1e8]
+000000010002087c	bl	0x1000884e8 ; symbol stub for: _objc_alloc_init
+0000000100020880	mov	x22, x0
+0000000100020884	mov	x0, x20
+0000000100020888	bl	0x1000885f0 ; symbol stub for: _objc_retainAutorelease
+000000010002088c	bl	_objc_msgSend$bytes
+0000000100020890	mov	x25, x0
+0000000100020894	mov	x0, x21
+0000000100020898	bl	0x1000885f0 ; symbol stub for: _objc_retainAutorelease
+000000010002089c	bl	_objc_msgSend$bytes
+00000001000208a0	mov	x26, x0
+00000001000208a4	mov	x0, x21
+00000001000208a8	bl	_objc_msgSend$length
+00000001000208ac	mov	x27, x0
+00000001000208b0	mov	x0, x21
+00000001000208b4	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000208b8	add	x8, sp, #0x18
+00000001000208bc	stp	x23, x8, [sp, #0x8]
+00000001000208c0	str	x24, [sp]
+00000001000208c4	mov	w0, #0x0
+00000001000208c8	mov	w1, #0x0
+00000001000208cc	mov	w2, #0x1
+00000001000208d0	mov	x3, x25
+00000001000208d4	mov	w4, #0x20
+00000001000208d8	mov	x5, #0x0
+00000001000208dc	mov	x6, x26
+00000001000208e0	mov	x7, x27
+00000001000208e4	bl	0x100087ed0 ; symbol stub for: _CCCrypt
+00000001000208e8	mov	x23, x0
+00000001000208ec	ldr	x0, [x28, #0x1e8]
+00000001000208f0	ldr	x3, [sp, #0x18]
+00000001000208f4	mov	x2, x24
+00000001000208f8	bl	"_objc_msgSend$dataWithBytesNoCopy:length:"
+00000001000208fc	mov	x29, x29
+0000000100020900	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100020904	mov	x21, x0
+0000000100020908	mov	x0, x22
+000000010002090c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100020910	mov	x22, #0x0
+0000000100020914	cbnz	w23, 0x100020924
+0000000100020918	mov	x0, x21
+000000010002091c	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100020920	mov	x22, x21
+0000000100020924	mov	x0, x21
+0000000100020928	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010002092c	mov	x0, x20
+0000000100020930	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100020934	mov	x0, x19
+0000000100020938	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010002093c	mov	x0, x22
+0000000100020940	ldp	x29, x30, [sp, #0x70]
+0000000100020944	ldp	x20, x19, [sp, #0x60]
+0000000100020948	ldp	x22, x21, [sp, #0x50]
+000000010002094c	ldp	x24, x23, [sp, #0x40]
+0000000100020950	ldp	x26, x25, [sp, #0x30]
+0000000100020954	ldp	x28, x27, [sp, #0x20]
+0000000100020958	add	sp, sp, #0x80
+000000010002095c	b	0x100088500 ; symbol stub for: _objc_autoreleaseReturnValue
+
++[Crypto decryptAES:]:
+0000000100020960	sub	sp, sp, #0x80
+0000000100020964	stp	x28, x27, [sp, #0x20]
+0000000100020968	stp	x26, x25, [sp, #0x30]
+000000010002096c	stp	x24, x23, [sp, #0x40]
+0000000100020970	stp	x22, x21, [sp, #0x50]
+0000000100020974	stp	x20, x19, [sp, #0x60]
+0000000100020978	stp	x29, x30, [sp, #0x70]
+000000010002097c	add	x29, sp, #0x70
+0000000100020980	mov	x21, x2
+0000000100020984	mov	x19, x0
+0000000100020988	adrp	x8, 212 ; 0x1000f4000
+000000010002098c	ldr	x20, [x8, #0x1d8] ; Objc class ref: LicenseManager
+0000000100020990	mov	x0, x2
+0000000100020994	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100020998	mov	x0, x20
+000000010002099c	bl	_objc_msgSend$rawMachineId
+00000001000209a0	mov	x29, x29
+00000001000209a4	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000209a8	mov	x20, x0
+00000001000209ac	adrp	x2, 178 ; 0x1000d2000
+00000001000209b0	add	x2, x2, #0xbd8 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000209b4	bl	"_objc_msgSend$stringByAppendingString:"
+00000001000209b8	mov	x29, x29
+00000001000209bc	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000209c0	mov	x22, x0
+00000001000209c4	mov	x0, x19
+00000001000209c8	mov	x2, x22
+00000001000209cc	bl	"_objc_msgSend$rawHash:"
+00000001000209d0	mov	x29, x29
+00000001000209d4	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000209d8	mov	x19, x0
+00000001000209dc	mov	x0, x22
+00000001000209e0	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000209e4	mov	x0, x20
+00000001000209e8	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000209ec	adrp	x28, 212 ; 0x1000f4000
+00000001000209f0	ldr	x20, [x28, #0x1e8] ; Objc class ref: _OBJC_CLASS_$_NSData
+00000001000209f4	mov	x0, x19
+00000001000209f8	bl	0x1000885f0 ; symbol stub for: _objc_retainAutorelease
+00000001000209fc	bl	_objc_msgSend$bytes
+0000000100020a00	mov	x2, x0
+0000000100020a04	mov	x0, x20
+0000000100020a08	mov	w3, #0x80
+0000000100020a0c	bl	"_objc_msgSend$dataWithBytes:length:"
+0000000100020a10	mov	x29, x29
+0000000100020a14	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100020a18	mov	x20, x0
+0000000100020a1c	str	xzr, [sp, #0x18]
+0000000100020a20	mov	x0, x21
+0000000100020a24	bl	_objc_msgSend$length
+0000000100020a28	add	x23, x0, #0x10
+0000000100020a2c	mov	x0, x23
+0000000100020a30	bl	0x1000884a0 ; symbol stub for: _malloc
+0000000100020a34	mov	x24, x0
+0000000100020a38	ldr	x0, [x28, #0x1e8]
+0000000100020a3c	bl	0x1000884e8 ; symbol stub for: _objc_alloc_init
+0000000100020a40	mov	x22, x0
+0000000100020a44	mov	x0, x20
+0000000100020a48	bl	0x1000885f0 ; symbol stub for: _objc_retainAutorelease
+0000000100020a4c	bl	_objc_msgSend$bytes
+0000000100020a50	mov	x25, x0
+0000000100020a54	mov	x0, x21
+0000000100020a58	bl	0x1000885f0 ; symbol stub for: _objc_retainAutorelease
+0000000100020a5c	bl	_objc_msgSend$bytes
+0000000100020a60	mov	x26, x0
+0000000100020a64	mov	x0, x21
+0000000100020a68	bl	_objc_msgSend$length
+0000000100020a6c	mov	x27, x0
+0000000100020a70	mov	x0, x21
+0000000100020a74	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100020a78	add	x8, sp, #0x18
+0000000100020a7c	stp	x23, x8, [sp, #0x8]
+0000000100020a80	str	x24, [sp]
+0000000100020a84	mov	w0, #0x1
+0000000100020a88	mov	w1, #0x0
+0000000100020a8c	mov	w2, #0x1
+0000000100020a90	mov	x3, x25
+0000000100020a94	mov	w4, #0x20
+0000000100020a98	mov	x5, #0x0
+0000000100020a9c	mov	x6, x26
+0000000100020aa0	mov	x7, x27
+0000000100020aa4	bl	0x100087ed0 ; symbol stub for: _CCCrypt
+0000000100020aa8	mov	x23, x0
+0000000100020aac	ldr	x0, [x28, #0x1e8]
+0000000100020ab0	ldr	x3, [sp, #0x18]
+0000000100020ab4	mov	x2, x24
+0000000100020ab8	bl	"_objc_msgSend$dataWithBytesNoCopy:length:"
+0000000100020abc	mov	x29, x29
+0000000100020ac0	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100020ac4	mov	x21, x0
+0000000100020ac8	mov	x0, x22
+0000000100020acc	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100020ad0	mov	x22, #0x0
+0000000100020ad4	cbnz	w23, 0x100020ae4
+0000000100020ad8	mov	x0, x21
+0000000100020adc	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100020ae0	mov	x22, x21
+0000000100020ae4	mov	x0, x21
+0000000100020ae8	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100020aec	mov	x0, x20
+0000000100020af0	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100020af4	mov	x0, x19
+0000000100020af8	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100020afc	mov	x0, x22
+0000000100020b00	ldp	x29, x30, [sp, #0x70]
+0000000100020b04	ldp	x20, x19, [sp, #0x60]
+0000000100020b08	ldp	x22, x21, [sp, #0x50]
+0000000100020b0c	ldp	x24, x23, [sp, #0x40]
+0000000100020b10	ldp	x26, x25, [sp, #0x30]
+0000000100020b14	ldp	x28, x27, [sp, #0x20]
+0000000100020b18	add	sp, sp, #0x80
+0000000100020b1c	b	0x100088500 ; symbol stub for: _objc_autoreleaseReturnValue
+
++[LicenseManager sharedInstance]:
+0000000100070a28	stp	x20, x19, [sp, #-0x20]!
+0000000100070a2c	stp	x29, x30, [sp, #0x10]
+0000000100070a30	add	x29, sp, #0x10
+0000000100070a34	adrp	x8, 135 ; 0x1000f7000
+0000000100070a38	ldr	x8, [x8, #0xcd8]
+0000000100070a3c	cmn	x8, #0x1
+0000000100070a40	b.ne	0x100070a64
+0000000100070a44	adrp	x8, 135 ; 0x1000f7000
+0000000100070a48	ldr	x19, [x8, #0xcd0]
+0000000100070a4c	mov	x0, x19
+0000000100070a50	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100070a54	mov	x0, x19
+0000000100070a58	ldp	x29, x30, [sp, #0x10]
+0000000100070a5c	ldp	x20, x19, [sp], #0x20
+0000000100070a60	b	0x100088500 ; symbol stub for: _objc_autoreleaseReturnValue
+0000000100070a64	bl	"+[LicenseManager sharedInstance].cold.1"
+0000000100070a68	b	0x100070a44
+___32+[LicenseManager sharedInstance]_block_invoke:
+0000000100070a6c	stp	x29, x30, [sp, #-0x10]!
+0000000100070a70	mov	x29, sp
+0000000100070a74	adrp	x8, 132 ; 0x1000f4000
+0000000100070a78	ldr	x0, [x8, #0x1d8] ; Objc class ref: LicenseManager
+0000000100070a7c	bl	0x1000884e8 ; symbol stub for: _objc_alloc_init
+0000000100070a80	adrp	x9, 135 ; 0x1000f7000
+0000000100070a84	ldr	x8, [x9, #0xcd0]
+0000000100070a88	str	x0, [x9, #0xcd0]
+0000000100070a8c	mov	x0, x8
+0000000100070a90	ldp	x29, x30, [sp], #0x10
+0000000100070a94	b	0x1000885d8 ; symbol stub for: _objc_release
+
+-[LicenseManager init]:
+0000000100070a98	sub	sp, sp, #0xb0
+0000000100070a9c	stp	d9, d8, [sp, #0x60]
+0000000100070aa0	stp	x24, x23, [sp, #0x70]
+0000000100070aa4	stp	x22, x21, [sp, #0x80]
+0000000100070aa8	stp	x20, x19, [sp, #0x90]
+0000000100070aac	stp	x29, x30, [sp, #0xa0]
+0000000100070ab0	add	x29, sp, #0xa0
+0000000100070ab4	adrp	x8, 132 ; 0x1000f4000
+0000000100070ab8	ldr	x8, [x8, #0x990] ; Objc class ref: LicenseManager
+0000000100070abc	stp	x0, x8, [sp, #0x50]
+0000000100070ac0	adrp	x8, 128 ; 0x1000f0000
+0000000100070ac4	ldr	x1, [x8, #0x140] ; Objc selector ref: init
+0000000100070ac8	add	x0, sp, #0x50
+0000000100070acc	bl	0x10008859c ; Objc message: -[[x0 super] init]
+0000000100070ad0	mov	x19, x0
+0000000100070ad4	cbz	x0, 0x100070ba0
+0000000100070ad8	mov	x1, #0xf200
+0000000100070adc	movk	x1, #0x2a05, lsl #16
+0000000100070ae0	movk	x1, #0x1, lsl #32
+0000000100070ae4	mov	x0, #0x0
+0000000100070ae8	bl	0x100088410 ; symbol stub for: _dispatch_time
+0000000100070aec	mov	x20, x0
+0000000100070af0	adrp	x22, 92 ; 0x1000cc000
+0000000100070af4	ldr	x22, [x22, #0xd0] ; literal pool symbol address: __NSConcreteStackBlock
+0000000100070af8	str	x22, [sp, #0x28]
+0000000100070afc	adrp	x8, 48 ; 0x1000a0000
+0000000100070b00	ldr	d8, [x8, #0xc78]
+0000000100070b04	str	d8, [sp, #0x30]
+0000000100070b08	adrp	x8, 0 ; 0x100070000
+0000000100070b0c	add	x8, x8, #0xbc0
+0000000100070b10	adrp	x23, 92 ; 0x1000cc000
+0000000100070b14	add	x23, x23, #0x500
+0000000100070b18	stp	x8, x23, [sp, #0x38]
+0000000100070b1c	mov	x0, x19
+0000000100070b20	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100070b24	str	x19, [sp, #0x48]
+0000000100070b28	adrp	x21, 92 ; 0x1000cc000
+0000000100070b2c	ldr	x21, [x21, #0xf0] ; literal pool symbol address: __dispatch_main_q
+0000000100070b30	add	x2, sp, #0x28
+0000000100070b34	mov	x0, x20
+0000000100070b38	mov	x1, x21
+0000000100070b3c	bl	0x100088314 ; symbol stub for: _dispatch_after
+0000000100070b40	mov	x1, #0x7400
+0000000100070b44	movk	x1, #0xa43b, lsl #16
+0000000100070b48	movk	x1, #0xb, lsl #32
+0000000100070b4c	mov	x0, #0x0
+0000000100070b50	bl	0x100088410 ; symbol stub for: _dispatch_time
+0000000100070b54	mov	x20, x0
+0000000100070b58	str	x22, [sp]
+0000000100070b5c	str	d8, [sp, #0x8]
+0000000100070b60	adrp	x8, 0 ; 0x100070000
+0000000100070b64	add	x8, x8, #0xbd0
+0000000100070b68	stp	x8, x23, [sp, #0x10]
+0000000100070b6c	mov	x0, x19
+0000000100070b70	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100070b74	str	x19, [sp, #0x20]
+0000000100070b78	mov	x2, sp
+0000000100070b7c	mov	x0, x20
+0000000100070b80	mov	x1, x21
+0000000100070b84	bl	0x100088314 ; symbol stub for: _dispatch_after
+0000000100070b88	mov	x0, x21
+0000000100070b8c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100070b90	ldr	x0, [sp, #0x20]
+0000000100070b94	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100070b98	ldr	x0, [sp, #0x48]
+0000000100070b9c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100070ba0	mov	x0, x19
+0000000100070ba4	ldp	x29, x30, [sp, #0xa0]
+0000000100070ba8	ldp	x20, x19, [sp, #0x90]
+0000000100070bac	ldp	x22, x21, [sp, #0x80]
+0000000100070bb0	ldp	x24, x23, [sp, #0x70]
+0000000100070bb4	ldp	d9, d8, [sp, #0x60]
+0000000100070bb8	add	sp, sp, #0xb0
+0000000100070bbc	ret
+___22-[LicenseManager init]_block_invoke:
+0000000100070bc0	ldr	x8, [x0, #0x20]
+0000000100070bc4	mov	w9, #0x1
+0000000100070bc8	strb	w9, [x8, #0x30]
+0000000100070bcc	ret
+___22-[LicenseManager init]_block_invoke.1:
+0000000100070bd0	ldr	x8, [x0, #0x20]
+0000000100070bd4	ldr	x0, [x8, #0x18]
+0000000100070bd8	cbz	x0, 0x100070be0
+0000000100070bdc	ret
+0000000100070be0	adrp	x9, 92 ; 0x1000cc000
+0000000100070be4	ldr	x9, [x9, #0x330] ; literal pool symbol address: ___kCFBooleanFalse
+0000000100070be8	str	x9, [x8, #0x18]
+0000000100070bec	b	0x1000885d8 ; symbol stub for: _objc_release
+
+-[LicenseManager hasLicense]:
+0000000100070bf0	ldr	x0, [x0, #0x18]
+0000000100070bf4	cbz	x0, 0x100070bfc
+0000000100070bf8	b	_objc_msgSend$boolValue
+0000000100070bfc	mov	w0, #0x1
+0000000100070c00	ret
+
+-[LicenseManager cannotContonueUse:]:
+0000000100070c04	stp	x20, x19, [sp, #-0x20]!
+0000000100070c08	stp	x29, x30, [sp, #0x10]
+0000000100070c0c	add	x29, sp, #0x10
+0000000100070c10	mov	x19, x0
+0000000100070c14	tbnz	w2, #0x0, 0x100070c20
+0000000100070c18	ldrb	w8, [x19, #0x30]
+0000000100070c1c	tbz	w8, #0x0, 0x100070c2c
+0000000100070c20	mov	x0, x19
+0000000100070c24	bl	_objc_msgSend$hasLicense
+0000000100070c28	tbz	w0, #0x0, 0x100070c34
+0000000100070c2c	mov	w0, #0x0
+0000000100070c30	b	0x100070c48
+0000000100070c34	mov	x0, x19
+0000000100070c38	mov	w2, #0x14
+0000000100070c3c	bl	"_objc_msgSend$dayRemainsFrom:"
+0000000100070c40	cmp	x0, #0x1
+0000000100070c44	cset	w0, lt
+0000000100070c48	ldp	x29, x30, [sp, #0x10]
+0000000100070c4c	ldp	x20, x19, [sp], #0x20
+0000000100070c50	ret
+
+-[LicenseManager shouldPreventLicensePanelShow]:
+0000000100070c54	sub	sp, sp, #0x130
+0000000100070c58	stp	x28, x27, [sp, #0xd0]
+0000000100070c5c	stp	x26, x25, [sp, #0xe0]
+0000000100070c60	stp	x24, x23, [sp, #0xf0]
+0000000100070c64	stp	x22, x21, [sp, #0x100]
+0000000100070c68	stp	x20, x19, [sp, #0x110]
+0000000100070c6c	stp	x29, x30, [sp, #0x120]
+0000000100070c70	add	x29, sp, #0x120
+0000000100070c74	mov	x19, x0
+0000000100070c78	adrp	x8, 92 ; 0x1000cc000
+0000000100070c7c	ldr	x8, [x8, #0xe0] ; literal pool symbol address: ___stack_chk_guard
+0000000100070c80	ldr	x8, [x8]
+0000000100070c84	stur	x8, [x29, #-0x58]
+0000000100070c88	movi.2d	v0, #0000000000000000
+0000000100070c8c	stp	q0, q0, [sp]
+0000000100070c90	stp	q0, q0, [sp, #0x20]
+0000000100070c94	adrp	x8, 92 ; 0x1000cc000
+0000000100070c98	ldr	x8, [x8, #0x110] ; literal pool symbol address: _NSApp
+0000000100070c9c	ldr	x0, [x8]
+0000000100070ca0	bl	_objc_msgSend$windows
+0000000100070ca4	mov	x29, x29
+0000000100070ca8	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100070cac	mov	x20, x0
+0000000100070cb0	mov	x2, sp
+0000000100070cb4	add	x3, sp, #0x48
+0000000100070cb8	mov	w4, #0x10
+0000000100070cbc	bl	"_objc_msgSend$countByEnumeratingWithState:objects:count:"
+0000000100070cc0	cbz	x0, 0x100070d54
+0000000100070cc4	mov	x21, x0
+0000000100070cc8	ldr	x8, [sp, #0x10]
+0000000100070ccc	ldr	x24, [x8]
+0000000100070cd0	adrp	x25, 132 ; 0x1000f4000
+0000000100070cd4	mov	x26, #0x0
+0000000100070cd8	ldr	x8, [sp, #0x10]
+0000000100070cdc	ldr	x8, [x8]
+0000000100070ce0	cmp	x8, x24
+0000000100070ce4	b.eq	0x100070cf0
+0000000100070ce8	mov	x0, x20
+0000000100070cec	bl	0x10008853c ; symbol stub for: _objc_enumerationMutation
+0000000100070cf0	ldr	x8, [sp, #0x8]
+0000000100070cf4	ldr	x0, [x8, x26, lsl #3]
+0000000100070cf8	bl	_objc_msgSend$windowController
+0000000100070cfc	mov	x29, x29
+0000000100070d00	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100070d04	mov	x22, x0
+0000000100070d08	ldr	x0, [x25, #0x710]
+0000000100070d0c	bl	0x1000885a8 ; symbol stub for: _objc_opt_class
+0000000100070d10	mov	x1, x0
+0000000100070d14	mov	x0, x22
+0000000100070d18	bl	0x1000885b4 ; symbol stub for: _objc_opt_isKindOfClass
+0000000100070d1c	mov	x23, x0
+0000000100070d20	mov	x0, x22
+0000000100070d24	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100070d28	tbnz	w23, #0x0, 0x100070d90
+0000000100070d2c	add	x26, x26, #0x1
+0000000100070d30	cmp	x21, x26
+0000000100070d34	b.ne	0x100070cd8
+0000000100070d38	mov	x2, sp
+0000000100070d3c	add	x3, sp, #0x48
+0000000100070d40	mov	x0, x20
+0000000100070d44	mov	w4, #0x10
+0000000100070d48	bl	"_objc_msgSend$countByEnumeratingWithState:objects:count:"
+0000000100070d4c	mov	x21, x0
+0000000100070d50	cbnz	x0, 0x100070cd4
+0000000100070d54	mov	x0, x20
+0000000100070d58	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100070d5c	ldr	x8, [x19, #0x28]
+0000000100070d60	cbz	x8, 0x100070da0
+0000000100070d64	mov	x0, x19
+0000000100070d68	bl	_objc_msgSend$dayRemains
+0000000100070d6c	cmp	x0, #0x1
+0000000100070d70	b.lt	0x100070da0
+0000000100070d74	ldr	x0, [x19, #0x28]
+0000000100070d78	bl	_objc_msgSend$timeIntervalSinceNow
+0000000100070d7c	adrp	x8, 48 ; 0x1000a0000
+0000000100070d80	ldr	d1, [x8, #0xdf8]
+0000000100070d84	fcmp	d0, d1
+0000000100070d88	cset	w0, gt
+0000000100070d8c	b	0x100070da4
+0000000100070d90	mov	x0, x20
+0000000100070d94	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100070d98	mov	w0, #0x1
+0000000100070d9c	b	0x100070da4
+0000000100070da0	mov	w0, #0x0
+0000000100070da4	ldur	x8, [x29, #-0x58]
+0000000100070da8	adrp	x9, 92 ; 0x1000cc000
+0000000100070dac	ldr	x9, [x9, #0xe0] ; literal pool symbol address: ___stack_chk_guard
+0000000100070db0	ldr	x9, [x9]
+0000000100070db4	cmp	x9, x8
+0000000100070db8	b.ne	0x100070ddc
+0000000100070dbc	ldp	x29, x30, [sp, #0x120]
+0000000100070dc0	ldp	x20, x19, [sp, #0x110]
+0000000100070dc4	ldp	x22, x21, [sp, #0x100]
+0000000100070dc8	ldp	x24, x23, [sp, #0xf0]
+0000000100070dcc	ldp	x26, x25, [sp, #0xe0]
+0000000100070dd0	ldp	x28, x27, [sp, #0xd0]
+0000000100070dd4	add	sp, sp, #0x130
+0000000100070dd8	ret
+0000000100070ddc	bl	0x10008826c ; symbol stub for: ___stack_chk_fail
+
+-[LicenseManager start]:
+0000000100070de0	stp	x22, x21, [sp, #-0x30]!
+0000000100070de4	stp	x20, x19, [sp, #0x10]
+0000000100070de8	stp	x29, x30, [sp, #0x20]
+0000000100070dec	add	x29, sp, #0x20
+0000000100070df0	mov	x19, x0
+0000000100070df4	bl	_objc_msgSend$readLicenseInfo
+0000000100070df8	adrp	x8, 132 ; 0x1000f4000
+0000000100070dfc	ldr	x0, [x8, #0x1b0] ; Objc class ref: Updater
+0000000100070e00	bl	_objc_msgSend$sharedInstance
+0000000100070e04	mov	x29, x29
+0000000100070e08	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100070e0c	mov	x20, x0
+0000000100070e10	bl	_objc_msgSend$initUpdaterPolicy
+0000000100070e14	mov	x0, x20
+0000000100070e18	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100070e1c	ldr	x8, [x19, #0x18]
+0000000100070e20	cbnz	x8, 0x100070e90
+0000000100070e24	adrp	x22, 132 ; 0x1000f4000
+0000000100070e28	ldr	x0, [x22, #0x198] ; Objc class ref: Setting
+0000000100070e2c	bl	_objc_msgSend$sharedInstance
+0000000100070e30	mov	x29, x29
+0000000100070e34	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100070e38	mov	x20, x0
+0000000100070e3c	adrp	x2, 110 ; 0x1000de000
+0000000100070e40	add	x2, x2, #0x438 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100070e44	bl	"_objc_msgSend$getBool:"
+0000000100070e48	mov	x21, x0
+0000000100070e4c	mov	x0, x20
+0000000100070e50	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100070e54	tbnz	w21, #0x0, 0x100070e90
+0000000100070e58	ldr	x0, [x22, #0x198]
+0000000100070e5c	bl	_objc_msgSend$sharedInstance
+0000000100070e60	mov	x29, x29
+0000000100070e64	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100070e68	mov	x20, x0
+0000000100070e6c	adrp	x2, 92 ; 0x1000cc000
+0000000100070e70	ldr	x2, [x2, #0x338] ; literal pool symbol address: ___kCFBooleanTrue
+0000000100070e74	adrp	x3, 110 ; 0x1000de000
+0000000100070e78	add	x3, x3, #0x438 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100070e7c	bl	"_objc_msgSend$put:for:"
+0000000100070e80	mov	x0, x20
+0000000100070e84	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100070e88	mov	x0, x19
+0000000100070e8c	bl	_objc_msgSend$showWelcome
+0000000100070e90	mov	x0, x19
+0000000100070e94	ldp	x29, x30, [sp, #0x20]
+0000000100070e98	ldp	x20, x19, [sp, #0x10]
+0000000100070e9c	ldp	x22, x21, [sp], #0x30
+0000000100070ea0	b	_objc_msgSend$renew
+
+-[LicenseManager showTrailEnd]:
+0000000100070ea4	stp	x22, x21, [sp, #-0x30]!
+0000000100070ea8	stp	x20, x19, [sp, #0x10]
+0000000100070eac	stp	x29, x30, [sp, #0x20]
+0000000100070eb0	add	x29, sp, #0x20
+0000000100070eb4	adrp	x8, 132 ; 0x1000f4000
+0000000100070eb8	ldr	x0, [x8, #0x1e0] ; Objc class ref: _OBJC_CLASS_$_NSAlert
+0000000100070ebc	bl	0x1000885c0 ; symbol stub for: _objc_opt_new
+0000000100070ec0	mov	x19, x0
+0000000100070ec4	adrp	x2, 110 ; 0x1000de000
+0000000100070ec8	add	x2, x2, #0x458 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100070ecc	bl	"_objc_msgSend$setMessageText:"
+0000000100070ed0	adrp	x8, 132 ; 0x1000f4000
+0000000100070ed4	ldr	x0, [x8, #0x1d0] ; Objc class ref: I18nUtils
+0000000100070ed8	adrp	x2, 110 ; 0x1000de000
+0000000100070edc	add	x2, x2, #0x478 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100070ee0	bl	"_objc_msgSend$getLocalizedPanelItem:"
+0000000100070ee4	mov	x29, x29
+0000000100070ee8	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100070eec	mov	x20, x0
+0000000100070ef0	mov	x0, x19
+0000000100070ef4	mov	x2, x20
+0000000100070ef8	bl	"_objc_msgSend$setInformativeText:"
+0000000100070efc	mov	x0, x20
+0000000100070f00	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100070f04	adrp	x8, 132 ; 0x1000f4000
+0000000100070f08	ldr	x0, [x8, #0x480] ; Objc class ref: _OBJC_CLASS_$_NSRunningApplication
+0000000100070f0c	bl	_objc_msgSend$currentApplication
+0000000100070f10	mov	x29, x29
+0000000100070f14	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100070f18	mov	x20, x0
+0000000100070f1c	mov	w2, #0x2
+0000000100070f20	bl	"_objc_msgSend$activateWithOptions:"
+0000000100070f24	mov	x0, x20
+0000000100070f28	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100070f2c	mov	x0, x19
+0000000100070f30	bl	_objc_msgSend$runModal
+0000000100070f34	adrp	x8, 132 ; 0x1000f4000
+0000000100070f38	ldr	x0, [x8, #0x330] ; Objc class ref: _OBJC_CLASS_$_NSWorkspace
+0000000100070f3c	bl	_objc_msgSend$sharedWorkspace
+0000000100070f40	mov	x29, x29
+0000000100070f44	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100070f48	mov	x20, x0
+0000000100070f4c	adrp	x8, 132 ; 0x1000f4000
+0000000100070f50	ldr	x0, [x8, #0x130] ; Objc class ref: _OBJC_CLASS_$_NSURL
+0000000100070f54	adrp	x2, 110 ; 0x1000de000
+0000000100070f58	add	x2, x2, #0x498 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100070f5c	bl	"_objc_msgSend$URLWithString:"
+0000000100070f60	mov	x29, x29
+0000000100070f64	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100070f68	mov	x21, x0
+0000000100070f6c	mov	x0, x20
+0000000100070f70	mov	x2, x21
+0000000100070f74	bl	"_objc_msgSend$openURL:"
+0000000100070f78	mov	x0, x21
+0000000100070f7c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100070f80	mov	x0, x20
+0000000100070f84	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100070f88	adrp	x8, 132 ; 0x1000f4000
+0000000100070f8c	ldr	x0, [x8, #0x298] ; Objc class ref: _OBJC_CLASS_$_NSApplication
+0000000100070f90	bl	_objc_msgSend$sharedApplication
+0000000100070f94	mov	x29, x29
+0000000100070f98	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100070f9c	mov	x20, x0
+0000000100070fa0	mov	x2, #0x0
+0000000100070fa4	bl	"_objc_msgSend$terminate:"
+0000000100070fa8	mov	x0, x20
+0000000100070fac	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100070fb0	mov	x0, x19
+0000000100070fb4	ldp	x29, x30, [sp, #0x20]
+0000000100070fb8	ldp	x20, x19, [sp, #0x10]
+0000000100070fbc	ldp	x22, x21, [sp], #0x30
+0000000100070fc0	b	0x1000885d8 ; symbol stub for: _objc_release
+
+-[LicenseManager recordFilePathOld]:
+0000000100070fc4	sub	sp, sp, #0x40
+0000000100070fc8	stp	x22, x21, [sp, #0x10]
+0000000100070fcc	stp	x20, x19, [sp, #0x20]
+0000000100070fd0	stp	x29, x30, [sp, #0x30]
+0000000100070fd4	add	x29, sp, #0x30
+0000000100070fd8	mov	x20, x0
+0000000100070fdc	adrp	x21, 132 ; 0x1000f4000
+0000000100070fe0	ldr	x0, [x21, #0x178] ; Objc class ref: PathCommands
+0000000100070fe4	bl	_objc_msgSend$appSupportDir
+0000000100070fe8	mov	x29, x29
+0000000100070fec	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100070ff0	cbz	x0, 0x100071010
+0000000100070ff4	mov	x19, x0
+0000000100070ff8	ldr	x0, [x21, #0x178]
+0000000100070ffc	mov	x2, x19
+0000000100071000	bl	"_objc_msgSend$ensureFolder:"
+0000000100071004	mov	x29, x29
+0000000100071008	bl	0x100088674 ; symbol stub for: _objc_unsafeClaimAutoreleasedReturnValue
+000000010007100c	b	0x100071058
+0000000100071010	adrp	x8, 131 ; 0x1000f4000
+0000000100071014	ldr	x0, [x8, #0x170] ; Objc class ref: _OBJC_CLASS_$_NSFileManager
+0000000100071018	bl	_objc_msgSend$defaultManager
+000000010007101c	mov	x29, x29
+0000000100071020	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071024	mov	x21, x0
+0000000100071028	bl	_objc_msgSend$homeDirectoryForCurrentUser
+000000010007102c	mov	x29, x29
+0000000100071030	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071034	mov	x22, x0
+0000000100071038	bl	_objc_msgSend$path
+000000010007103c	mov	x29, x29
+0000000100071040	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071044	mov	x19, x0
+0000000100071048	mov	x0, x22
+000000010007104c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071050	mov	x0, x21
+0000000100071054	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071058	adrp	x8, 131 ; 0x1000f4000
+000000010007105c	ldr	x21, [x8, #0x140] ; Objc class ref: _OBJC_CLASS_$_NSString
+0000000100071060	mov	x0, x20
+0000000100071064	bl	_objc_msgSend$fingerPrintOld
+0000000100071068	mov	x29, x29
+000000010007106c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071070	mov	x20, x0
+0000000100071074	str	x0, [sp]
+0000000100071078	adrp	x2, 109 ; 0x1000de000
+000000010007107c	add	x2, x2, #0x4b8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100071080	mov	x0, x21
+0000000100071084	bl	"_objc_msgSend$stringWithFormat:"
+0000000100071088	mov	x29, x29
+000000010007108c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071090	mov	x21, x0
+0000000100071094	mov	x0, x19
+0000000100071098	mov	x2, x21
+000000010007109c	bl	"_objc_msgSend$stringByAppendingPathComponent:"
+00000001000710a0	mov	x29, x29
+00000001000710a4	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000710a8	mov	x22, x0
+00000001000710ac	mov	x0, x21
+00000001000710b0	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000710b4	mov	x0, x20
+00000001000710b8	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000710bc	mov	x0, x19
+00000001000710c0	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000710c4	mov	x0, x22
+00000001000710c8	ldp	x29, x30, [sp, #0x30]
+00000001000710cc	ldp	x20, x19, [sp, #0x20]
+00000001000710d0	ldp	x22, x21, [sp, #0x10]
+00000001000710d4	add	sp, sp, #0x40
+00000001000710d8	b	0x100088500 ; symbol stub for: _objc_autoreleaseReturnValue
+
+-[LicenseManager recordFilePathNew]:
+00000001000710dc	sub	sp, sp, #0x40
+00000001000710e0	stp	x22, x21, [sp, #0x10]
+00000001000710e4	stp	x20, x19, [sp, #0x20]
+00000001000710e8	stp	x29, x30, [sp, #0x30]
+00000001000710ec	add	x29, sp, #0x30
+00000001000710f0	mov	x20, x0
+00000001000710f4	adrp	x21, 131 ; 0x1000f4000
+00000001000710f8	ldr	x0, [x21, #0x178] ; Objc class ref: PathCommands
+00000001000710fc	bl	_objc_msgSend$appSupportDir
+0000000100071100	mov	x29, x29
+0000000100071104	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071108	cbz	x0, 0x100071128
+000000010007110c	mov	x19, x0
+0000000100071110	ldr	x0, [x21, #0x178]
+0000000100071114	mov	x2, x19
+0000000100071118	bl	"_objc_msgSend$ensureFolder:"
+000000010007111c	mov	x29, x29
+0000000100071120	bl	0x100088674 ; symbol stub for: _objc_unsafeClaimAutoreleasedReturnValue
+0000000100071124	b	0x100071170
+0000000100071128	adrp	x8, 131 ; 0x1000f4000
+000000010007112c	ldr	x0, [x8, #0x170] ; Objc class ref: _OBJC_CLASS_$_NSFileManager
+0000000100071130	bl	_objc_msgSend$defaultManager
+0000000100071134	mov	x29, x29
+0000000100071138	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+000000010007113c	mov	x21, x0
+0000000100071140	bl	_objc_msgSend$homeDirectoryForCurrentUser
+0000000100071144	mov	x29, x29
+0000000100071148	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+000000010007114c	mov	x22, x0
+0000000100071150	bl	_objc_msgSend$path
+0000000100071154	mov	x29, x29
+0000000100071158	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+000000010007115c	mov	x19, x0
+0000000100071160	mov	x0, x22
+0000000100071164	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071168	mov	x0, x21
+000000010007116c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071170	adrp	x8, 131 ; 0x1000f4000
+0000000100071174	ldr	x21, [x8, #0x140] ; Objc class ref: _OBJC_CLASS_$_NSString
+0000000100071178	mov	x0, x20
+000000010007117c	bl	_objc_msgSend$fingerPrintNew
+0000000100071180	mov	x29, x29
+0000000100071184	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071188	mov	x20, x0
+000000010007118c	str	x0, [sp]
+0000000100071190	adrp	x2, 109 ; 0x1000de000
+0000000100071194	add	x2, x2, #0x4b8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100071198	mov	x0, x21
+000000010007119c	bl	"_objc_msgSend$stringWithFormat:"
+00000001000711a0	mov	x29, x29
+00000001000711a4	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000711a8	mov	x21, x0
+00000001000711ac	mov	x0, x19
+00000001000711b0	mov	x2, x21
+00000001000711b4	bl	"_objc_msgSend$stringByAppendingPathComponent:"
+00000001000711b8	mov	x29, x29
+00000001000711bc	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000711c0	mov	x22, x0
+00000001000711c4	mov	x0, x21
+00000001000711c8	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000711cc	mov	x0, x20
+00000001000711d0	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000711d4	mov	x0, x19
+00000001000711d8	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000711dc	mov	x0, x22
+00000001000711e0	ldp	x29, x30, [sp, #0x30]
+00000001000711e4	ldp	x20, x19, [sp, #0x20]
+00000001000711e8	ldp	x22, x21, [sp, #0x10]
+00000001000711ec	add	sp, sp, #0x40
+00000001000711f0	b	0x100088500 ; symbol stub for: _objc_autoreleaseReturnValue
+
+-[LicenseManager calcInstallDateFromOldConfig]:
+00000001000711f4	stp	x26, x25, [sp, #-0x50]!
+00000001000711f8	stp	x24, x23, [sp, #0x10]
+00000001000711fc	stp	x22, x21, [sp, #0x20]
+0000000100071200	stp	x20, x19, [sp, #0x30]
+0000000100071204	stp	x29, x30, [sp, #0x40]
+0000000100071208	add	x29, sp, #0x40
+000000010007120c	mov	w0, #0x5
+0000000100071210	mov	w1, #0x1
+0000000100071214	mov	w2, #0x1
+0000000100071218	bl	0x100088188 ; symbol stub for: _NSSearchPathForDirectoriesInDomains
+000000010007121c	mov	x29, x29
+0000000100071220	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071224	mov	x19, x0
+0000000100071228	bl	_objc_msgSend$count
+000000010007122c	cbz	x0, 0x100071340
+0000000100071230	mov	x0, x19
+0000000100071234	mov	x2, #0x0
+0000000100071238	bl	"_objc_msgSend$objectAtIndex:"
+000000010007123c	mov	x29, x29
+0000000100071240	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071244	mov	x20, x0
+0000000100071248	adrp	x2, 103 ; 0x1000d8000
+000000010007124c	add	x2, x2, #0x258 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100071250	bl	"_objc_msgSend$stringByAppendingPathComponent:"
+0000000100071254	mov	x29, x29
+0000000100071258	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+000000010007125c	mov	x22, x0
+0000000100071260	adrp	x8, 131 ; 0x1000f4000
+0000000100071264	ldr	x0, [x8, #0x2a8] ; Objc class ref: _OBJC_CLASS_$_NSBundle
+0000000100071268	bl	_objc_msgSend$mainBundle
+000000010007126c	mov	x29, x29
+0000000100071270	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071274	mov	x23, x0
+0000000100071278	bl	_objc_msgSend$bundleIdentifier
+000000010007127c	mov	x29, x29
+0000000100071280	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071284	mov	x24, x0
+0000000100071288	adrp	x2, 109 ; 0x1000de000
+000000010007128c	add	x2, x2, #0x4d8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100071290	bl	"_objc_msgSend$stringByAppendingPathExtension:"
+0000000100071294	mov	x29, x29
+0000000100071298	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+000000010007129c	mov	x25, x0
+00000001000712a0	mov	x0, x22
+00000001000712a4	mov	x2, x25
+00000001000712a8	bl	"_objc_msgSend$stringByAppendingPathComponent:"
+00000001000712ac	mov	x29, x29
+00000001000712b0	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000712b4	mov	x21, x0
+00000001000712b8	mov	x0, x25
+00000001000712bc	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000712c0	mov	x0, x24
+00000001000712c4	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000712c8	mov	x0, x23
+00000001000712cc	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000712d0	mov	x0, x22
+00000001000712d4	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000712d8	adrp	x8, 131 ; 0x1000f4000
+00000001000712dc	ldr	x0, [x8, #0x170] ; Objc class ref: _OBJC_CLASS_$_NSFileManager
+00000001000712e0	bl	_objc_msgSend$defaultManager
+00000001000712e4	mov	x29, x29
+00000001000712e8	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000712ec	mov	x23, x0
+00000001000712f0	mov	x2, x21
+00000001000712f4	mov	x3, #0x0
+00000001000712f8	bl	"_objc_msgSend$attributesOfItemAtPath:error:"
+00000001000712fc	mov	x29, x29
+0000000100071300	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071304	mov	x22, x0
+0000000100071308	mov	x0, x23
+000000010007130c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071310	cbz	x22, 0x100071330
+0000000100071314	adrp	x8, 91 ; 0x1000cc000
+0000000100071318	ldr	x8, [x8, #0x40] ; literal pool symbol address: _NSFileCreationDate
+000000010007131c	ldr	x23, [x8]
+0000000100071320	mov	x0, x22
+0000000100071324	mov	x2, x23
+0000000100071328	bl	"_objc_msgSend$doesContain:"
+000000010007132c	cbz	w0, 0x100071354
+0000000100071330	adrp	x8, 131 ; 0x1000f4000
+0000000100071334	ldr	x0, [x8, #0x240] ; Objc class ref: _OBJC_CLASS_$_NSDate
+0000000100071338	bl	0x1000885c0 ; symbol stub for: _objc_opt_new
+000000010007133c	b	0x100071368
+0000000100071340	adrp	x8, 131 ; 0x1000f4000
+0000000100071344	ldr	x0, [x8, #0x240] ; Objc class ref: _OBJC_CLASS_$_NSDate
+0000000100071348	bl	0x1000885c0 ; symbol stub for: _objc_opt_new
+000000010007134c	mov	x23, x0
+0000000100071350	b	0x100071384
+0000000100071354	mov	x0, x22
+0000000100071358	mov	x2, x23
+000000010007135c	bl	"_objc_msgSend$objectForKey:"
+0000000100071360	mov	x29, x29
+0000000100071364	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071368	mov	x23, x0
+000000010007136c	mov	x0, x22
+0000000100071370	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071374	mov	x0, x21
+0000000100071378	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007137c	mov	x0, x20
+0000000100071380	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071384	mov	x0, x19
+0000000100071388	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007138c	mov	x0, x23
+0000000100071390	ldp	x29, x30, [sp, #0x40]
+0000000100071394	ldp	x20, x19, [sp, #0x30]
+0000000100071398	ldp	x22, x21, [sp, #0x20]
+000000010007139c	ldp	x24, x23, [sp, #0x10]
+00000001000713a0	ldp	x26, x25, [sp], #0x50
+00000001000713a4	b	0x100088500 ; symbol stub for: _objc_autoreleaseReturnValue
+
+-[LicenseManager ensureInstallDate]:
+00000001000713a8	stp	x24, x23, [sp, #-0x40]!
+00000001000713ac	stp	x22, x21, [sp, #0x10]
+00000001000713b0	stp	x20, x19, [sp, #0x20]
+00000001000713b4	stp	x29, x30, [sp, #0x30]
+00000001000713b8	add	x29, sp, #0x30
+00000001000713bc	mov	x19, x0
+00000001000713c0	adrp	x23, 131 ; 0x1000f4000
+00000001000713c4	ldr	x0, [x23, #0x198] ; Objc class ref: Setting
+00000001000713c8	bl	_objc_msgSend$sharedInstance
+00000001000713cc	mov	x29, x29
+00000001000713d0	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000713d4	mov	x20, x0
+00000001000713d8	bl	_objc_msgSend$launchFromDifferentVer
+00000001000713dc	mov	x29, x29
+00000001000713e0	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000713e4	mov	x21, x0
+00000001000713e8	bl	_objc_msgSend$boolValue
+00000001000713ec	mov	x22, x0
+00000001000713f0	mov	x0, x21
+00000001000713f4	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000713f8	mov	x0, x20
+00000001000713fc	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071400	cbz	w22, 0x100071490
+0000000100071404	ldr	x0, [x23, #0x198]
+0000000100071408	bl	_objc_msgSend$sharedInstance
+000000010007140c	mov	x29, x29
+0000000100071410	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071414	mov	x20, x0
+0000000100071418	bl	_objc_msgSend$prevVersion
+000000010007141c	mov	x29, x29
+0000000100071420	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071424	mov	x21, x0
+0000000100071428	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007142c	mov	x0, x20
+0000000100071430	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071434	cbz	x21, 0x100071480
+0000000100071438	ldr	x0, [x23, #0x198]
+000000010007143c	bl	_objc_msgSend$sharedInstance
+0000000100071440	mov	x29, x29
+0000000100071444	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071448	mov	x20, x0
+000000010007144c	bl	_objc_msgSend$prevVersion
+0000000100071450	mov	x29, x29
+0000000100071454	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071458	mov	x21, x0
+000000010007145c	adrp	x2, 109 ; 0x1000de000
+0000000100071460	add	x2, x2, #0x4f8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100071464	bl	"_objc_msgSend$containsString:"
+0000000100071468	mov	x22, x0
+000000010007146c	mov	x0, x21
+0000000100071470	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071474	mov	x0, x20
+0000000100071478	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007147c	tbz	w22, #0x0, 0x100071490
+0000000100071480	adrp	x8, 131 ; 0x1000f4000
+0000000100071484	ldr	x0, [x8, #0x240] ; Objc class ref: _OBJC_CLASS_$_NSDate
+0000000100071488	bl	0x1000885c0 ; symbol stub for: _objc_opt_new
+000000010007148c	b	0x1000714bc
+0000000100071490	ldr	x8, [x19, #0x10]
+0000000100071494	cbz	x8, 0x1000714ac
+0000000100071498	ldp	x29, x30, [sp, #0x30]
+000000010007149c	ldp	x20, x19, [sp, #0x20]
+00000001000714a0	ldp	x22, x21, [sp, #0x10]
+00000001000714a4	ldp	x24, x23, [sp], #0x40
+00000001000714a8	ret
+00000001000714ac	mov	x0, x19
+00000001000714b0	bl	_objc_msgSend$calcInstallDateFromOldConfig
+00000001000714b4	mov	x29, x29
+00000001000714b8	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000714bc	mov	x8, x0
+00000001000714c0	ldr	x0, [x19, #0x10]
+00000001000714c4	str	x8, [x19, #0x10]
+00000001000714c8	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000714cc	ldp	x0, x2, [x19, #0x8]
+00000001000714d0	adrp	x3, 109 ; 0x1000de000
+00000001000714d4	add	x3, x3, #0x518 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000714d8	bl	"_objc_msgSend$setObject:forKeyedSubscript:"
+00000001000714dc	mov	x0, x19
+00000001000714e0	ldp	x29, x30, [sp, #0x30]
+00000001000714e4	ldp	x20, x19, [sp, #0x20]
+00000001000714e8	ldp	x22, x21, [sp, #0x10]
+00000001000714ec	ldp	x24, x23, [sp], #0x40
+00000001000714f0	b	_objc_msgSend$writeLicenseInfo
+
+-[LicenseManager validateDevTrailEnd]:
+00000001000714f4	stp	x24, x23, [sp, #-0x40]!
+00000001000714f8	stp	x22, x21, [sp, #0x10]
+00000001000714fc	stp	x20, x19, [sp, #0x20]
+0000000100071500	stp	x29, x30, [sp, #0x30]
+0000000100071504	add	x29, sp, #0x30
+0000000100071508	mov	x19, x0
+000000010007150c	adrp	x20, 131 ; 0x1000f4000
+0000000100071510	ldr	x0, [x20, #0x198] ; Objc class ref: Setting
+0000000100071514	bl	_objc_msgSend$passedSinceBuild
+0000000100071518	ldr	x0, [x20, #0x198]
+000000010007151c	bl	_objc_msgSend$sharedInstance
+0000000100071520	mov	x29, x29
+0000000100071524	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071528	mov	x21, x0
+000000010007152c	adrp	x2, 101 ; 0x1000d6000
+0000000100071530	add	x2, x2, #0xbd8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100071534	bl	"_objc_msgSend$get:"
+0000000100071538	mov	x29, x29
+000000010007153c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071540	mov	x20, x0
+0000000100071544	mov	x0, x21
+0000000100071548	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007154c	cbz	x20, 0x1000715ec
+0000000100071550	adrp	x23, 131 ; 0x1000f4000
+0000000100071554	ldr	x0, [x23, #0x240] ; Objc class ref: _OBJC_CLASS_$_NSDate
+0000000100071558	bl	_objc_msgSend$date
+000000010007155c	mov	x29, x29
+0000000100071560	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071564	mov	x21, x0
+0000000100071568	mov	x2, x20
+000000010007156c	bl	"_objc_msgSend$compare:"
+0000000100071570	mov	x22, x0
+0000000100071574	mov	x0, x21
+0000000100071578	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007157c	cmn	x22, #0x1
+0000000100071580	b.eq	0x1000715ec
+0000000100071584	adrp	x8, 131 ; 0x1000f4000
+0000000100071588	ldr	x0, [x8, #0x668] ; Objc class ref: _OBJC_CLASS_$_NSDateInterval
+000000010007158c	bl	0x1000884dc ; symbol stub for: _objc_alloc
+0000000100071590	mov	x21, x0
+0000000100071594	ldr	x0, [x23, #0x240]
+0000000100071598	bl	_objc_msgSend$date
+000000010007159c	mov	x29, x29
+00000001000715a0	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000715a4	mov	x22, x0
+00000001000715a8	mov	x0, x21
+00000001000715ac	mov	x2, x20
+00000001000715b0	mov	x3, x22
+00000001000715b4	bl	"_objc_msgSend$initWithStartDate:endDate:"
+00000001000715b8	mov	x21, x0
+00000001000715bc	bl	_objc_msgSend$duration
+00000001000715c0	fcvtzs	w23, d0
+00000001000715c4	mov	x0, x21
+00000001000715c8	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000715cc	mov	x0, x22
+00000001000715d0	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000715d4	mov	w8, #0xac01
+00000001000715d8	movk	w8, #0x107, lsl #16
+00000001000715dc	cmp	w23, w8
+00000001000715e0	b.lt	0x1000715ec
+00000001000715e4	mov	x0, x19
+00000001000715e8	bl	_objc_msgSend$showTrailEnd
+00000001000715ec	mov	x0, x20
+00000001000715f0	ldp	x29, x30, [sp, #0x30]
+00000001000715f4	ldp	x20, x19, [sp, #0x20]
+00000001000715f8	ldp	x22, x21, [sp, #0x10]
+00000001000715fc	ldp	x24, x23, [sp], #0x40
+0000000100071600	b	0x1000885d8 ; symbol stub for: _objc_release
+
+-[LicenseManager sendPost:data:host:callback:]:
+0000000100071604	sub	sp, sp, #0xc0
+0000000100071608	stp	x28, x27, [sp, #0x60]
+000000010007160c	stp	x26, x25, [sp, #0x70]
+0000000100071610	stp	x24, x23, [sp, #0x80]
+0000000100071614	stp	x22, x21, [sp, #0x90]
+0000000100071618	stp	x20, x19, [sp, #0xa0]
+000000010007161c	stp	x29, x30, [sp, #0xb0]
+0000000100071620	add	x29, sp, #0xb0
+0000000100071624	mov	x22, x5
+0000000100071628	mov	x19, x4
+000000010007162c	mov	x21, x3
+0000000100071630	mov	x20, x2
+0000000100071634	mov	x25, x0
+0000000100071638	mov	x0, x2
+000000010007163c	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100071640	mov	x0, x21
+0000000100071644	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100071648	mov	x0, x19
+000000010007164c	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100071650	mov	x0, x22
+0000000100071654	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100071658	adrp	x8, 131 ; 0x1000f4000
+000000010007165c	ldr	x0, [x8, #0x198] ; Objc class ref: Setting
+0000000100071660	bl	_objc_msgSend$sharedInstance
+0000000100071664	mov	x29, x29
+0000000100071668	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+000000010007166c	mov	x23, x0
+0000000100071670	adrp	x2, 93 ; 0x1000ce000
+0000000100071674	add	x2, x2, #0xdb8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100071678	bl	"_objc_msgSend$getBool:"
+000000010007167c	mov	x24, x0
+0000000100071680	mov	x0, x23
+0000000100071684	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071688	adrp	x8, 109 ; 0x1000de000
+000000010007168c	add	x8, x8, #0x538 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100071690	adrp	x9, 109 ; 0x1000de000
+0000000100071694	add	x9, x9, #0x558 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100071698	cmp	w24, #0x0
+000000010007169c	csel	x23, x9, x8, ne
+00000001000716a0	cbz	x19, 0x1000716b0
+00000001000716a4	mov	x0, x19
+00000001000716a8	bl	0x1000885e4 ; symbol stub for: _objc_retain
+00000001000716ac	mov	x23, x19
+00000001000716b0	adrp	x28, 131 ; 0x1000f4000
+00000001000716b4	ldr	x0, [x28, #0x140] ; Objc class ref: _OBJC_CLASS_$_NSString
+00000001000716b8	stp	x23, x20, [sp]
+00000001000716bc	adrp	x2, 93 ; 0x1000ce000
+00000001000716c0	add	x2, x2, #0xe18 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000716c4	bl	"_objc_msgSend$stringWithFormat:"
+00000001000716c8	mov	x29, x29
+00000001000716cc	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000716d0	mov	x24, x0
+00000001000716d4	adrp	x8, 131 ; 0x1000f4000
+00000001000716d8	ldr	x0, [x8, #0x420] ; Objc class ref: _OBJC_CLASS_$_NSMutableURLRequest
+00000001000716dc	bl	0x1000884dc ; symbol stub for: _objc_alloc
+00000001000716e0	mov	x26, x0
+00000001000716e4	adrp	x8, 131 ; 0x1000f4000
+00000001000716e8	ldr	x0, [x8, #0x130] ; Objc class ref: _OBJC_CLASS_$_NSURL
+00000001000716ec	mov	x2, x24
+00000001000716f0	bl	"_objc_msgSend$URLWithString:"
+00000001000716f4	mov	x29, x29
+00000001000716f8	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000716fc	mov	x27, x0
+0000000100071700	mov	x0, x26
+0000000100071704	mov	x2, x27
+0000000100071708	bl	"_objc_msgSend$initWithURL:"
+000000010007170c	mov	x26, x0
+0000000100071710	mov	x0, x27
+0000000100071714	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071718	adrp	x2, 96 ; 0x1000d1000
+000000010007171c	add	x2, x2, #0x9f8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100071720	mov	x0, x26
+0000000100071724	bl	"_objc_msgSend$setHTTPMethod:"
+0000000100071728	fmov	d0, #30.00000000
+000000010007172c	mov	x0, x26
+0000000100071730	bl	"_objc_msgSend$setTimeoutInterval:"
+0000000100071734	mov	x0, x26
+0000000100071738	mov	w2, #0x4
+000000010007173c	bl	"_objc_msgSend$setCachePolicy:"
+0000000100071740	ldr	x0, [x28, #0x140]
+0000000100071744	bl	0x1000885a8 ; symbol stub for: _objc_opt_class
+0000000100071748	mov	x1, x0
+000000010007174c	mov	x0, x21
+0000000100071750	bl	0x1000885b4 ; symbol stub for: _objc_opt_isKindOfClass
+0000000100071754	tbz	w0, #0x0, 0x100071774
+0000000100071758	mov	x0, x21
+000000010007175c	mov	w2, #0x4
+0000000100071760	bl	"_objc_msgSend$dataUsingEncoding:"
+0000000100071764	mov	x29, x29
+0000000100071768	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+000000010007176c	mov	x27, x0
+0000000100071770	b	0x1000717c4
+0000000100071774	adrp	x8, 131 ; 0x1000f4000
+0000000100071778	ldr	x0, [x8, #0x268] ; Objc class ref: Utils
+000000010007177c	mov	x2, x21
+0000000100071780	bl	"_objc_msgSend$objToJsonString:"
+0000000100071784	mov	x29, x29
+0000000100071788	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+000000010007178c	mov	x28, x0
+0000000100071790	mov	w2, #0x4
+0000000100071794	bl	"_objc_msgSend$dataUsingEncoding:"
+0000000100071798	mov	x29, x29
+000000010007179c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000717a0	mov	x27, x0
+00000001000717a4	mov	x0, x28
+00000001000717a8	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000717ac	adrp	x2, 94 ; 0x1000cf000
+00000001000717b0	add	x2, x2, #0x278 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000717b4	adrp	x3, 94 ; 0x1000cf000
+00000001000717b8	add	x3, x3, #0x2d8 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000717bc	mov	x0, x26
+00000001000717c0	bl	"_objc_msgSend$addValue:forHTTPHeaderField:"
+00000001000717c4	mov	x0, x26
+00000001000717c8	mov	x2, x27
+00000001000717cc	bl	"_objc_msgSend$setHTTPBody:"
+00000001000717d0	adrp	x8, 131 ; 0x1000f4000
+00000001000717d4	ldr	x0, [x8, #0x428] ; Objc class ref: _OBJC_CLASS_$_NSURLSession
+00000001000717d8	bl	_objc_msgSend$sharedSession
+00000001000717dc	mov	x29, x29
+00000001000717e0	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000717e4	mov	x28, x0
+00000001000717e8	adrp	x8, 91 ; 0x1000cc000
+00000001000717ec	ldr	x8, [x8, #0xd0] ; literal pool symbol address: __NSConcreteStackBlock
+00000001000717f0	str	x8, [sp, #0x18]
+00000001000717f4	adrp	x8, 47 ; 0x1000a0000
+00000001000717f8	ldr	d0, [x8, #0xc78]
+00000001000717fc	str	d0, [sp, #0x20]
+0000000100071800	adrp	x8, 0 ; 0x100071000
+0000000100071804	add	x8, x8, #0x8f0
+0000000100071808	adrp	x9, 93 ; 0x1000ce000
+000000010007180c	add	x9, x9, #0x318
+0000000100071810	stp	x8, x9, [sp, #0x28]
+0000000100071814	stp	x19, x25, [sp, #0x38]
+0000000100071818	stp	x20, x21, [sp, #0x48]
+000000010007181c	str	x22, [sp, #0x58]
+0000000100071820	mov	x0, x22
+0000000100071824	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100071828	mov	x0, x21
+000000010007182c	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100071830	mov	x0, x20
+0000000100071834	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100071838	mov	x0, x19
+000000010007183c	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100071840	add	x3, sp, #0x18
+0000000100071844	mov	x0, x28
+0000000100071848	mov	x2, x26
+000000010007184c	bl	"_objc_msgSend$dataTaskWithRequest:completionHandler:"
+0000000100071850	mov	x29, x29
+0000000100071854	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071858	mov	x25, x0
+000000010007185c	bl	_objc_msgSend$resume
+0000000100071860	mov	x0, x25
+0000000100071864	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071868	ldr	x0, [sp, #0x58]
+000000010007186c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071870	ldr	x0, [sp, #0x50]
+0000000100071874	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071878	ldr	x0, [sp, #0x48]
+000000010007187c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071880	ldr	x0, [sp, #0x38]
+0000000100071884	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071888	mov	x0, x22
+000000010007188c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071890	mov	x0, x21
+0000000100071894	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071898	mov	x0, x20
+000000010007189c	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000718a0	mov	x0, x28
+00000001000718a4	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000718a8	mov	x0, x27
+00000001000718ac	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000718b0	mov	x0, x26
+00000001000718b4	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000718b8	mov	x0, x24
+00000001000718bc	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000718c0	mov	x0, x23
+00000001000718c4	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000718c8	mov	x0, x19
+00000001000718cc	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000718d0	ldp	x29, x30, [sp, #0xb0]
+00000001000718d4	ldp	x20, x19, [sp, #0xa0]
+00000001000718d8	ldp	x22, x21, [sp, #0x90]
+00000001000718dc	ldp	x24, x23, [sp, #0x80]
+00000001000718e0	ldp	x26, x25, [sp, #0x70]
+00000001000718e4	ldp	x28, x27, [sp, #0x60]
+00000001000718e8	add	sp, sp, #0xc0
+00000001000718ec	ret
+___46-[LicenseManager sendPost:data:host:callback:]_block_invoke:
+00000001000718f0	stp	x26, x25, [sp, #-0x50]!
+00000001000718f4	stp	x24, x23, [sp, #0x10]
+00000001000718f8	stp	x22, x21, [sp, #0x20]
+00000001000718fc	stp	x20, x19, [sp, #0x30]
+0000000100071900	stp	x29, x30, [sp, #0x40]
+0000000100071904	add	x29, sp, #0x40
+0000000100071908	mov	x21, x3
+000000010007190c	mov	x20, x2
+0000000100071910	mov	x19, x1
+0000000100071914	mov	x22, x0
+0000000100071918	mov	x0, x1
+000000010007191c	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100071920	mov	x0, x20
+0000000100071924	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100071928	mov	x0, x21
+000000010007192c	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100071930	cbz	x21, 0x1000719bc
+0000000100071934	ldr	x8, [x22, #0x20]
+0000000100071938	cbnz	x8, 0x100071988
+000000010007193c	adrp	x8, 131 ; 0x1000f4000
+0000000100071940	ldr	x0, [x8, #0x198] ; Objc class ref: Setting
+0000000100071944	bl	_objc_msgSend$sharedInstance
+0000000100071948	mov	x29, x29
+000000010007194c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071950	mov	x23, x0
+0000000100071954	adrp	x2, 93 ; 0x1000ce000
+0000000100071958	add	x2, x2, #0xdb8 ; Objc cfstring ref: @"bad cfstring ref"
+000000010007195c	bl	"_objc_msgSend$getBool:"
+0000000100071960	mov	x24, x0
+0000000100071964	mov	x0, x23
+0000000100071968	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007196c	cbz	w24, 0x100071988
+0000000100071970	ldp	x0, x2, [x22, #0x28]
+0000000100071974	ldp	x3, x5, [x22, #0x38]
+0000000100071978	adrp	x4, 109 ; 0x1000de000
+000000010007197c	add	x4, x4, #0x578 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100071980	bl	"_objc_msgSend$sendPost:data:host:callback:"
+0000000100071984	b	0x100071ad4
+0000000100071988	ldr	x22, [x22, #0x40]
+000000010007198c	mov	x0, x21
+0000000100071990	bl	_objc_msgSend$localizedDescription
+0000000100071994	mov	x29, x29
+0000000100071998	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+000000010007199c	mov	x23, x0
+00000001000719a0	ldr	x8, [x22, #0x10]
+00000001000719a4	mov	x0, x22
+00000001000719a8	mov	w1, #0x0
+00000001000719ac	mov	x2, x23
+00000001000719b0	blr	x8
+00000001000719b4	mov	x0, x23
+00000001000719b8	b	0x100071ad0
+00000001000719bc	mov	x0, x20
+00000001000719c0	bl	0x1000885e4 ; symbol stub for: _objc_retain
+00000001000719c4	cbz	x19, 0x100071aa4
+00000001000719c8	mov	x0, x19
+00000001000719cc	bl	_objc_msgSend$length
+00000001000719d0	cbz	x0, 0x100071aa4
+00000001000719d4	adrp	x8, 131 ; 0x1000f4000
+00000001000719d8	ldr	x0, [x8, #0x140] ; Objc class ref: _OBJC_CLASS_$_NSString
+00000001000719dc	bl	0x1000884dc ; symbol stub for: _objc_alloc
+00000001000719e0	mov	x2, x19
+00000001000719e4	mov	w3, #0x4
+00000001000719e8	bl	"_objc_msgSend$initWithData:encoding:"
+00000001000719ec	mov	x23, x0
+00000001000719f0	bl	0x1000885e4 ; symbol stub for: _objc_retain
+00000001000719f4	mov	x0, x20
+00000001000719f8	bl	_objc_msgSend$allHeaderFields
+00000001000719fc	mov	x29, x29
+0000000100071a00	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071a04	mov	x24, x0
+0000000100071a08	adrp	x2, 94 ; 0x1000cf000
+0000000100071a0c	add	x2, x2, #0x2d8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100071a10	bl	"_objc_msgSend$objectForKeyedSubscript:"
+0000000100071a14	mov	x29, x29
+0000000100071a18	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071a1c	mov	x25, x0
+0000000100071a20	adrp	x2, 94 ; 0x1000cf000
+0000000100071a24	add	x2, x2, #0x278 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100071a28	bl	"_objc_msgSend$hasPrefix:"
+0000000100071a2c	mov	x26, x0
+0000000100071a30	mov	x0, x25
+0000000100071a34	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071a38	mov	x0, x24
+0000000100071a3c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071a40	mov	x24, x23
+0000000100071a44	cbz	w26, 0x100071a6c
+0000000100071a48	adrp	x8, 131 ; 0x1000f4000
+0000000100071a4c	ldr	x0, [x8, #0x268] ; Objc class ref: Utils
+0000000100071a50	mov	x2, x23
+0000000100071a54	bl	"_objc_msgSend$jsonStringToObject:"
+0000000100071a58	mov	x29, x29
+0000000100071a5c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071a60	mov	x24, x0
+0000000100071a64	mov	x0, x23
+0000000100071a68	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071a6c	ldr	x22, [x22, #0x40]
+0000000100071a70	mov	x0, x20
+0000000100071a74	bl	_objc_msgSend$statusCode
+0000000100071a78	cmp	x0, #0xc8
+0000000100071a7c	cset	w1, eq
+0000000100071a80	ldr	x8, [x22, #0x10]
+0000000100071a84	mov	x0, x22
+0000000100071a88	mov	x2, x24
+0000000100071a8c	blr	x8
+0000000100071a90	mov	x0, x24
+0000000100071a94	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071a98	mov	x0, x23
+0000000100071a9c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071aa0	b	0x100071acc
+0000000100071aa4	ldr	x22, [x22, #0x40]
+0000000100071aa8	mov	x0, x20
+0000000100071aac	bl	_objc_msgSend$statusCode
+0000000100071ab0	cmp	x0, #0xc8
+0000000100071ab4	cset	w1, eq
+0000000100071ab8	ldr	x8, [x22, #0x10]
+0000000100071abc	adrp	x2, 93 ; 0x1000ce000
+0000000100071ac0	add	x2, x2, #0xaf8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100071ac4	mov	x0, x22
+0000000100071ac8	blr	x8
+0000000100071acc	mov	x0, x20
+0000000100071ad0	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071ad4	mov	x0, x21
+0000000100071ad8	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071adc	mov	x0, x20
+0000000100071ae0	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071ae4	mov	x0, x19
+0000000100071ae8	ldp	x29, x30, [sp, #0x40]
+0000000100071aec	ldp	x20, x19, [sp, #0x30]
+0000000100071af0	ldp	x22, x21, [sp, #0x20]
+0000000100071af4	ldp	x24, x23, [sp, #0x10]
+0000000100071af8	ldp	x26, x25, [sp], #0x50
+0000000100071afc	b	0x1000885d8 ; symbol stub for: _objc_release
+
+-[LicenseManager version]:
+0000000100071b00	sub	sp, sp, #0x40
+0000000100071b04	stp	x22, x21, [sp, #0x10]
+0000000100071b08	stp	x20, x19, [sp, #0x20]
+0000000100071b0c	stp	x29, x30, [sp, #0x30]
+0000000100071b10	add	x29, sp, #0x30
+0000000100071b14	adrp	x8, 131 ; 0x1000f4000
+0000000100071b18	ldr	x19, [x8, #0x140] ; Objc class ref: _OBJC_CLASS_$_NSString
+0000000100071b1c	adrp	x8, 131 ; 0x1000f4000
+0000000100071b20	ldr	x0, [x8, #0x198] ; Objc class ref: Setting
+0000000100071b24	bl	_objc_msgSend$sharedInstance
+0000000100071b28	mov	x29, x29
+0000000100071b2c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071b30	mov	x20, x0
+0000000100071b34	bl	_objc_msgSend$getAppVersion
+0000000100071b38	mov	x29, x29
+0000000100071b3c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071b40	mov	x21, x0
+0000000100071b44	str	x0, [sp]
+0000000100071b48	adrp	x2, 109 ; 0x1000de000
+0000000100071b4c	add	x2, x2, #0x598 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100071b50	mov	x0, x19
+0000000100071b54	bl	"_objc_msgSend$stringWithFormat:"
+0000000100071b58	mov	x29, x29
+0000000100071b5c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071b60	mov	x19, x0
+0000000100071b64	mov	x0, x21
+0000000100071b68	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071b6c	mov	x0, x20
+0000000100071b70	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071b74	mov	x0, x19
+0000000100071b78	ldp	x29, x30, [sp, #0x30]
+0000000100071b7c	ldp	x20, x19, [sp, #0x20]
+0000000100071b80	ldp	x22, x21, [sp, #0x10]
+0000000100071b84	add	sp, sp, #0x40
+0000000100071b88	b	0x100088500 ; symbol stub for: _objc_autoreleaseReturnValue
+
+-[LicenseManager deviceLabel]:
+0000000100071b8c	sub	sp, sp, #0x40
+0000000100071b90	stp	x22, x21, [sp, #0x10]
+0000000100071b94	stp	x20, x19, [sp, #0x20]
+0000000100071b98	stp	x29, x30, [sp, #0x30]
+0000000100071b9c	add	x29, sp, #0x30
+0000000100071ba0	adrp	x8, 131 ; 0x1000f4000
+0000000100071ba4	ldr	x19, [x8, #0x140] ; Objc class ref: _OBJC_CLASS_$_NSString
+0000000100071ba8	adrp	x8, 131 ; 0x1000f4000
+0000000100071bac	ldr	x0, [x8, #0x718] ; Objc class ref: _OBJC_CLASS_$_NSHost
+0000000100071bb0	bl	_objc_msgSend$currentHost
+0000000100071bb4	mov	x29, x29
+0000000100071bb8	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071bbc	mov	x20, x0
+0000000100071bc0	bl	_objc_msgSend$localizedName
+0000000100071bc4	mov	x29, x29
+0000000100071bc8	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071bcc	mov	x21, x0
+0000000100071bd0	bl	0x1000881b8 ; symbol stub for: _NSUserName
+0000000100071bd4	mov	x29, x29
+0000000100071bd8	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071bdc	mov	x22, x0
+0000000100071be0	stp	x21, x0, [sp]
+0000000100071be4	adrp	x2, 109 ; 0x1000de000
+0000000100071be8	add	x2, x2, #0x5b8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100071bec	mov	x0, x19
+0000000100071bf0	bl	"_objc_msgSend$stringWithFormat:"
+0000000100071bf4	mov	x29, x29
+0000000100071bf8	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071bfc	mov	x19, x0
+0000000100071c00	mov	x0, x22
+0000000100071c04	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071c08	mov	x0, x21
+0000000100071c0c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071c10	mov	x0, x20
+0000000100071c14	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071c18	mov	x0, x19
+0000000100071c1c	ldp	x29, x30, [sp, #0x30]
+0000000100071c20	ldp	x20, x19, [sp, #0x20]
+0000000100071c24	ldp	x22, x21, [sp, #0x10]
+0000000100071c28	add	sp, sp, #0x40
+0000000100071c2c	b	0x100088500 ; symbol stub for: _objc_autoreleaseReturnValue
+
++[LicenseManager rawMachineId]:
+0000000100071c30	stp	x22, x21, [sp, #-0x30]!
+0000000100071c34	stp	x20, x19, [sp, #0x10]
+0000000100071c38	stp	x29, x30, [sp, #0x20]
+0000000100071c3c	add	x29, sp, #0x20
+0000000100071c40	adrp	x21, 134 ; 0x1000f7000
+0000000100071c44	ldr	x19, [x21, #0xcc8]
+0000000100071c48	cbz	x19, 0x100071c58
+0000000100071c4c	mov	x0, x19
+0000000100071c50	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100071c54	b	0x100071cd0
+0000000100071c58	adrp	x8, 91 ; 0x1000cc000
+0000000100071c5c	ldr	x8, [x8, #0x20] ; literal pool symbol address: _kIOMasterPortDefault
+0000000100071c60	ldr	w19, [x8]
+0000000100071c64	adrp	x0, 60 ; 0x1000ad000
+0000000100071c68	add	x0, x0, #0x197 ; literal pool for: "IOPlatformExpertDevice"
+0000000100071c6c	bl	0x100088110 ; symbol stub for: _IOServiceMatching
+0000000100071c70	mov	x1, x0
+0000000100071c74	mov	x0, x19
+0000000100071c78	bl	0x100088104 ; symbol stub for: _IOServiceGetMatchingService
+0000000100071c7c	cbz	w0, 0x100071ccc
+0000000100071c80	mov	x19, x0
+0000000100071c84	adrp	x8, 91 ; 0x1000cc000
+0000000100071c88	ldr	x8, [x8, #0x340] ; literal pool symbol address: _kCFAllocatorDefault
+0000000100071c8c	ldr	x2, [x8]
+0000000100071c90	adrp	x1, 109 ; 0x1000de000
+0000000100071c94	add	x1, x1, #0x5d8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100071c98	mov	w3, #0x0
+0000000100071c9c	bl	0x1000880f8 ; symbol stub for: _IORegistryEntryCreateCFProperty
+0000000100071ca0	cbz	x0, 0x100071ccc
+0000000100071ca4	mov	x20, x0
+0000000100071ca8	mov	x0, x19
+0000000100071cac	bl	0x1000880ec ; symbol stub for: _IOObjectRelease
+0000000100071cb0	mov	x0, x20
+0000000100071cb4	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100071cb8	ldr	x0, [x21, #0xcc8]
+0000000100071cbc	str	x20, [x21, #0xcc8]
+0000000100071cc0	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071cc4	ldr	x19, [x21, #0xcc8]
+0000000100071cc8	b	0x100071c4c
+0000000100071ccc	mov	x19, #0x0
+0000000100071cd0	mov	x0, x19
+0000000100071cd4	ldp	x29, x30, [sp, #0x20]
+0000000100071cd8	ldp	x20, x19, [sp, #0x10]
+0000000100071cdc	ldp	x22, x21, [sp], #0x30
+0000000100071ce0	b	0x100088500 ; symbol stub for: _objc_autoreleaseReturnValue
+
+-[LicenseManager fingerPrintOld]:
+0000000100071ce4	adrp	x0, 109 ; 0x1000de000
+0000000100071ce8	add	x0, x0, #0x5f8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100071cec	ret
+
+-[LicenseManager fingerPrintNew]:
+0000000100071cf0	stp	x24, x23, [sp, #-0x40]!
+0000000100071cf4	stp	x22, x21, [sp, #0x10]
+0000000100071cf8	stp	x20, x19, [sp, #0x20]
+0000000100071cfc	stp	x29, x30, [sp, #0x30]
+0000000100071d00	add	x29, sp, #0x30
+0000000100071d04	ldr	x21, [x0, #0x20]
+0000000100071d08	cbz	x21, 0x100071d18
+0000000100071d0c	mov	x0, x21
+0000000100071d10	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100071d14	b	0x100071dec
+0000000100071d18	mov	x19, x0
+0000000100071d1c	adrp	x8, 131 ; 0x1000f4000
+0000000100071d20	ldr	x0, [x8, #0x1d8] ; Objc class ref: LicenseManager
+0000000100071d24	bl	_objc_msgSend$rawMachineId
+0000000100071d28	mov	x29, x29
+0000000100071d2c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071d30	mov	x20, x0
+0000000100071d34	cbnz	x0, 0x100071d4c
+0000000100071d38	mov	x0, x19
+0000000100071d3c	bl	_objc_msgSend$deviceLabel
+0000000100071d40	mov	x29, x29
+0000000100071d44	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071d48	mov	x20, x0
+0000000100071d4c	adrp	x8, 131 ; 0x1000f4000
+0000000100071d50	ldr	x0, [x8, #0x138] ; Objc class ref: _OBJC_CLASS_$_NSCharacterSet
+0000000100071d54	adrp	x2, 109 ; 0x1000de000
+0000000100071d58	add	x2, x2, #0x618 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100071d5c	bl	"_objc_msgSend$characterSetWithCharactersInString:"
+0000000100071d60	mov	x29, x29
+0000000100071d64	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071d68	mov	x22, x0
+0000000100071d6c	adrp	x8, 131 ; 0x1000f4000
+0000000100071d70	ldr	x0, [x8, #0x720] ; Objc class ref: Crypto
+0000000100071d74	mov	x2, x20
+0000000100071d78	bl	"_objc_msgSend$hash:"
+0000000100071d7c	mov	x29, x29
+0000000100071d80	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071d84	mov	x21, x0
+0000000100071d88	mov	x2, x22
+0000000100071d8c	bl	"_objc_msgSend$componentsSeparatedByCharactersInSet:"
+0000000100071d90	mov	x29, x29
+0000000100071d94	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071d98	mov	x23, x0
+0000000100071d9c	adrp	x2, 109 ; 0x1000de000
+0000000100071da0	add	x2, x2, #0x638 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100071da4	bl	"_objc_msgSend$componentsJoinedByString:"
+0000000100071da8	mov	x29, x29
+0000000100071dac	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071db0	ldr	x8, [x19, #0x20]
+0000000100071db4	str	x0, [x19, #0x20]
+0000000100071db8	mov	x0, x8
+0000000100071dbc	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071dc0	mov	x0, x23
+0000000100071dc4	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071dc8	mov	x0, x21
+0000000100071dcc	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071dd0	ldr	x21, [x19, #0x20]
+0000000100071dd4	mov	x0, x21
+0000000100071dd8	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100071ddc	mov	x0, x22
+0000000100071de0	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071de4	mov	x0, x20
+0000000100071de8	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071dec	mov	x0, x21
+0000000100071df0	ldp	x29, x30, [sp, #0x30]
+0000000100071df4	ldp	x20, x19, [sp, #0x20]
+0000000100071df8	ldp	x22, x21, [sp, #0x10]
+0000000100071dfc	ldp	x24, x23, [sp], #0x40
+0000000100071e00	b	0x100088500 ; symbol stub for: _objc_autoreleaseReturnValue
+
+-[LicenseManager validateEmail:]:
+0000000100071e04	adrp	x3, 109 ; 0x1000de000
+0000000100071e08	add	x3, x3, #0x658 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100071e0c	b	"_objc_msgSend$testRegexpFor:with:"
+
+-[LicenseManager testRegexpFor:with:]:
+0000000100071e10	stp	x22, x21, [sp, #-0x30]!
+0000000100071e14	stp	x20, x19, [sp, #0x10]
+0000000100071e18	stp	x29, x30, [sp, #0x20]
+0000000100071e1c	add	x29, sp, #0x20
+0000000100071e20	mov	x19, x3
+0000000100071e24	mov	x20, x2
+0000000100071e28	adrp	x8, 131 ; 0x1000f4000
+0000000100071e2c	ldr	x21, [x8, #0x588] ; Objc class ref: _OBJC_CLASS_$_NSRegularExpression
+0000000100071e30	mov	x0, x3
+0000000100071e34	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100071e38	mov	x0, x20
+0000000100071e3c	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100071e40	mov	x0, x21
+0000000100071e44	bl	0x1000884dc ; symbol stub for: _objc_alloc
+0000000100071e48	mov	x2, x19
+0000000100071e4c	mov	w3, #0x10
+0000000100071e50	mov	x4, #0x0
+0000000100071e54	bl	"_objc_msgSend$initWithPattern:options:error:"
+0000000100071e58	mov	x21, x0
+0000000100071e5c	mov	x0, x19
+0000000100071e60	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071e64	mov	x0, x20
+0000000100071e68	bl	_objc_msgSend$length
+0000000100071e6c	mov	x5, x0
+0000000100071e70	mov	x0, x21
+0000000100071e74	mov	x2, x20
+0000000100071e78	mov	x3, #0x0
+0000000100071e7c	mov	x4, #0x0
+0000000100071e80	bl	"_objc_msgSend$numberOfMatchesInString:options:range:"
+0000000100071e84	mov	x19, x0
+0000000100071e88	mov	x0, x20
+0000000100071e8c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071e90	cmp	x19, #0x0
+0000000100071e94	cset	w19, ne
+0000000100071e98	mov	x0, x21
+0000000100071e9c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071ea0	mov	x0, x19
+0000000100071ea4	ldp	x29, x30, [sp, #0x20]
+0000000100071ea8	ldp	x20, x19, [sp, #0x10]
+0000000100071eac	ldp	x22, x21, [sp], #0x30
+0000000100071eb0	ret
+
+-[LicenseManager replace:with:in:]:
+0000000100071eb4	stp	x22, x21, [sp, #-0x30]!
+0000000100071eb8	stp	x20, x19, [sp, #0x10]
+0000000100071ebc	stp	x29, x30, [sp, #0x20]
+0000000100071ec0	add	x29, sp, #0x20
+0000000100071ec4	mov	x19, x4
+0000000100071ec8	mov	x20, x2
+0000000100071ecc	adrp	x8, 131 ; 0x1000f4000
+0000000100071ed0	ldr	x21, [x8, #0x588] ; Objc class ref: _OBJC_CLASS_$_NSRegularExpression
+0000000100071ed4	mov	x0, x4
+0000000100071ed8	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100071edc	mov	x0, x20
+0000000100071ee0	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100071ee4	mov	x0, x21
+0000000100071ee8	bl	0x1000884dc ; symbol stub for: _objc_alloc
+0000000100071eec	mov	x2, x20
+0000000100071ef0	mov	w3, #0x10
+0000000100071ef4	mov	x4, #0x0
+0000000100071ef8	bl	"_objc_msgSend$initWithPattern:options:error:"
+0000000100071efc	mov	x21, x0
+0000000100071f00	mov	x0, x20
+0000000100071f04	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071f08	mov	x0, x19
+0000000100071f0c	bl	_objc_msgSend$length
+0000000100071f10	mov	x5, x0
+0000000100071f14	adrp	x6, 93 ; 0x1000ce000
+0000000100071f18	add	x6, x6, #0xaf8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100071f1c	mov	x0, x21
+0000000100071f20	mov	x2, x19
+0000000100071f24	mov	x3, #0x0
+0000000100071f28	mov	x4, #0x0
+0000000100071f2c	bl	"_objc_msgSend$stringByReplacingMatchesInString:options:range:withTemplate:"
+0000000100071f30	mov	x29, x29
+0000000100071f34	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071f38	mov	x20, x0
+0000000100071f3c	mov	x0, x19
+0000000100071f40	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071f44	mov	x0, x21
+0000000100071f48	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100071f4c	mov	x0, x20
+0000000100071f50	ldp	x29, x30, [sp, #0x20]
+0000000100071f54	ldp	x20, x19, [sp, #0x10]
+0000000100071f58	ldp	x22, x21, [sp], #0x30
+0000000100071f5c	b	0x100088500 ; symbol stub for: _objc_autoreleaseReturnValue
+
+-[LicenseManager genCheckSum:]:
+0000000100071f60	sub	sp, sp, #0x70
+0000000100071f64	stp	x28, x27, [sp, #0x10]
+0000000100071f68	stp	x26, x25, [sp, #0x20]
+0000000100071f6c	stp	x24, x23, [sp, #0x30]
+0000000100071f70	stp	x22, x21, [sp, #0x40]
+0000000100071f74	stp	x20, x19, [sp, #0x50]
+0000000100071f78	stp	x29, x30, [sp, #0x60]
+0000000100071f7c	add	x29, sp, #0x60
+0000000100071f80	mov	x19, x2
+0000000100071f84	mov	x0, x2
+0000000100071f88	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100071f8c	adrp	x8, 131 ; 0x1000f4000
+0000000100071f90	ldr	x0, [x8, #0x3f0] ; Objc class ref: _OBJC_CLASS_$_NSMutableString
+0000000100071f94	bl	0x1000885c0 ; symbol stub for: _objc_opt_new
+0000000100071f98	mov	x20, x0
+0000000100071f9c	mov	x26, #0x0
+0000000100071fa0	mov	w8, #0x1
+0000000100071fa4	adrp	x24, 131 ; 0x1000f4000
+0000000100071fa8	adrp	x21, 106 ; 0x1000db000
+0000000100071fac	add	x21, x21, #0xd98 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100071fb0	adrp	x22, 109 ; 0x1000de000
+0000000100071fb4	add	x22, x22, #0x678 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100071fb8	mov	w27, #0x0
+0000000100071fbc	mov	x25, x8
+0000000100071fc0	mov	x28, #-0x2
+0000000100071fc4	ldr	x23, [x24, #0x140]
+0000000100071fc8	add	x28, x28, #0x2
+0000000100071fcc	add	x2, x28, x26
+0000000100071fd0	mov	x0, x19
+0000000100071fd4	bl	"_objc_msgSend$characterAtIndex:"
+0000000100071fd8	str	x0, [sp]
+0000000100071fdc	mov	x0, x23
+0000000100071fe0	mov	x2, x21
+0000000100071fe4	bl	"_objc_msgSend$stringWithFormat:"
+0000000100071fe8	mov	x29, x29
+0000000100071fec	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100071ff0	mov	x23, x0
+0000000100071ff4	mov	x0, x22
+0000000100071ff8	mov	x2, x23
+0000000100071ffc	bl	"_objc_msgSend$rangeOfString:"
+0000000100072000	add	w27, w27, w0
+0000000100072004	mov	x0, x23
+0000000100072008	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007200c	cmp	x28, #0xe
+0000000100072010	b.lo	0x100071fc4
+0000000100072014	sxtw	x23, w27
+0000000100072018	mov	x0, x22
+000000010007201c	bl	_objc_msgSend$length
+0000000100072020	udiv	x8, x23, x0
+0000000100072024	msub	x2, x8, x0, x23
+0000000100072028	mov	x0, x22
+000000010007202c	bl	"_objc_msgSend$characterAtIndex:"
+0000000100072030	str	x0, [sp]
+0000000100072034	mov	x0, x20
+0000000100072038	mov	x2, x21
+000000010007203c	bl	"_objc_msgSend$appendFormat:"
+0000000100072040	mov	w8, #0x0
+0000000100072044	mov	w26, #0x1
+0000000100072048	tbnz	w25, #0x0, 0x100071fb8
+000000010007204c	mov	x0, x19
+0000000100072050	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072054	mov	x0, x20
+0000000100072058	ldp	x29, x30, [sp, #0x60]
+000000010007205c	ldp	x20, x19, [sp, #0x50]
+0000000100072060	ldp	x22, x21, [sp, #0x40]
+0000000100072064	ldp	x24, x23, [sp, #0x30]
+0000000100072068	ldp	x26, x25, [sp, #0x20]
+000000010007206c	ldp	x28, x27, [sp, #0x10]
+0000000100072070	add	sp, sp, #0x70
+0000000100072074	b	0x100088500 ; symbol stub for: _objc_autoreleaseReturnValue
+
+-[LicenseManager quickValidateLicense:]:
+0000000100072078	sub	sp, sp, #0x80
+000000010007207c	stp	x26, x25, [sp, #0x30]
+0000000100072080	stp	x24, x23, [sp, #0x40]
+0000000100072084	stp	x22, x21, [sp, #0x50]
+0000000100072088	stp	x20, x19, [sp, #0x60]
+000000010007208c	stp	x29, x30, [sp, #0x70]
+0000000100072090	add	x29, sp, #0x70
+0000000100072094	mov	x19, x2
+0000000100072098	mov	x23, x0
+000000010007209c	mov	x0, x2
+00000001000720a0	bl	0x1000885e4 ; symbol stub for: _objc_retain
+00000001000720a4	adrp	x3, 108 ; 0x1000de000
+00000001000720a8	add	x3, x3, #0x698 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000720ac	mov	x0, x23
+00000001000720b0	mov	x2, x19
+00000001000720b4	bl	"_objc_msgSend$testRegexpFor:with:"
+00000001000720b8	tbz	w0, #0x0, 0x1000721a0
+00000001000720bc	adrp	x2, 100 ; 0x1000d6000
+00000001000720c0	add	x2, x2, #0xfd8 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000720c4	adrp	x22, 92 ; 0x1000ce000
+00000001000720c8	add	x22, x22, #0xaf8 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000720cc	mov	x0, x19
+00000001000720d0	mov	x3, x22
+00000001000720d4	bl	"_objc_msgSend$stringByReplacingOccurrencesOfString:withString:"
+00000001000720d8	mov	x29, x29
+00000001000720dc	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000720e0	mov	x20, x0
+00000001000720e4	adrp	x8, 130 ; 0x1000f4000
+00000001000720e8	ldr	x0, [x8, #0x138] ; Objc class ref: _OBJC_CLASS_$_NSCharacterSet
+00000001000720ec	adrp	x2, 108 ; 0x1000de000
+00000001000720f0	add	x2, x2, #0x678 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000720f4	bl	"_objc_msgSend$characterSetWithCharactersInString:"
+00000001000720f8	mov	x29, x29
+00000001000720fc	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072100	mov	x21, x0
+0000000100072104	mov	x0, x19
+0000000100072108	mov	x2, x21
+000000010007210c	bl	"_objc_msgSend$componentsSeparatedByCharactersInSet:"
+0000000100072110	mov	x29, x29
+0000000100072114	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072118	mov	x24, x0
+000000010007211c	mov	x2, x22
+0000000100072120	bl	"_objc_msgSend$componentsJoinedByString:"
+0000000100072124	mov	x29, x29
+0000000100072128	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+000000010007212c	mov	x25, x0
+0000000100072130	mov	x2, x22
+0000000100072134	bl	"_objc_msgSend$isEqualToString:"
+0000000100072138	mov	x22, x0
+000000010007213c	mov	x0, x25
+0000000100072140	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072144	mov	x0, x24
+0000000100072148	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007214c	cbz	w22, 0x1000721f4
+0000000100072150	adrp	x0, 48 ; 0x1000a2000
+0000000100072154	add	x0, x0, #0x45d ; literal pool for: "abnerworks.typora.plist"
+0000000100072158	adrp	x1, 48 ; 0x1000a2000
+000000010007215c	add	x1, x1, #0x475 ; literal pool for: "userOp"
+0000000100072160	bl	0x10008868c ; symbol stub for: _os_log_create
+0000000100072164	mov	x22, x0
+0000000100072168	mov	w1, #0x1
+000000010007216c	bl	0x100088698 ; symbol stub for: _os_log_type_enabled
+0000000100072170	cbz	w0, 0x1000722b4
+0000000100072174	strh	wzr, [sp, #0x10]
+0000000100072178	adrp	x0, -114 ; 0x100000000
+000000010007217c	add	x0, x0, #0x0
+0000000100072180	adrp	x3, 79 ; 0x1000c1000
+0000000100072184	add	x3, x3, #0xc4a ; literal pool for: "contains illegal char"
+0000000100072188	add	x4, sp, #0x10
+000000010007218c	mov	x1, x22
+0000000100072190	mov	w2, #0x1
+0000000100072194	mov	w5, #0x2
+0000000100072198	bl	0x10008829c ; symbol stub for: __os_log_impl
+000000010007219c	b	0x1000722b4
+00000001000721a0	adrp	x0, 48 ; 0x1000a2000
+00000001000721a4	add	x0, x0, #0x45d ; literal pool for: "abnerworks.typora.plist"
+00000001000721a8	adrp	x1, 48 ; 0x1000a2000
+00000001000721ac	add	x1, x1, #0x475 ; literal pool for: "userOp"
+00000001000721b0	bl	0x10008868c ; symbol stub for: _os_log_create
+00000001000721b4	mov	x20, x0
+00000001000721b8	mov	w1, #0x1
+00000001000721bc	bl	0x100088698 ; symbol stub for: _os_log_type_enabled
+00000001000721c0	cbz	w0, 0x1000721ec
+00000001000721c4	strh	wzr, [sp, #0x20]
+00000001000721c8	adrp	x0, -114 ; 0x100000000
+00000001000721cc	add	x0, x0, #0x0
+00000001000721d0	adrp	x3, 79 ; 0x1000c1000
+00000001000721d4	add	x3, x3, #0xc2d ; literal pool for: "invalid license pattern char"
+00000001000721d8	add	x4, sp, #0x20
+00000001000721dc	mov	x1, x20
+00000001000721e0	mov	w2, #0x1
+00000001000721e4	mov	w5, #0x2
+00000001000721e8	bl	0x10008829c ; symbol stub for: __os_log_impl
+00000001000721ec	mov	w23, #0x0
+00000001000721f0	b	0x1000722c8
+00000001000721f4	mov	x0, x20
+00000001000721f8	bl	_objc_msgSend$length
+00000001000721fc	cmp	x0, #0x18
+0000000100072200	b.hs	0x10007220c
+0000000100072204	mov	w23, #0x0
+0000000100072208	b	0x1000722c0
+000000010007220c	mov	x0, x20
+0000000100072210	mov	w2, #0x16
+0000000100072214	bl	"_objc_msgSend$substringFromIndex:"
+0000000100072218	mov	x29, x29
+000000010007221c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072220	mov	x22, x0
+0000000100072224	mov	x0, x23
+0000000100072228	mov	x2, x20
+000000010007222c	bl	"_objc_msgSend$genCheckSum:"
+0000000100072230	mov	x29, x29
+0000000100072234	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072238	mov	x23, x0
+000000010007223c	mov	x0, x22
+0000000100072240	mov	x2, x23
+0000000100072244	bl	"_objc_msgSend$isEqualToString:"
+0000000100072248	mov	x24, x0
+000000010007224c	mov	x0, x23
+0000000100072250	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072254	tbz	w24, #0x0, 0x100072260
+0000000100072258	mov	w23, #0x1
+000000010007225c	b	0x1000722b8
+0000000100072260	adrp	x0, 48 ; 0x1000a2000
+0000000100072264	add	x0, x0, #0x45d ; literal pool for: "abnerworks.typora.plist"
+0000000100072268	adrp	x1, 48 ; 0x1000a2000
+000000010007226c	add	x1, x1, #0x475 ; literal pool for: "userOp"
+0000000100072270	bl	0x10008868c ; symbol stub for: _os_log_create
+0000000100072274	mov	x23, x0
+0000000100072278	mov	w1, #0x1
+000000010007227c	bl	0x100088698 ; symbol stub for: _os_log_type_enabled
+0000000100072280	cbz	w0, 0x1000722ac
+0000000100072284	strh	wzr, [sp]
+0000000100072288	adrp	x0, -114 ; 0x100000000
+000000010007228c	add	x0, x0, #0x0
+0000000100072290	adrp	x3, 79 ; 0x1000c1000
+0000000100072294	add	x3, x3, #0xc60 ; literal pool for: "checksum failed"
+0000000100072298	mov	x4, sp
+000000010007229c	mov	x1, x23
+00000001000722a0	mov	w2, #0x1
+00000001000722a4	mov	w5, #0x2
+00000001000722a8	bl	0x10008829c ; symbol stub for: __os_log_impl
+00000001000722ac	mov	x0, x23
+00000001000722b0	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000722b4	mov	w23, #0x0
+00000001000722b8	mov	x0, x22
+00000001000722bc	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000722c0	mov	x0, x21
+00000001000722c4	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000722c8	mov	x0, x20
+00000001000722cc	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000722d0	mov	x0, x19
+00000001000722d4	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000722d8	mov	x0, x23
+00000001000722dc	ldp	x29, x30, [sp, #0x70]
+00000001000722e0	ldp	x20, x19, [sp, #0x60]
+00000001000722e4	ldp	x22, x21, [sp, #0x50]
+00000001000722e8	ldp	x24, x23, [sp, #0x40]
+00000001000722ec	ldp	x26, x25, [sp, #0x30]
+00000001000722f0	add	sp, sp, #0x80
+00000001000722f4	ret
+
+-[LicenseManager readLicenseInfo]:
+00000001000722f8	stp	x24, x23, [sp, #-0x40]!
+00000001000722fc	stp	x22, x21, [sp, #0x10]
+0000000100072300	stp	x20, x19, [sp, #0x20]
+0000000100072304	stp	x29, x30, [sp, #0x30]
+0000000100072308	add	x29, sp, #0x30
+000000010007230c	mov	x19, x0
+0000000100072310	bl	_objc_msgSend$recordFilePathNew
+0000000100072314	mov	x29, x29
+0000000100072318	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+000000010007231c	mov	x20, x0
+0000000100072320	mov	x0, x19
+0000000100072324	mov	x2, x20
+0000000100072328	bl	"_objc_msgSend$_readLicenseInfo:"
+000000010007232c	mov	x29, x29
+0000000100072330	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072334	ldr	x8, [x19, #0x8]
+0000000100072338	str	x0, [x19, #0x8]
+000000010007233c	mov	x0, x8
+0000000100072340	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072344	mov	x0, x20
+0000000100072348	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007234c	adrp	x23, 130 ; 0x1000f4000
+0000000100072350	ldr	x0, [x23, #0x198] ; Objc class ref: Setting
+0000000100072354	bl	_objc_msgSend$sharedInstance
+0000000100072358	mov	x29, x29
+000000010007235c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072360	mov	x20, x0
+0000000100072364	bl	_objc_msgSend$prevVersion
+0000000100072368	mov	x29, x29
+000000010007236c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072370	cbz	x0, 0x100072444
+0000000100072374	mov	x21, x0
+0000000100072378	ldr	x0, [x19, #0x8]
+000000010007237c	bl	_objc_msgSend$count
+0000000100072380	mov	x22, x0
+0000000100072384	mov	x0, x21
+0000000100072388	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007238c	mov	x0, x20
+0000000100072390	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072394	cmp	x22, #0x2
+0000000100072398	b.hi	0x10007244c
+000000010007239c	adrp	x8, 130 ; 0x1000f4000
+00000001000723a0	ldr	x20, [x8, #0x528] ; Objc class ref: StringUtils
+00000001000723a4	ldr	x0, [x23, #0x198]
+00000001000723a8	bl	_objc_msgSend$sharedInstance
+00000001000723ac	mov	x29, x29
+00000001000723b0	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000723b4	mov	x21, x0
+00000001000723b8	bl	_objc_msgSend$prevVersion
+00000001000723bc	mov	x29, x29
+00000001000723c0	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000723c4	mov	x22, x0
+00000001000723c8	adrp	x3, 108 ; 0x1000de000
+00000001000723cc	add	x3, x3, #0x6b8 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000723d0	mov	x0, x20
+00000001000723d4	mov	x2, x22
+00000001000723d8	bl	"_objc_msgSend$compareVersion:toVersion:"
+00000001000723dc	mov	x20, x0
+00000001000723e0	mov	x0, x22
+00000001000723e4	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000723e8	mov	x0, x21
+00000001000723ec	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000723f0	cmn	x20, #0x1
+00000001000723f4	b.ne	0x10007244c
+00000001000723f8	mov	x0, x19
+00000001000723fc	bl	_objc_msgSend$recordFilePathOld
+0000000100072400	mov	x29, x29
+0000000100072404	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072408	mov	x20, x0
+000000010007240c	mov	x0, x19
+0000000100072410	mov	x2, x20
+0000000100072414	bl	"_objc_msgSend$_readLicenseInfo:"
+0000000100072418	mov	x29, x29
+000000010007241c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072420	ldr	x8, [x19, #0x8]
+0000000100072424	str	x0, [x19, #0x8]
+0000000100072428	mov	x0, x8
+000000010007242c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072430	mov	x0, x20
+0000000100072434	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072438	mov	x0, x19
+000000010007243c	bl	_objc_msgSend$writeLicenseInfo
+0000000100072440	b	0x10007244c
+0000000100072444	mov	x0, x20
+0000000100072448	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007244c	ldr	x0, [x19, #0x8]
+0000000100072450	adrp	x2, 106 ; 0x1000dc000
+0000000100072454	add	x2, x2, #0x518 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100072458	bl	"_objc_msgSend$objectForKey:"
+000000010007245c	mov	x29, x29
+0000000100072460	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072464	mov	x21, x0
+0000000100072468	cbz	x0, 0x100072494
+000000010007246c	ldr	x0, [x19, #0x8]
+0000000100072470	adrp	x2, 106 ; 0x1000dc000
+0000000100072474	add	x2, x2, #0x538 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100072478	bl	"_objc_msgSend$objectForKey:"
+000000010007247c	mov	x29, x29
+0000000100072480	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072484	cmp	x0, #0x0
+0000000100072488	cset	w20, ne
+000000010007248c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072490	b	0x100072498
+0000000100072494	mov	w20, #0x0
+0000000100072498	mov	x0, x21
+000000010007249c	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000724a0	mov	x0, x19
+00000001000724a4	bl	_objc_msgSend$hasLicense
+00000001000724a8	mov	x21, x0
+00000001000724ac	adrp	x8, 130 ; 0x1000f4000
+00000001000724b0	ldr	x0, [x8, #0x148] ; Objc class ref: _OBJC_CLASS_$_NSNumber
+00000001000724b4	mov	x2, x20
+00000001000724b8	bl	"_objc_msgSend$numberWithBool:"
+00000001000724bc	mov	x29, x29
+00000001000724c0	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000724c4	ldr	x8, [x19, #0x18]
+00000001000724c8	str	x0, [x19, #0x18]
+00000001000724cc	mov	x0, x8
+00000001000724d0	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000724d4	ldr	x0, [x19, #0x8]
+00000001000724d8	adrp	x2, 108 ; 0x1000de000
+00000001000724dc	add	x2, x2, #0x518 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000724e0	bl	"_objc_msgSend$objectForKeyedSubscript:"
+00000001000724e4	mov	x29, x29
+00000001000724e8	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000724ec	ldr	x8, [x19, #0x10]
+00000001000724f0	str	x0, [x19, #0x10]
+00000001000724f4	mov	x0, x8
+00000001000724f8	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000724fc	mov	x0, x19
+0000000100072500	bl	_objc_msgSend$ensureInstallDate
+0000000100072504	cmp	w20, w21
+0000000100072508	b.eq	0x100072524
+000000010007250c	mov	x0, x19
+0000000100072510	ldp	x29, x30, [sp, #0x30]
+0000000100072514	ldp	x20, x19, [sp, #0x20]
+0000000100072518	ldp	x22, x21, [sp, #0x10]
+000000010007251c	ldp	x24, x23, [sp], #0x40
+0000000100072520	b	_objc_msgSend$postNotification
+0000000100072524	ldp	x29, x30, [sp, #0x30]
+0000000100072528	ldp	x20, x19, [sp, #0x20]
+000000010007252c	ldp	x22, x21, [sp, #0x10]
+0000000100072530	ldp	x24, x23, [sp], #0x40
+0000000100072534	ret
+
+-[LicenseManager _readLicenseInfo:]:
+0000000100072538	stp	x22, x21, [sp, #-0x30]!
+000000010007253c	stp	x20, x19, [sp, #0x10]
+0000000100072540	stp	x29, x30, [sp, #0x20]
+0000000100072544	add	x29, sp, #0x20
+0000000100072548	adrp	x8, 130 ; 0x1000f4000
+000000010007254c	ldr	x0, [x8, #0x1e8] ; Objc class ref: _OBJC_CLASS_$_NSData
+0000000100072550	bl	"_objc_msgSend$dataWithContentsOfFile:"
+0000000100072554	mov	x29, x29
+0000000100072558	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+000000010007255c	mov	x19, x0
+0000000100072560	cbz	x0, 0x1000725e8
+0000000100072564	adrp	x8, 130 ; 0x1000f4000
+0000000100072568	ldr	x0, [x8, #0x720] ; Objc class ref: Crypto
+000000010007256c	mov	x2, x19
+0000000100072570	bl	"_objc_msgSend$decryptAES:"
+0000000100072574	mov	x29, x29
+0000000100072578	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+000000010007257c	mov	x20, x0
+0000000100072580	cbz	x0, 0x1000725cc
+0000000100072584	adrp	x8, 130 ; 0x1000f4000
+0000000100072588	ldr	x0, [x8, #0x578] ; Objc class ref: _OBJC_CLASS_$_NSKeyedUnarchiver
+000000010007258c	mov	x2, x20
+0000000100072590	bl	"_objc_msgSend$unarchiveObjectWithData:"
+0000000100072594	mov	x29, x29
+0000000100072598	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+000000010007259c	cbz	x0, 0x1000725cc
+00000001000725a0	mov	x22, x0
+00000001000725a4	adrp	x8, 130 ; 0x1000f4000
+00000001000725a8	ldr	x0, [x8, #0x1b8] ; Objc class ref: _OBJC_CLASS_$_NSMutableDictionary
+00000001000725ac	mov	x2, x22
+00000001000725b0	bl	"_objc_msgSend$dictionaryWithDictionary:"
+00000001000725b4	mov	x29, x29
+00000001000725b8	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000725bc	mov	x21, x0
+00000001000725c0	mov	x0, x22
+00000001000725c4	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000725c8	b	0x1000725dc
+00000001000725cc	adrp	x8, 130 ; 0x1000f4000
+00000001000725d0	ldr	x0, [x8, #0x1b8] ; Objc class ref: _OBJC_CLASS_$_NSMutableDictionary
+00000001000725d4	bl	0x1000885c0 ; symbol stub for: _objc_opt_new
+00000001000725d8	mov	x21, x0
+00000001000725dc	mov	x0, x20
+00000001000725e0	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000725e4	b	0x1000725f8
+00000001000725e8	adrp	x8, 130 ; 0x1000f4000
+00000001000725ec	ldr	x0, [x8, #0x1b8] ; Objc class ref: _OBJC_CLASS_$_NSMutableDictionary
+00000001000725f0	bl	0x1000885c0 ; symbol stub for: _objc_opt_new
+00000001000725f4	mov	x21, x0
+00000001000725f8	mov	x0, x19
+00000001000725fc	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072600	mov	x0, x21
+0000000100072604	ldp	x29, x30, [sp, #0x20]
+0000000100072608	ldp	x20, x19, [sp, #0x10]
+000000010007260c	ldp	x22, x21, [sp], #0x30
+0000000100072610	b	0x100088500 ; symbol stub for: _objc_autoreleaseReturnValue
+
+-[LicenseManager unfillLicense]:
+0000000100072614	stp	x20, x19, [sp, #-0x20]!
+0000000100072618	stp	x29, x30, [sp, #0x10]
+000000010007261c	add	x29, sp, #0x10
+0000000100072620	mov	x19, x0
+0000000100072624	bl	_objc_msgSend$hasLicense
+0000000100072628	mov	x20, x0
+000000010007262c	ldr	x0, [x19, #0x18]
+0000000100072630	adrp	x8, 90 ; 0x1000cc000
+0000000100072634	ldr	x8, [x8, #0x330] ; literal pool symbol address: ___kCFBooleanFalse
+0000000100072638	str	x8, [x19, #0x18]
+000000010007263c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072640	adrp	x8, 130 ; 0x1000f4000
+0000000100072644	ldr	x0, [x8, #0x1b8] ; Objc class ref: _OBJC_CLASS_$_NSMutableDictionary
+0000000100072648	bl	0x1000885c0 ; symbol stub for: _objc_opt_new
+000000010007264c	ldr	x8, [x19, #0x8]
+0000000100072650	str	x0, [x19, #0x8]
+0000000100072654	mov	x0, x8
+0000000100072658	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007265c	ldp	x0, x2, [x19, #0x8]
+0000000100072660	adrp	x3, 108 ; 0x1000de000
+0000000100072664	add	x3, x3, #0x518 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100072668	bl	"_objc_msgSend$setObject:forKeyedSubscript:"
+000000010007266c	mov	x0, x19
+0000000100072670	bl	_objc_msgSend$writeLicenseInfo
+0000000100072674	mov	x0, x19
+0000000100072678	bl	_objc_msgSend$writeLicenseInfoOld
+000000010007267c	cbz	w20, 0x100072690
+0000000100072680	mov	x0, x19
+0000000100072684	ldp	x29, x30, [sp, #0x10]
+0000000100072688	ldp	x20, x19, [sp], #0x20
+000000010007268c	b	_objc_msgSend$postNotification
+0000000100072690	ldp	x29, x30, [sp, #0x10]
+0000000100072694	ldp	x20, x19, [sp], #0x20
+0000000100072698	ret
+
+-[LicenseManager postNotification]:
+000000010007269c	stp	x20, x19, [sp, #-0x20]!
+00000001000726a0	stp	x29, x30, [sp, #0x10]
+00000001000726a4	add	x29, sp, #0x10
+00000001000726a8	ldr	x0, [x0, #0x18]
+00000001000726ac	bl	_objc_msgSend$boolValue
+00000001000726b0	mov	x19, x0
+00000001000726b4	adrp	x8, 130 ; 0x1000f4000
+00000001000726b8	ldr	x0, [x8, #0x128] ; Objc class ref: _OBJC_CLASS_$_NSNotificationCenter
+00000001000726bc	bl	_objc_msgSend$defaultCenter
+00000001000726c0	mov	x29, x29
+00000001000726c4	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000726c8	mov	x20, x0
+00000001000726cc	adrp	x8, 92 ; 0x1000ce000
+00000001000726d0	add	x8, x8, #0xf18 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000726d4	adrp	x9, 92 ; 0x1000ce000
+00000001000726d8	add	x9, x9, #0xef8 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000726dc	cmp	w19, #0x0
+00000001000726e0	csel	x2, x9, x8, ne
+00000001000726e4	adrp	x8, 92 ; 0x1000ce000
+00000001000726e8	add	x8, x8, #0x368
+00000001000726ec	adrp	x9, 92 ; 0x1000ce000
+00000001000726f0	add	x9, x9, #0x348
+00000001000726f4	csel	x19, x9, x8, ne
+00000001000726f8	mov	x3, #0x0
+00000001000726fc	bl	"_objc_msgSend$postNotificationName:object:"
+0000000100072700	mov	x0, x20
+0000000100072704	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072708	adrp	x8, 130 ; 0x1000f4000
+000000010007270c	ldr	x0, [x8, #0x3f8] ; Objc class ref: MainThreadRunner
+0000000100072710	mov	x2, x19
+0000000100072714	ldp	x29, x30, [sp, #0x10]
+0000000100072718	ldp	x20, x19, [sp], #0x20
+000000010007271c	b	"_objc_msgSend$run:"
+___34-[LicenseManager postNotification]_block_invoke:
+0000000100072720	stp	x20, x19, [sp, #-0x20]!
+0000000100072724	stp	x29, x30, [sp, #0x10]
+0000000100072728	add	x29, sp, #0x10
+000000010007272c	adrp	x8, 90 ; 0x1000cc000
+0000000100072730	ldr	x8, [x8, #0x110] ; literal pool symbol address: _NSApp
+0000000100072734	ldr	x0, [x8]
+0000000100072738	bl	_objc_msgSend$delegate
+000000010007273c	mov	x29, x29
+0000000100072740	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072744	mov	x19, x0
+0000000100072748	adrp	x2, 108 ; 0x1000de000
+000000010007274c	add	x2, x2, #0x6d8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100072750	bl	"_objc_msgSend$execOnEachWindow:"
+0000000100072754	mov	x0, x19
+0000000100072758	ldp	x29, x30, [sp, #0x10]
+000000010007275c	ldp	x20, x19, [sp], #0x20
+0000000100072760	b	0x1000885d8 ; symbol stub for: _objc_release
+___34-[LicenseManager postNotification]_block_invoke_2:
+0000000100072764	stp	x20, x19, [sp, #-0x20]!
+0000000100072768	stp	x29, x30, [sp, #0x10]
+000000010007276c	add	x29, sp, #0x10
+0000000100072770	adrp	x8, 90 ; 0x1000cc000
+0000000100072774	ldr	x8, [x8, #0x110] ; literal pool symbol address: _NSApp
+0000000100072778	ldr	x0, [x8]
+000000010007277c	bl	_objc_msgSend$delegate
+0000000100072780	mov	x29, x29
+0000000100072784	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072788	mov	x19, x0
+000000010007278c	adrp	x2, 108 ; 0x1000de000
+0000000100072790	add	x2, x2, #0x6f8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100072794	bl	"_objc_msgSend$execOnEachWindow:"
+0000000100072798	mov	x0, x19
+000000010007279c	ldp	x29, x30, [sp, #0x10]
+00000001000727a0	ldp	x20, x19, [sp], #0x20
+00000001000727a4	b	0x1000885d8 ; symbol stub for: _objc_release
+
+-[LicenseManager writeLicenseInfo]:
+00000001000727a8	stp	x22, x21, [sp, #-0x30]!
+00000001000727ac	stp	x20, x19, [sp, #0x10]
+00000001000727b0	stp	x29, x30, [sp, #0x20]
+00000001000727b4	add	x29, sp, #0x20
+00000001000727b8	mov	x19, x0
+00000001000727bc	adrp	x8, 130 ; 0x1000f4000
+00000001000727c0	ldr	x20, [x8, #0x720] ; Objc class ref: Crypto
+00000001000727c4	adrp	x8, 130 ; 0x1000f4000
+00000001000727c8	ldr	x0, [x8, #0x620] ; Objc class ref: _OBJC_CLASS_$_NSKeyedArchiver
+00000001000727cc	ldr	x2, [x19, #0x8]
+00000001000727d0	bl	"_objc_msgSend$archivedDataWithRootObject:"
+00000001000727d4	mov	x29, x29
+00000001000727d8	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000727dc	mov	x21, x0
+00000001000727e0	mov	x0, x20
+00000001000727e4	mov	x2, x21
+00000001000727e8	bl	"_objc_msgSend$encryptAES:"
+00000001000727ec	mov	x29, x29
+00000001000727f0	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000727f4	mov	x20, x0
+00000001000727f8	mov	x0, x21
+00000001000727fc	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072800	mov	x0, x19
+0000000100072804	bl	_objc_msgSend$recordFilePathNew
+0000000100072808	mov	x29, x29
+000000010007280c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072810	mov	x19, x0
+0000000100072814	mov	x0, x20
+0000000100072818	mov	x2, x19
+000000010007281c	mov	w3, #0x1
+0000000100072820	bl	"_objc_msgSend$writeToFile:atomically:"
+0000000100072824	mov	x0, x19
+0000000100072828	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007282c	mov	x0, x20
+0000000100072830	ldp	x29, x30, [sp, #0x20]
+0000000100072834	ldp	x20, x19, [sp, #0x10]
+0000000100072838	ldp	x22, x21, [sp], #0x30
+000000010007283c	b	0x1000885d8 ; symbol stub for: _objc_release
+
+-[LicenseManager offlineActivationMachineCode]:
+0000000100072840	sub	sp, sp, #0x70
+0000000100072844	stp	x22, x21, [sp, #0x40]
+0000000100072848	stp	x20, x19, [sp, #0x50]
+000000010007284c	stp	x29, x30, [sp, #0x60]
+0000000100072850	add	x29, sp, #0x60
+0000000100072854	mov	x19, x0
+0000000100072858	adrp	x8, 90 ; 0x1000cc000
+000000010007285c	ldr	x8, [x8, #0xe0] ; literal pool symbol address: ___stack_chk_guard
+0000000100072860	ldr	x8, [x8]
+0000000100072864	stur	x8, [x29, #-0x28]
+0000000100072868	adrp	x8, 100 ; 0x1000d6000
+000000010007286c	add	x8, x8, #0xff8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100072870	str	x8, [sp, #0x8]
+0000000100072874	bl	_objc_msgSend$version
+0000000100072878	mov	x29, x29
+000000010007287c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072880	mov	x20, x0
+0000000100072884	str	x0, [sp, #0x20]
+0000000100072888	adrp	x8, 108 ; 0x1000de000
+000000010007288c	add	x8, x8, #0x718 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100072890	str	x8, [sp, #0x10]
+0000000100072894	mov	x0, x19
+0000000100072898	bl	_objc_msgSend$fingerPrintNew
+000000010007289c	mov	x29, x29
+00000001000728a0	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000728a4	mov	x21, x0
+00000001000728a8	str	x0, [sp, #0x28]
+00000001000728ac	adrp	x8, 108 ; 0x1000de000
+00000001000728b0	add	x8, x8, #0x738 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000728b4	str	x8, [sp, #0x18]
+00000001000728b8	mov	x0, x19
+00000001000728bc	bl	_objc_msgSend$deviceLabel
+00000001000728c0	mov	x29, x29
+00000001000728c4	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000728c8	mov	x19, x0
+00000001000728cc	str	x0, [sp, #0x30]
+00000001000728d0	adrp	x8, 130 ; 0x1000f4000
+00000001000728d4	ldr	x0, [x8, #0x1a8] ; Objc class ref: _OBJC_CLASS_$_NSDictionary
+00000001000728d8	add	x2, sp, #0x20
+00000001000728dc	add	x3, sp, #0x8
+00000001000728e0	mov	w4, #0x3
+00000001000728e4	bl	"_objc_msgSend$dictionaryWithObjects:forKeys:count:"
+00000001000728e8	mov	x29, x29
+00000001000728ec	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000728f0	mov	x22, x0
+00000001000728f4	mov	x0, x19
+00000001000728f8	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000728fc	mov	x0, x21
+0000000100072900	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072904	mov	x0, x20
+0000000100072908	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007290c	adrp	x8, 130 ; 0x1000f4000
+0000000100072910	ldr	x0, [x8, #0x268] ; Objc class ref: Utils
+0000000100072914	mov	x2, x22
+0000000100072918	bl	"_objc_msgSend$objToJsonString:"
+000000010007291c	mov	x29, x29
+0000000100072920	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072924	mov	x20, x0
+0000000100072928	mov	w2, #0x4
+000000010007292c	bl	"_objc_msgSend$dataUsingEncoding:"
+0000000100072930	mov	x29, x29
+0000000100072934	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072938	mov	x21, x0
+000000010007293c	mov	x2, #0x0
+0000000100072940	bl	"_objc_msgSend$base64EncodedStringWithOptions:"
+0000000100072944	mov	x29, x29
+0000000100072948	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+000000010007294c	mov	x19, x0
+0000000100072950	mov	x0, x21
+0000000100072954	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072958	mov	x0, x20
+000000010007295c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072960	mov	x0, x22
+0000000100072964	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072968	ldur	x8, [x29, #-0x28]
+000000010007296c	adrp	x9, 90 ; 0x1000cc000
+0000000100072970	ldr	x9, [x9, #0xe0] ; literal pool symbol address: ___stack_chk_guard
+0000000100072974	ldr	x9, [x9]
+0000000100072978	cmp	x9, x8
+000000010007297c	b.ne	0x100072998
+0000000100072980	mov	x0, x19
+0000000100072984	ldp	x29, x30, [sp, #0x60]
+0000000100072988	ldp	x20, x19, [sp, #0x50]
+000000010007298c	ldp	x22, x21, [sp, #0x40]
+0000000100072990	add	sp, sp, #0x70
+0000000100072994	b	0x100088500 ; symbol stub for: _objc_autoreleaseReturnValue
+0000000100072998	bl	0x10008826c ; symbol stub for: ___stack_chk_fail
+
+-[LicenseManager offlineActivation:callback:]:
+000000010007299c	stp	x24, x23, [sp, #-0x40]!
+00000001000729a0	stp	x22, x21, [sp, #0x10]
+00000001000729a4	stp	x20, x19, [sp, #0x20]
+00000001000729a8	stp	x29, x30, [sp, #0x30]
+00000001000729ac	add	x29, sp, #0x30
+00000001000729b0	mov	x19, x3
+00000001000729b4	mov	x20, x2
+00000001000729b8	mov	x21, x0
+00000001000729bc	mov	x0, x3
+00000001000729c0	bl	0x1000885e4 ; symbol stub for: _objc_retain
+00000001000729c4	adrp	x8, 130 ; 0x1000f4000
+00000001000729c8	ldr	x0, [x8, #0x268] ; Objc class ref: Utils
+00000001000729cc	mov	x2, x20
+00000001000729d0	bl	"_objc_msgSend$jsonStringToObject:"
+00000001000729d4	mov	x29, x29
+00000001000729d8	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000729dc	mov	x20, x0
+00000001000729e0	cbz	x0, 0x100072ad0
+00000001000729e4	adrp	x8, 130 ; 0x1000f4000
+00000001000729e8	ldr	x0, [x8, #0x1a8] ; Objc class ref: _OBJC_CLASS_$_NSDictionary
+00000001000729ec	bl	0x1000885a8 ; symbol stub for: _objc_opt_class
+00000001000729f0	mov	x1, x0
+00000001000729f4	mov	x0, x20
+00000001000729f8	bl	0x1000885b4 ; symbol stub for: _objc_opt_isKindOfClass
+00000001000729fc	tbz	w0, #0x0, 0x100072ad0
+0000000100072a00	adrp	x2, 106 ; 0x1000dc000
+0000000100072a04	add	x2, x2, #0x518 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100072a08	mov	x0, x20
+0000000100072a0c	bl	"_objc_msgSend$objectForKeyedSubscript:"
+0000000100072a10	mov	x29, x29
+0000000100072a14	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072a18	mov	x22, x0
+0000000100072a1c	adrp	x2, 106 ; 0x1000dc000
+0000000100072a20	add	x2, x2, #0x538 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100072a24	mov	x0, x20
+0000000100072a28	bl	"_objc_msgSend$objectForKeyedSubscript:"
+0000000100072a2c	mov	x29, x29
+0000000100072a30	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072a34	mov	x23, x0
+0000000100072a38	mov	x0, x21
+0000000100072a3c	mov	x2, x22
+0000000100072a40	mov	x3, x23
+0000000100072a44	mov	x4, x20
+0000000100072a48	bl	"_objc_msgSend$writeLicenseInfo:with:from:"
+0000000100072a4c	mov	x21, x0
+0000000100072a50	mov	x0, x23
+0000000100072a54	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072a58	mov	x0, x22
+0000000100072a5c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072a60	cbz	w21, 0x100072ad0
+0000000100072a64	adrp	x2, 106 ; 0x1000dc000
+0000000100072a68	add	x2, x2, #0x518 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100072a6c	mov	x0, x20
+0000000100072a70	bl	"_objc_msgSend$objectForKeyedSubscript:"
+0000000100072a74	mov	x29, x29
+0000000100072a78	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072a7c	mov	x21, x0
+0000000100072a80	adrp	x2, 106 ; 0x1000dc000
+0000000100072a84	add	x2, x2, #0x538 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100072a88	mov	x0, x20
+0000000100072a8c	bl	"_objc_msgSend$objectForKeyedSubscript:"
+0000000100072a90	mov	x29, x29
+0000000100072a94	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072a98	mov	x22, x0
+0000000100072a9c	ldr	x8, [x19, #0x10]
+0000000100072aa0	adrp	x2, 92 ; 0x1000ce000
+0000000100072aa4	add	x2, x2, #0xaf8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100072aa8	mov	x0, x19
+0000000100072aac	mov	w1, #0x1
+0000000100072ab0	mov	x3, x21
+0000000100072ab4	mov	x4, x22
+0000000100072ab8	blr	x8
+0000000100072abc	mov	x0, x22
+0000000100072ac0	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072ac4	mov	x0, x21
+0000000100072ac8	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072acc	b	0x100072af0
+0000000100072ad0	ldr	x8, [x19, #0x10]
+0000000100072ad4	adrp	x2, 92 ; 0x1000ce000
+0000000100072ad8	add	x2, x2, #0xaf8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100072adc	mov	x0, x19
+0000000100072ae0	mov	w1, #0x0
+0000000100072ae4	mov	x3, x2
+0000000100072ae8	mov	x4, x2
+0000000100072aec	blr	x8
+0000000100072af0	mov	x0, x20
+0000000100072af4	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072af8	mov	x0, x19
+0000000100072afc	ldp	x29, x30, [sp, #0x30]
+0000000100072b00	ldp	x20, x19, [sp, #0x20]
+0000000100072b04	ldp	x22, x21, [sp, #0x10]
+0000000100072b08	ldp	x24, x23, [sp], #0x40
+0000000100072b0c	b	0x1000885d8 ; symbol stub for: _objc_release
+
+-[LicenseManager writeLicenseInfoOld]:
+0000000100072b10	stp	x22, x21, [sp, #-0x30]!
+0000000100072b14	stp	x20, x19, [sp, #0x10]
+0000000100072b18	stp	x29, x30, [sp, #0x20]
+0000000100072b1c	add	x29, sp, #0x20
+0000000100072b20	mov	x20, x0
+0000000100072b24	adrp	x8, 130 ; 0x1000f4000
+0000000100072b28	ldr	x0, [x8, #0x1b8] ; Objc class ref: _OBJC_CLASS_$_NSMutableDictionary
+0000000100072b2c	ldr	x2, [x20, #0x8]
+0000000100072b30	bl	"_objc_msgSend$dictionaryWithDictionary:"
+0000000100072b34	mov	x29, x29
+0000000100072b38	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072b3c	mov	x19, x0
+0000000100072b40	mov	x0, x20
+0000000100072b44	bl	_objc_msgSend$fingerPrintOld
+0000000100072b48	mov	x29, x29
+0000000100072b4c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072b50	mov	x21, x0
+0000000100072b54	adrp	x3, 108 ; 0x1000de000
+0000000100072b58	add	x3, x3, #0x758 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100072b5c	mov	x0, x19
+0000000100072b60	mov	x2, x21
+0000000100072b64	bl	"_objc_msgSend$setObject:forKey:"
+0000000100072b68	mov	x0, x21
+0000000100072b6c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072b70	adrp	x2, 108 ; 0x1000de000
+0000000100072b74	add	x2, x2, #0x778 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100072b78	mov	x0, x19
+0000000100072b7c	bl	"_objc_msgSend$removeObjectForKey:"
+0000000100072b80	adrp	x8, 130 ; 0x1000f4000
+0000000100072b84	ldr	x21, [x8, #0x720] ; Objc class ref: Crypto
+0000000100072b88	adrp	x8, 130 ; 0x1000f4000
+0000000100072b8c	ldr	x0, [x8, #0x620] ; Objc class ref: _OBJC_CLASS_$_NSKeyedArchiver
+0000000100072b90	mov	x2, x19
+0000000100072b94	bl	"_objc_msgSend$archivedDataWithRootObject:"
+0000000100072b98	mov	x29, x29
+0000000100072b9c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072ba0	mov	x22, x0
+0000000100072ba4	mov	x0, x21
+0000000100072ba8	mov	x2, x22
+0000000100072bac	bl	"_objc_msgSend$encryptAES:"
+0000000100072bb0	mov	x29, x29
+0000000100072bb4	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072bb8	mov	x21, x0
+0000000100072bbc	mov	x0, x22
+0000000100072bc0	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072bc4	mov	x0, x20
+0000000100072bc8	bl	_objc_msgSend$recordFilePathOld
+0000000100072bcc	mov	x29, x29
+0000000100072bd0	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072bd4	mov	x20, x0
+0000000100072bd8	mov	x0, x21
+0000000100072bdc	mov	x2, x20
+0000000100072be0	mov	w3, #0x1
+0000000100072be4	bl	"_objc_msgSend$writeToFile:atomically:"
+0000000100072be8	mov	x0, x20
+0000000100072bec	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072bf0	mov	x0, x21
+0000000100072bf4	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072bf8	mov	x0, x19
+0000000100072bfc	ldp	x29, x30, [sp, #0x20]
+0000000100072c00	ldp	x20, x19, [sp, #0x10]
+0000000100072c04	ldp	x22, x21, [sp], #0x30
+0000000100072c08	b	0x1000885d8 ; symbol stub for: _objc_release
+
+-[LicenseManager verifySig:]:
+0000000100072c0c	sub	sp, sp, #0x140
+0000000100072c10	stp	x28, x27, [sp, #0xe0]
+0000000100072c14	stp	x26, x25, [sp, #0xf0]
+0000000100072c18	stp	x24, x23, [sp, #0x100]
+0000000100072c1c	stp	x22, x21, [sp, #0x110]
+0000000100072c20	stp	x20, x19, [sp, #0x120]
+0000000100072c24	stp	x29, x30, [sp, #0x130]
+0000000100072c28	add	x29, sp, #0x130
+0000000100072c2c	mov	x28, x2
+0000000100072c30	adrp	x8, 90 ; 0x1000cc000
+0000000100072c34	ldr	x8, [x8, #0xe0] ; literal pool symbol address: ___stack_chk_guard
+0000000100072c38	ldr	x8, [x8]
+0000000100072c3c	stur	x8, [x29, #-0x60]
+0000000100072c40	mov	x0, x2
+0000000100072c44	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100072c48	mov	x0, x28
+0000000100072c4c	bl	_objc_msgSend$allKeys
+0000000100072c50	mov	x29, x29
+0000000100072c54	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072c58	mov	x21, x0
+0000000100072c5c	adrp	x8, 125 ; 0x1000ef000
+0000000100072c60	ldr	x2, [x8, #0x3b0] ; Objc selector ref: compare:
+0000000100072c64	bl	"_objc_msgSend$sortedArrayUsingSelector:"
+0000000100072c68	mov	x29, x29
+0000000100072c6c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072c70	mov	x20, x0
+0000000100072c74	mov	x0, x21
+0000000100072c78	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072c7c	movi.2d	v0, #0000000000000000
+0000000100072c80	stp	q0, q0, [sp, #0x30]
+0000000100072c84	stp	q0, q0, [sp, #0x10]
+0000000100072c88	mov	x0, x20
+0000000100072c8c	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100072c90	add	x2, sp, #0x10
+0000000100072c94	add	x3, sp, #0x50
+0000000100072c98	mov	x0, x20
+0000000100072c9c	mov	w4, #0x10
+0000000100072ca0	bl	"_objc_msgSend$countByEnumeratingWithState:objects:count:"
+0000000100072ca4	cbz	x0, 0x100072e30
+0000000100072ca8	mov	x23, x0
+0000000100072cac	ldr	x8, [sp, #0x20]
+0000000100072cb0	adrp	x9, 92 ; 0x1000ce000
+0000000100072cb4	add	x9, x9, #0xaf8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100072cb8	str	x9, [sp, #0x8]
+0000000100072cbc	ldr	x19, [x8]
+0000000100072cc0	adrp	x22, 108 ; 0x1000de000
+0000000100072cc4	add	x22, x22, #0x798 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100072cc8	adrp	x24, 108 ; 0x1000de000
+0000000100072ccc	add	x24, x24, #0x7b8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100072cd0	adrp	x21, 108 ; 0x1000de000
+0000000100072cd4	add	x21, x21, #0x7d8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100072cd8	mov	x25, #0x0
+0000000100072cdc	ldr	x8, [sp, #0x20]
+0000000100072ce0	ldr	x8, [x8]
+0000000100072ce4	cmp	x8, x19
+0000000100072ce8	b.eq	0x100072cf4
+0000000100072cec	mov	x0, x20
+0000000100072cf0	bl	0x10008853c ; symbol stub for: _objc_enumerationMutation
+0000000100072cf4	ldr	x8, [sp, #0x18]
+0000000100072cf8	ldr	x26, [x8, x25, lsl #3]
+0000000100072cfc	mov	x0, x26
+0000000100072d00	mov	x2, x22
+0000000100072d04	bl	"_objc_msgSend$isEqualTo:"
+0000000100072d08	tbnz	w0, #0x0, 0x100072e04
+0000000100072d0c	mov	x0, x26
+0000000100072d10	mov	x2, x24
+0000000100072d14	bl	"_objc_msgSend$isEqualTo:"
+0000000100072d18	tbnz	w0, #0x0, 0x100072e04
+0000000100072d1c	mov	x0, x26
+0000000100072d20	mov	x2, x21
+0000000100072d24	bl	"_objc_msgSend$isEqualTo:"
+0000000100072d28	tbnz	w0, #0x0, 0x100072e04
+0000000100072d2c	adrp	x8, 130 ; 0x1000f4000
+0000000100072d30	ldr	x27, [x8, #0x268] ; Objc class ref: Utils
+0000000100072d34	mov	x0, x28
+0000000100072d38	mov	x2, x26
+0000000100072d3c	bl	"_objc_msgSend$objectForKeyedSubscript:"
+0000000100072d40	mov	x29, x29
+0000000100072d44	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072d48	mov	x21, x28
+0000000100072d4c	mov	x28, x0
+0000000100072d50	mov	x0, x27
+0000000100072d54	mov	x2, x28
+0000000100072d58	bl	"_objc_msgSend$nullash:"
+0000000100072d5c	mov	x27, x0
+0000000100072d60	mov	x0, x28
+0000000100072d64	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072d68	tbnz	w27, #0x0, 0x100072df8
+0000000100072d6c	adrp	x8, 130 ; 0x1000f4000
+0000000100072d70	ldr	x27, [x8, #0x528] ; Objc class ref: StringUtils
+0000000100072d74	mov	x0, x21
+0000000100072d78	mov	x2, x26
+0000000100072d7c	bl	"_objc_msgSend$objectForKeyedSubscript:"
+0000000100072d80	mov	x29, x29
+0000000100072d84	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072d88	mov	x26, x0
+0000000100072d8c	mov	x0, x27
+0000000100072d90	mov	x2, x26
+0000000100072d94	bl	"_objc_msgSend$ensureString:"
+0000000100072d98	mov	x29, x29
+0000000100072d9c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072da0	mov	x27, x0
+0000000100072da4	mov	x28, x22
+0000000100072da8	mov	x22, x20
+0000000100072dac	mov	x20, x24
+0000000100072db0	ldr	x24, [sp, #0x8]
+0000000100072db4	mov	x0, x24
+0000000100072db8	mov	x2, x27
+0000000100072dbc	bl	"_objc_msgSend$stringByAppendingString:"
+0000000100072dc0	mov	x29, x29
+0000000100072dc4	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072dc8	str	x0, [sp]
+0000000100072dcc	mov	x0, x24
+0000000100072dd0	mov	x24, x20
+0000000100072dd4	mov	x20, x22
+0000000100072dd8	mov	x22, x28
+0000000100072ddc	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072de0	mov	x0, x27
+0000000100072de4	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072de8	mov	x0, x26
+0000000100072dec	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072df0	ldr	x8, [sp]
+0000000100072df4	str	x8, [sp, #0x8]
+0000000100072df8	mov	x28, x21
+0000000100072dfc	adrp	x21, 108 ; 0x1000de000
+0000000100072e00	add	x21, x21, #0x7d8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100072e04	add	x25, x25, #0x1
+0000000100072e08	cmp	x23, x25
+0000000100072e0c	b.ne	0x100072cdc
+0000000100072e10	add	x2, sp, #0x10
+0000000100072e14	add	x3, sp, #0x50
+0000000100072e18	mov	x0, x20
+0000000100072e1c	mov	w4, #0x10
+0000000100072e20	bl	"_objc_msgSend$countByEnumeratingWithState:objects:count:"
+0000000100072e24	mov	x23, x0
+0000000100072e28	cbnz	x0, 0x100072cd8
+0000000100072e2c	b	0x100072e3c
+0000000100072e30	adrp	x8, 92 ; 0x1000ce000
+0000000100072e34	add	x8, x8, #0xaf8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100072e38	str	x8, [sp, #0x8]
+0000000100072e3c	mov	x0, x20
+0000000100072e40	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072e44	adrp	x8, 130 ; 0x1000f4000
+0000000100072e48	ldr	x22, [x8, #0x720] ; Objc class ref: Crypto
+0000000100072e4c	adrp	x2, 108 ; 0x1000de000
+0000000100072e50	add	x2, x2, #0x798 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100072e54	mov	x0, x28
+0000000100072e58	bl	"_objc_msgSend$objectForKeyedSubscript:"
+0000000100072e5c	mov	x29, x29
+0000000100072e60	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100072e64	mov	x23, x0
+0000000100072e68	mov	x0, x22
+0000000100072e6c	ldr	x19, [sp, #0x8]
+0000000100072e70	mov	x2, x19
+0000000100072e74	mov	x3, x23
+0000000100072e78	bl	"_objc_msgSend$verify:with:"
+0000000100072e7c	mov	x22, x0
+0000000100072e80	mov	x0, x23
+0000000100072e84	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072e88	mov	x0, x19
+0000000100072e8c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072e90	mov	x0, x20
+0000000100072e94	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072e98	mov	x0, x28
+0000000100072e9c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072ea0	ldur	x8, [x29, #-0x60]
+0000000100072ea4	adrp	x9, 90 ; 0x1000cc000
+0000000100072ea8	ldr	x9, [x9, #0xe0] ; literal pool symbol address: ___stack_chk_guard
+0000000100072eac	ldr	x9, [x9]
+0000000100072eb0	cmp	x9, x8
+0000000100072eb4	b.ne	0x100072edc
+0000000100072eb8	mov	x0, x22
+0000000100072ebc	ldp	x29, x30, [sp, #0x130]
+0000000100072ec0	ldp	x20, x19, [sp, #0x120]
+0000000100072ec4	ldp	x22, x21, [sp, #0x110]
+0000000100072ec8	ldp	x24, x23, [sp, #0x100]
+0000000100072ecc	ldp	x26, x25, [sp, #0xf0]
+0000000100072ed0	ldp	x28, x27, [sp, #0xe0]
+0000000100072ed4	add	sp, sp, #0x140
+0000000100072ed8	ret
+0000000100072edc	bl	0x10008826c ; symbol stub for: ___stack_chk_fail
+
+-[LicenseManager writeLicenseInfo:with:from:]:
+0000000100072ee0	stp	x24, x23, [sp, #-0x40]!
+0000000100072ee4	stp	x22, x21, [sp, #0x10]
+0000000100072ee8	stp	x20, x19, [sp, #0x20]
+0000000100072eec	stp	x29, x30, [sp, #0x30]
+0000000100072ef0	add	x29, sp, #0x30
+0000000100072ef4	mov	x19, x4
+0000000100072ef8	mov	x20, x0
+0000000100072efc	mov	x0, x4
+0000000100072f00	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100072f04	mov	x0, x20
+0000000100072f08	mov	x2, x19
+0000000100072f0c	bl	"_objc_msgSend$verifySig:"
+0000000100072f10	mov	x21, x0
+0000000100072f14	cbz	w0, 0x100072fc8
+0000000100072f18	ldr	x0, [x20, #0x8]
+0000000100072f1c	mov	x2, x19
+0000000100072f20	bl	"_objc_msgSend$addEntriesFromDictionary:"
+0000000100072f24	ldr	x0, [x20, #0x8]
+0000000100072f28	adrp	x2, 110 ; 0x1000e0000
+0000000100072f2c	add	x2, x2, #0x1f0
+0000000100072f30	adrp	x3, 108 ; 0x1000de000
+0000000100072f34	add	x3, x3, #0x7f8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100072f38	bl	"_objc_msgSend$setObject:forKey:"
+0000000100072f3c	ldr	x22, [x20, #0x8]
+0000000100072f40	adrp	x8, 130 ; 0x1000f4000
+0000000100072f44	ldr	x0, [x8, #0x240] ; Objc class ref: _OBJC_CLASS_$_NSDate
+0000000100072f48	bl	0x1000885c0 ; symbol stub for: _objc_opt_new
+0000000100072f4c	mov	x23, x0
+0000000100072f50	adrp	x3, 108 ; 0x1000de000
+0000000100072f54	add	x3, x3, #0x818 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100072f58	mov	x0, x22
+0000000100072f5c	mov	x2, x23
+0000000100072f60	bl	"_objc_msgSend$setObject:forKey:"
+0000000100072f64	mov	x0, x23
+0000000100072f68	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072f6c	mov	x0, x20
+0000000100072f70	bl	_objc_msgSend$writeLicenseInfoOld
+0000000100072f74	ldr	x0, [x20, #0x8]
+0000000100072f78	adrp	x2, 108 ; 0x1000de000
+0000000100072f7c	add	x2, x2, #0x7b8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100072f80	bl	"_objc_msgSend$removeObjectForKey:"
+0000000100072f84	ldr	x0, [x20, #0x8]
+0000000100072f88	adrp	x2, 108 ; 0x1000de000
+0000000100072f8c	add	x2, x2, #0x778 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100072f90	bl	"_objc_msgSend$removeObjectForKey:"
+0000000100072f94	mov	x0, x20
+0000000100072f98	bl	_objc_msgSend$hasLicense
+0000000100072f9c	mov	x22, x0
+0000000100072fa0	ldr	x0, [x20, #0x18]
+0000000100072fa4	adrp	x8, 90 ; 0x1000cc000
+0000000100072fa8	ldr	x8, [x8, #0x338] ; literal pool symbol address: ___kCFBooleanTrue
+0000000100072fac	str	x8, [x20, #0x18]
+0000000100072fb0	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072fb4	mov	x0, x20
+0000000100072fb8	bl	_objc_msgSend$writeLicenseInfo
+0000000100072fbc	tbnz	w22, #0x0, 0x100072fc8
+0000000100072fc0	mov	x0, x20
+0000000100072fc4	bl	_objc_msgSend$postNotification
+0000000100072fc8	mov	x0, x19
+0000000100072fcc	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100072fd0	mov	x0, x21
+0000000100072fd4	ldp	x29, x30, [sp, #0x30]
+0000000100072fd8	ldp	x20, x19, [sp, #0x20]
+0000000100072fdc	ldp	x22, x21, [sp, #0x10]
+0000000100072fe0	ldp	x24, x23, [sp], #0x40
+0000000100072fe4	ret
+
+-[LicenseManager daysFrom:To:]:
+0000000100072fe8	stp	x22, x21, [sp, #-0x30]!
+0000000100072fec	stp	x20, x19, [sp, #0x10]
+0000000100072ff0	stp	x29, x30, [sp, #0x20]
+0000000100072ff4	add	x29, sp, #0x20
+0000000100072ff8	mov	x19, x3
+0000000100072ffc	mov	x20, x2
+0000000100073000	adrp	x8, 129 ; 0x1000f4000
+0000000100073004	ldr	x21, [x8, #0x728] ; Objc class ref: _OBJC_CLASS_$_NSCalendar
+0000000100073008	mov	x0, x3
+000000010007300c	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100073010	mov	x0, x20
+0000000100073014	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100073018	mov	x0, x21
+000000010007301c	bl	_objc_msgSend$currentCalendar
+0000000100073020	mov	x29, x29
+0000000100073024	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073028	mov	x21, x0
+000000010007302c	mov	w2, #0x10
+0000000100073030	mov	x3, x20
+0000000100073034	mov	x4, x19
+0000000100073038	mov	x5, #0x0
+000000010007303c	bl	"_objc_msgSend$components:fromDate:toDate:options:"
+0000000100073040	mov	x29, x29
+0000000100073044	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073048	mov	x22, x0
+000000010007304c	mov	x0, x19
+0000000100073050	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073054	mov	x0, x20
+0000000100073058	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007305c	mov	x0, x21
+0000000100073060	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073064	mov	x0, x22
+0000000100073068	bl	_objc_msgSend$day
+000000010007306c	mov	x19, x0
+0000000100073070	mov	x0, x22
+0000000100073074	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073078	mov	x0, x19
+000000010007307c	ldp	x29, x30, [sp, #0x20]
+0000000100073080	ldp	x20, x19, [sp, #0x10]
+0000000100073084	ldp	x22, x21, [sp], #0x30
+0000000100073088	ret
+
+-[LicenseManager dayRemains]:
+000000010007308c	mov	w2, #0xf
+0000000100073090	b	"_objc_msgSend$dayRemainsFrom:"
+
+-[LicenseManager dayRemainsFrom:]:
+0000000100073094	stp	x24, x23, [sp, #-0x40]!
+0000000100073098	stp	x22, x21, [sp, #0x10]
+000000010007309c	stp	x20, x19, [sp, #0x20]
+00000001000730a0	stp	x29, x30, [sp, #0x30]
+00000001000730a4	add	x29, sp, #0x30
+00000001000730a8	mov	x21, x2
+00000001000730ac	mov	x19, x0
+00000001000730b0	ldr	x20, [x0, #0x10]
+00000001000730b4	adrp	x23, 129 ; 0x1000f4000
+00000001000730b8	ldr	x0, [x23, #0x240] ; Objc class ref: _OBJC_CLASS_$_NSDate
+00000001000730bc	bl	0x1000885c0 ; symbol stub for: _objc_opt_new
+00000001000730c0	mov	x22, x0
+00000001000730c4	mov	x0, x19
+00000001000730c8	mov	x2, x20
+00000001000730cc	mov	x3, x22
+00000001000730d0	bl	"_objc_msgSend$daysFrom:To:"
+00000001000730d4	sub	x20, x21, x0
+00000001000730d8	mov	x0, x22
+00000001000730dc	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000730e0	bic	x20, x20, x20, asr #63
+00000001000730e4	cmp	x20, x21
+00000001000730e8	b.le	0x10007311c
+00000001000730ec	ldr	x0, [x23, #0x240]
+00000001000730f0	bl	0x1000885c0 ; symbol stub for: _objc_opt_new
+00000001000730f4	mov	x21, x0
+00000001000730f8	ldr	x0, [x19, #0x8]
+00000001000730fc	adrp	x3, 107 ; 0x1000de000
+0000000100073100	add	x3, x3, #0x518 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073104	mov	x2, x21
+0000000100073108	bl	"_objc_msgSend$setObject:forKeyedSubscript:"
+000000010007310c	mov	x0, x21
+0000000100073110	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073114	mov	x0, x19
+0000000100073118	bl	_objc_msgSend$writeLicenseInfo
+000000010007311c	mov	x0, x20
+0000000100073120	ldp	x29, x30, [sp, #0x30]
+0000000100073124	ldp	x20, x19, [sp, #0x20]
+0000000100073128	ldp	x22, x21, [sp, #0x10]
+000000010007312c	ldp	x24, x23, [sp], #0x40
+0000000100073130	ret
+
+-[LicenseManager getLicensePanelUrlParams:]:
+0000000100073134	sub	sp, sp, #0x100
+0000000100073138	stp	x28, x27, [sp, #0xa0]
+000000010007313c	stp	x26, x25, [sp, #0xb0]
+0000000100073140	stp	x24, x23, [sp, #0xc0]
+0000000100073144	stp	x22, x21, [sp, #0xd0]
+0000000100073148	stp	x20, x19, [sp, #0xe0]
+000000010007314c	stp	x29, x30, [sp, #0xf0]
+0000000100073150	add	x29, sp, #0xf0
+0000000100073154	mov	x24, x2
+0000000100073158	mov	x25, x0
+000000010007315c	adrp	x8, 89 ; 0x1000cc000
+0000000100073160	ldr	x8, [x8, #0xe0] ; literal pool symbol address: ___stack_chk_guard
+0000000100073164	ldr	x8, [x8]
+0000000100073168	stur	x8, [x29, #-0x60]
+000000010007316c	adrp	x8, 129 ; 0x1000f4000
+0000000100073170	ldr	x0, [x8, #0x730] ; Objc class ref: _OBJC_CLASS_$_NSURLComponents
+0000000100073174	adrp	x2, 107 ; 0x1000de000
+0000000100073178	add	x2, x2, #0x838 ; Objc cfstring ref: @"bad cfstring ref"
+000000010007317c	bl	"_objc_msgSend$componentsWithString:"
+0000000100073180	mov	x29, x29
+0000000100073184	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073188	str	x0, [sp, #0x30]
+000000010007318c	adrp	x19, 129 ; 0x1000f4000
+0000000100073190	ldr	x0, [x19, #0x738] ; Objc class ref: _OBJC_CLASS_$_NSURLQueryItem
+0000000100073194	adrp	x2, 107 ; 0x1000de000
+0000000100073198	add	x2, x2, #0x858 ; Objc cfstring ref: @"bad cfstring ref"
+000000010007319c	adrp	x3, 107 ; 0x1000de000
+00000001000731a0	add	x3, x3, #0x878 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000731a4	bl	"_objc_msgSend$queryItemWithName:value:"
+00000001000731a8	mov	x29, x29
+00000001000731ac	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000731b0	str	x0, [sp, #0x28]
+00000001000731b4	ldr	x21, [x19, #0x738]
+00000001000731b8	ldr	x0, [x25, #0x8]
+00000001000731bc	adrp	x2, 105 ; 0x1000dc000
+00000001000731c0	add	x2, x2, #0x518 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000731c4	bl	"_objc_msgSend$objectForKeyedSubscript:"
+00000001000731c8	mov	x29, x29
+00000001000731cc	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000731d0	mov	x20, x0
+00000001000731d4	cbz	x0, 0x100073220
+00000001000731d8	ldr	x0, [x25, #0x8]
+00000001000731dc	adrp	x22, 105 ; 0x1000dc000
+00000001000731e0	add	x22, x22, #0x518 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000731e4	mov	x2, x22
+00000001000731e8	bl	"_objc_msgSend$objectForKeyedSubscript:"
+00000001000731ec	mov	x29, x29
+00000001000731f0	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000731f4	mov	x23, x0
+00000001000731f8	mov	x0, x21
+00000001000731fc	mov	x2, x22
+0000000100073200	mov	x3, x23
+0000000100073204	bl	"_objc_msgSend$queryItemWithName:value:"
+0000000100073208	mov	x29, x29
+000000010007320c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073210	str	x0, [sp, #0x20]
+0000000100073214	mov	x0, x23
+0000000100073218	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007321c	b	0x100073244
+0000000100073220	adrp	x2, 105 ; 0x1000dc000
+0000000100073224	add	x2, x2, #0x518 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073228	adrp	x3, 91 ; 0x1000ce000
+000000010007322c	add	x3, x3, #0xaf8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073230	mov	x0, x21
+0000000100073234	bl	"_objc_msgSend$queryItemWithName:value:"
+0000000100073238	mov	x29, x29
+000000010007323c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073240	str	x0, [sp, #0x20]
+0000000100073244	mov	x0, x20
+0000000100073248	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007324c	ldr	x22, [x19, #0x738]
+0000000100073250	ldr	x0, [x25, #0x8]
+0000000100073254	adrp	x2, 105 ; 0x1000dc000
+0000000100073258	add	x2, x2, #0x538 ; Objc cfstring ref: @"bad cfstring ref"
+000000010007325c	bl	"_objc_msgSend$objectForKeyedSubscript:"
+0000000100073260	mov	x29, x29
+0000000100073264	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073268	mov	x20, x0
+000000010007326c	cbz	x0, 0x1000732b8
+0000000100073270	ldr	x0, [x25, #0x8]
+0000000100073274	adrp	x23, 105 ; 0x1000dc000
+0000000100073278	add	x23, x23, #0x538 ; Objc cfstring ref: @"bad cfstring ref"
+000000010007327c	mov	x2, x23
+0000000100073280	bl	"_objc_msgSend$objectForKeyedSubscript:"
+0000000100073284	mov	x29, x29
+0000000100073288	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+000000010007328c	mov	x26, x0
+0000000100073290	mov	x0, x22
+0000000100073294	mov	x2, x23
+0000000100073298	mov	x3, x26
+000000010007329c	bl	"_objc_msgSend$queryItemWithName:value:"
+00000001000732a0	mov	x29, x29
+00000001000732a4	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000732a8	str	x0, [sp, #0x18]
+00000001000732ac	mov	x0, x26
+00000001000732b0	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000732b4	b	0x1000732dc
+00000001000732b8	adrp	x2, 105 ; 0x1000dc000
+00000001000732bc	add	x2, x2, #0x538 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000732c0	adrp	x3, 91 ; 0x1000ce000
+00000001000732c4	add	x3, x3, #0xaf8 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000732c8	mov	x0, x22
+00000001000732cc	bl	"_objc_msgSend$queryItemWithName:value:"
+00000001000732d0	mov	x29, x29
+00000001000732d4	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000732d8	str	x0, [sp, #0x18]
+00000001000732dc	mov	x0, x20
+00000001000732e0	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000732e4	ldr	x0, [x19, #0x738]
+00000001000732e8	adrp	x8, 102 ; 0x1000d9000
+00000001000732ec	add	x8, x8, #0x638 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000732f0	adrp	x9, 107 ; 0x1000de000
+00000001000732f4	add	x9, x9, #0x898 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000732f8	cmp	w24, #0x0
+00000001000732fc	csel	x3, x9, x8, ne
+0000000100073300	adrp	x2, 105 ; 0x1000dc000
+0000000100073304	add	x2, x2, #0xaf8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073308	bl	"_objc_msgSend$queryItemWithName:value:"
+000000010007330c	mov	x29, x29
+0000000100073310	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073314	str	x0, [sp, #0x10]
+0000000100073318	mov	x0, x25
+000000010007331c	bl	_objc_msgSend$dayRemains
+0000000100073320	mov	x28, x0
+0000000100073324	ldr	x20, [x19, #0x738]
+0000000100073328	adrp	x8, 129 ; 0x1000f4000
+000000010007332c	ldr	x26, [x8, #0x140] ; Objc class ref: _OBJC_CLASS_$_NSString
+0000000100073330	mov	x0, x25
+0000000100073334	mov	w2, #0x1
+0000000100073338	bl	"_objc_msgSend$cannotContonueUse:"
+000000010007333c	str	x0, [sp]
+0000000100073340	adrp	x2, 98 ; 0x1000d5000
+0000000100073344	add	x2, x2, #0xef8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073348	mov	x0, x26
+000000010007334c	bl	"_objc_msgSend$stringWithFormat:"
+0000000100073350	mov	x29, x29
+0000000100073354	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073358	mov	x27, x0
+000000010007335c	adrp	x2, 107 ; 0x1000de000
+0000000100073360	add	x2, x2, #0x8b8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073364	mov	x0, x20
+0000000100073368	mov	x3, x27
+000000010007336c	bl	"_objc_msgSend$queryItemWithName:value:"
+0000000100073370	mov	x29, x29
+0000000100073374	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073378	str	x0, [sp, #0x8]
+000000010007337c	mov	x0, x27
+0000000100073380	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073384	ldr	x27, [x19, #0x738]
+0000000100073388	ldr	x0, [x25, #0x8]
+000000010007338c	adrp	x2, 92 ; 0x1000cf000
+0000000100073390	add	x2, x2, #0x678 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073394	bl	"_objc_msgSend$objectForKeyedSubscript:"
+0000000100073398	mov	x29, x29
+000000010007339c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000733a0	mov	x20, x0
+00000001000733a4	cbz	x0, 0x1000733f0
+00000001000733a8	ldr	x0, [x25, #0x8]
+00000001000733ac	adrp	x21, 92 ; 0x1000cf000
+00000001000733b0	add	x21, x21, #0x678 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000733b4	mov	x2, x21
+00000001000733b8	bl	"_objc_msgSend$objectForKeyedSubscript:"
+00000001000733bc	mov	x29, x29
+00000001000733c0	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000733c4	mov	x19, x0
+00000001000733c8	mov	x0, x27
+00000001000733cc	mov	x2, x21
+00000001000733d0	mov	x3, x19
+00000001000733d4	bl	"_objc_msgSend$queryItemWithName:value:"
+00000001000733d8	mov	x29, x29
+00000001000733dc	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000733e0	mov	x27, x0
+00000001000733e4	mov	x0, x19
+00000001000733e8	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000733ec	b	0x100073414
+00000001000733f0	adrp	x2, 92 ; 0x1000cf000
+00000001000733f4	add	x2, x2, #0x678 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000733f8	adrp	x3, 102 ; 0x1000d9000
+00000001000733fc	add	x3, x3, #0x638 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073400	mov	x0, x27
+0000000100073404	bl	"_objc_msgSend$queryItemWithName:value:"
+0000000100073408	mov	x29, x29
+000000010007340c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073410	mov	x27, x0
+0000000100073414	mov	x0, x20
+0000000100073418	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007341c	adrp	x21, 129 ; 0x1000f4000
+0000000100073420	ldr	x19, [x21, #0x148] ; Objc class ref: _OBJC_CLASS_$_NSNumber
+0000000100073424	ldr	x0, [x25, #0x18]
+0000000100073428	bl	_objc_msgSend$boolValue
+000000010007342c	cmp	w0, #0x0
+0000000100073430	mov	w8, #0x1
+0000000100073434	cinc	w2, w8, eq
+0000000100073438	mov	x0, x19
+000000010007343c	bl	"_objc_msgSend$numberWithInt:"
+0000000100073440	mov	x29, x29
+0000000100073444	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073448	mov	x25, x0
+000000010007344c	str	x0, [sp, #0x70]
+0000000100073450	ldr	x0, [x21, #0x148]
+0000000100073454	mov	x2, x24
+0000000100073458	bl	"_objc_msgSend$numberWithInt:"
+000000010007345c	mov	x29, x29
+0000000100073460	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073464	mov	x24, x0
+0000000100073468	str	x0, [sp, #0x78]
+000000010007346c	ldr	x0, [x21, #0x148]
+0000000100073470	mov	w2, #0x1
+0000000100073474	bl	"_objc_msgSend$numberWithInt:"
+0000000100073478	mov	x29, x29
+000000010007347c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073480	mov	x20, x0
+0000000100073484	str	x0, [sp, #0x80]
+0000000100073488	ldr	x0, [x21, #0x148]
+000000010007348c	mov	x2, x28
+0000000100073490	bl	"_objc_msgSend$numberWithInteger:"
+0000000100073494	mov	x29, x29
+0000000100073498	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+000000010007349c	mov	x19, x0
+00000001000734a0	str	x0, [sp, #0x88]
+00000001000734a4	adrp	x26, 129 ; 0x1000f4000
+00000001000734a8	ldr	x0, [x26, #0x150] ; Objc class ref: _OBJC_CLASS_$_NSArray
+00000001000734ac	add	x2, sp, #0x70
+00000001000734b0	mov	w3, #0x4
+00000001000734b4	bl	"_objc_msgSend$arrayWithObjects:count:"
+00000001000734b8	mov	x29, x29
+00000001000734bc	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000734c0	mov	x21, x0
+00000001000734c4	adrp	x2, 91 ; 0x1000ce000
+00000001000734c8	add	x2, x2, #0xaf8 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000734cc	bl	"_objc_msgSend$componentsJoinedByString:"
+00000001000734d0	mov	x29, x29
+00000001000734d4	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000734d8	mov	x28, x0
+00000001000734dc	bl	_objc_msgSend$integerValue
+00000001000734e0	mov	x22, x0
+00000001000734e4	adrp	x8, 129 ; 0x1000f4000
+00000001000734e8	ldr	x0, [x8, #0x240] ; Objc class ref: _OBJC_CLASS_$_NSDate
+00000001000734ec	bl	_objc_msgSend$date
+00000001000734f0	mov	x29, x29
+00000001000734f4	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000734f8	mov	x23, x0
+00000001000734fc	bl	_objc_msgSend$timeIntervalSince1970
+0000000100073500	adrp	x8, 45 ; 0x1000a0000
+0000000100073504	ldr	d1, [x8, #0xe00]
+0000000100073508	fdiv	d0, d0, d1
+000000010007350c	fcvtms	x8, d0
+0000000100073510	add	x22, x22, x8
+0000000100073514	mov	x0, x23
+0000000100073518	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007351c	mov	x0, x28
+0000000100073520	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073524	mov	x0, x21
+0000000100073528	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007352c	mov	x0, x19
+0000000100073530	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073534	mov	x0, x20
+0000000100073538	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007353c	mov	x0, x24
+0000000100073540	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073544	mov	x0, x25
+0000000100073548	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007354c	adrp	x8, 129 ; 0x1000f4000
+0000000100073550	ldr	x19, [x8, #0x738] ; Objc class ref: _OBJC_CLASS_$_NSURLQueryItem
+0000000100073554	adrp	x8, 129 ; 0x1000f4000
+0000000100073558	ldr	x0, [x8, #0x140] ; Objc class ref: _OBJC_CLASS_$_NSString
+000000010007355c	str	x22, [sp]
+0000000100073560	adrp	x2, 92 ; 0x1000cf000
+0000000100073564	add	x2, x2, #0x498 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073568	bl	"_objc_msgSend$stringWithFormat:"
+000000010007356c	mov	x29, x29
+0000000100073570	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073574	mov	x20, x0
+0000000100073578	adrp	x2, 107 ; 0x1000de000
+000000010007357c	add	x2, x2, #0x8d8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073580	mov	x0, x19
+0000000100073584	mov	x3, x20
+0000000100073588	bl	"_objc_msgSend$queryItemWithName:value:"
+000000010007358c	mov	x29, x29
+0000000100073590	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073594	mov	x19, x0
+0000000100073598	mov	x0, x20
+000000010007359c	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000735a0	ldp	x23, x22, [sp, #0x20]
+00000001000735a4	stp	x22, x23, [sp, #0x38]
+00000001000735a8	ldp	x25, x24, [sp, #0x10]
+00000001000735ac	stp	x24, x25, [sp, #0x48]
+00000001000735b0	ldr	x28, [sp, #0x8]
+00000001000735b4	stp	x19, x28, [sp, #0x58]
+00000001000735b8	str	x27, [sp, #0x68]
+00000001000735bc	ldr	x0, [x26, #0x150]
+00000001000735c0	add	x2, sp, #0x38
+00000001000735c4	mov	w3, #0x7
+00000001000735c8	bl	"_objc_msgSend$arrayWithObjects:count:"
+00000001000735cc	mov	x29, x29
+00000001000735d0	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000735d4	mov	x20, x0
+00000001000735d8	ldr	x21, [sp, #0x30]
+00000001000735dc	mov	x0, x21
+00000001000735e0	mov	x2, x20
+00000001000735e4	bl	"_objc_msgSend$setQueryItems:"
+00000001000735e8	mov	x0, x20
+00000001000735ec	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000735f0	mov	x0, x21
+00000001000735f4	bl	_objc_msgSend$query
+00000001000735f8	mov	x29, x29
+00000001000735fc	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073600	mov	x20, x0
+0000000100073604	mov	x0, x19
+0000000100073608	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007360c	mov	x0, x27
+0000000100073610	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073614	mov	x0, x28
+0000000100073618	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007361c	mov	x0, x25
+0000000100073620	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073624	mov	x0, x24
+0000000100073628	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007362c	mov	x0, x23
+0000000100073630	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073634	mov	x0, x22
+0000000100073638	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007363c	mov	x0, x21
+0000000100073640	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073644	ldur	x8, [x29, #-0x60]
+0000000100073648	adrp	x9, 89 ; 0x1000cc000
+000000010007364c	ldr	x9, [x9, #0xe0] ; literal pool symbol address: ___stack_chk_guard
+0000000100073650	ldr	x9, [x9]
+0000000100073654	cmp	x9, x8
+0000000100073658	b.ne	0x100073680
+000000010007365c	mov	x0, x20
+0000000100073660	ldp	x29, x30, [sp, #0xf0]
+0000000100073664	ldp	x20, x19, [sp, #0xe0]
+0000000100073668	ldp	x22, x21, [sp, #0xd0]
+000000010007366c	ldp	x24, x23, [sp, #0xc0]
+0000000100073670	ldp	x26, x25, [sp, #0xb0]
+0000000100073674	ldp	x28, x27, [sp, #0xa0]
+0000000100073678	add	sp, sp, #0x100
+000000010007367c	b	0x100088500 ; symbol stub for: _objc_autoreleaseReturnValue
+0000000100073680	bl	0x10008826c ; symbol stub for: ___stack_chk_fail
+
+-[LicenseManager renew]:
+0000000100073684	sub	sp, sp, #0xe0
+0000000100073688	stp	x28, x27, [sp, #0x80]
+000000010007368c	stp	x26, x25, [sp, #0x90]
+0000000100073690	stp	x24, x23, [sp, #0xa0]
+0000000100073694	stp	x22, x21, [sp, #0xb0]
+0000000100073698	stp	x20, x19, [sp, #0xc0]
+000000010007369c	stp	x29, x30, [sp, #0xd0]
+00000001000736a0	add	x29, sp, #0xd0
+00000001000736a4	mov	x19, x0
+00000001000736a8	adrp	x8, 89 ; 0x1000cc000
+00000001000736ac	ldr	x8, [x8, #0xe0] ; literal pool symbol address: ___stack_chk_guard
+00000001000736b0	ldr	x8, [x8]
+00000001000736b4	stur	x8, [x29, #-0x58]
+00000001000736b8	ldr	x0, [x0, #0x18]
+00000001000736bc	bl	_objc_msgSend$boolValue
+00000001000736c0	cbz	w0, 0x10007397c
+00000001000736c4	ldr	x0, [x19, #0x8]
+00000001000736c8	adrp	x2, 107 ; 0x1000de000
+00000001000736cc	add	x2, x2, #0x818 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000736d0	bl	"_objc_msgSend$objectForKeyedSubscript:"
+00000001000736d4	mov	x29, x29
+00000001000736d8	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000736dc	mov	x20, x0
+00000001000736e0	adrp	x25, 129 ; 0x1000f4000
+00000001000736e4	adrp	x24, 129 ; 0x1000f4000
+00000001000736e8	cbz	x0, 0x1000737b4
+00000001000736ec	ldr	x0, [x24, #0x198]
+00000001000736f0	bl	_objc_msgSend$sharedInstance
+00000001000736f4	mov	x29, x29
+00000001000736f8	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000736fc	mov	x21, x0
+0000000100073700	bl	_objc_msgSend$launchFromDifferentVer
+0000000100073704	mov	x29, x29
+0000000100073708	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+000000010007370c	mov	x22, x0
+0000000100073710	bl	_objc_msgSend$boolValue
+0000000100073714	mov	x23, x0
+0000000100073718	mov	x0, x22
+000000010007371c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073720	mov	x0, x21
+0000000100073724	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073728	tbnz	w23, #0x0, 0x1000737b4
+000000010007372c	adrp	x8, 129 ; 0x1000f4000
+0000000100073730	ldr	x0, [x8, #0x728] ; Objc class ref: _OBJC_CLASS_$_NSCalendar
+0000000100073734	bl	_objc_msgSend$currentCalendar
+0000000100073738	mov	x29, x29
+000000010007373c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073740	mov	x22, x0
+0000000100073744	ldr	x0, [x25, #0x240]
+0000000100073748	bl	0x1000885c0 ; symbol stub for: _objc_opt_new
+000000010007374c	mov	x23, x0
+0000000100073750	mov	x0, x22
+0000000100073754	mov	w2, #0x10
+0000000100073758	mov	x3, x20
+000000010007375c	mov	x4, x23
+0000000100073760	mov	x5, #0x0
+0000000100073764	bl	"_objc_msgSend$components:fromDate:toDate:options:"
+0000000100073768	mov	x29, x29
+000000010007376c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073770	mov	x21, x0
+0000000100073774	mov	x0, x23
+0000000100073778	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007377c	mov	x0, x22
+0000000100073780	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073784	mov	x0, x21
+0000000100073788	bl	_objc_msgSend$hour
+000000010007378c	cmp	x0, #0x1
+0000000100073790	b.lt	0x1000737ac
+0000000100073794	mov	x0, x21
+0000000100073798	bl	_objc_msgSend$hour
+000000010007379c	cmp	x0, #0xc
+00000001000737a0	b.ge	0x1000737ac
+00000001000737a4	mov	x0, x21
+00000001000737a8	b	0x100073970
+00000001000737ac	mov	x0, x21
+00000001000737b0	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000737b4	ldr	x0, [x25, #0x240]
+00000001000737b8	bl	0x1000885c0 ; symbol stub for: _objc_opt_new
+00000001000737bc	mov	x21, x0
+00000001000737c0	ldr	x0, [x19, #0x8]
+00000001000737c4	adrp	x3, 107 ; 0x1000de000
+00000001000737c8	add	x3, x3, #0x818 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000737cc	mov	x2, x21
+00000001000737d0	bl	"_objc_msgSend$setObject:forKeyedSubscript:"
+00000001000737d4	mov	x0, x21
+00000001000737d8	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000737dc	adrp	x8, 99 ; 0x1000d6000
+00000001000737e0	add	x8, x8, #0xff8 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000737e4	str	x8, [sp, #0x28]
+00000001000737e8	mov	x0, x19
+00000001000737ec	bl	_objc_msgSend$version
+00000001000737f0	mov	x29, x29
+00000001000737f4	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000737f8	mov	x21, x0
+00000001000737fc	str	x0, [sp, #0x50]
+0000000100073800	adrp	x2, 105 ; 0x1000dc000
+0000000100073804	add	x2, x2, #0x538 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073808	str	x2, [sp, #0x30]
+000000010007380c	ldr	x0, [x19, #0x8]
+0000000100073810	bl	"_objc_msgSend$objectForKeyedSubscript:"
+0000000100073814	mov	x29, x29
+0000000100073818	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+000000010007381c	mov	x22, x0
+0000000100073820	str	x0, [sp, #0x58]
+0000000100073824	adrp	x8, 107 ; 0x1000de000
+0000000100073828	add	x8, x8, #0x738 ; Objc cfstring ref: @"bad cfstring ref"
+000000010007382c	str	x8, [sp, #0x38]
+0000000100073830	ldr	x0, [x19, #0x8]
+0000000100073834	adrp	x2, 107 ; 0x1000de000
+0000000100073838	add	x2, x2, #0x8f8 ; Objc cfstring ref: @"bad cfstring ref"
+000000010007383c	bl	"_objc_msgSend$objectForKeyedSubscript:"
+0000000100073840	mov	x29, x29
+0000000100073844	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073848	mov	x23, x0
+000000010007384c	str	x0, [sp, #0x60]
+0000000100073850	adrp	x8, 107 ; 0x1000de000
+0000000100073854	add	x8, x8, #0x918 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073858	str	x8, [sp, #0x40]
+000000010007385c	ldr	x0, [x24, #0x198]
+0000000100073860	bl	_objc_msgSend$sharedInstance
+0000000100073864	mov	x29, x29
+0000000100073868	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+000000010007386c	mov	x24, x0
+0000000100073870	bl	_objc_msgSend$getUserId
+0000000100073874	mov	x29, x29
+0000000100073878	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+000000010007387c	mov	x25, x0
+0000000100073880	str	x0, [sp, #0x68]
+0000000100073884	adrp	x2, 92 ; 0x1000cf000
+0000000100073888	add	x2, x2, #0x678 ; Objc cfstring ref: @"bad cfstring ref"
+000000010007388c	str	x2, [sp, #0x48]
+0000000100073890	ldr	x0, [x19, #0x8]
+0000000100073894	bl	"_objc_msgSend$objectForKeyedSubscript:"
+0000000100073898	mov	x29, x29
+000000010007389c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000738a0	mov	x26, x0
+00000001000738a4	adrp	x27, 107 ; 0x1000de000
+00000001000738a8	add	x27, x27, #0x938 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000738ac	mov	x0, x27
+00000001000738b0	mov	x2, x26
+00000001000738b4	bl	"_objc_msgSend$isEqualTo:"
+00000001000738b8	adrp	x8, 91 ; 0x1000ce000
+00000001000738bc	add	x8, x8, #0xaf8 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000738c0	cmp	w0, #0x0
+00000001000738c4	csel	x8, x27, x8, ne
+00000001000738c8	str	x8, [sp, #0x70]
+00000001000738cc	adrp	x8, 129 ; 0x1000f4000
+00000001000738d0	ldr	x0, [x8, #0x1a8] ; Objc class ref: _OBJC_CLASS_$_NSDictionary
+00000001000738d4	add	x2, sp, #0x50
+00000001000738d8	add	x3, sp, #0x28
+00000001000738dc	mov	w4, #0x5
+00000001000738e0	bl	"_objc_msgSend$dictionaryWithObjects:forKeys:count:"
+00000001000738e4	mov	x29, x29
+00000001000738e8	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000738ec	mov	x27, x0
+00000001000738f0	mov	x0, x26
+00000001000738f4	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000738f8	mov	x0, x25
+00000001000738fc	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073900	mov	x0, x24
+0000000100073904	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073908	mov	x0, x23
+000000010007390c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073910	mov	x0, x22
+0000000100073914	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073918	mov	x0, x21
+000000010007391c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073920	adrp	x8, 89 ; 0x1000cc000
+0000000100073924	ldr	x8, [x8, #0xd0] ; literal pool symbol address: __NSConcreteStackBlock
+0000000100073928	str	x8, [sp]
+000000010007392c	adrp	x8, 45 ; 0x1000a0000
+0000000100073930	ldr	d0, [x8, #0xc78]
+0000000100073934	adrp	x8, 0 ; 0x100073000
+0000000100073938	add	x8, x8, #0x9b8
+000000010007393c	str	d0, [sp, #0x8]
+0000000100073940	adrp	x9, 91 ; 0x1000ce000
+0000000100073944	add	x9, x9, #0x388
+0000000100073948	stp	x8, x9, [sp, #0x10]
+000000010007394c	str	x19, [sp, #0x20]
+0000000100073950	adrp	x2, 107 ; 0x1000de000
+0000000100073954	add	x2, x2, #0x958 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073958	mov	x5, sp
+000000010007395c	mov	x0, x19
+0000000100073960	mov	x3, x27
+0000000100073964	mov	x4, #0x0
+0000000100073968	bl	"_objc_msgSend$sendPost:data:host:callback:"
+000000010007396c	mov	x0, x27
+0000000100073970	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073974	mov	x0, x20
+0000000100073978	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007397c	ldur	x8, [x29, #-0x58]
+0000000100073980	adrp	x9, 89 ; 0x1000cc000
+0000000100073984	ldr	x9, [x9, #0xe0] ; literal pool symbol address: ___stack_chk_guard
+0000000100073988	ldr	x9, [x9]
+000000010007398c	cmp	x9, x8
+0000000100073990	b.ne	0x1000739b4
+0000000100073994	ldp	x29, x30, [sp, #0xd0]
+0000000100073998	ldp	x20, x19, [sp, #0xc0]
+000000010007399c	ldp	x22, x21, [sp, #0xb0]
+00000001000739a0	ldp	x24, x23, [sp, #0xa0]
+00000001000739a4	ldp	x26, x25, [sp, #0x90]
+00000001000739a8	ldp	x28, x27, [sp, #0x80]
+00000001000739ac	add	sp, sp, #0xe0
+00000001000739b0	ret
+00000001000739b4	bl	0x10008826c ; symbol stub for: ___stack_chk_fail
+___23-[LicenseManager renew]_block_invoke:
+00000001000739b8	stp	x26, x25, [sp, #-0x50]!
+00000001000739bc	stp	x24, x23, [sp, #0x10]
+00000001000739c0	stp	x22, x21, [sp, #0x20]
+00000001000739c4	stp	x20, x19, [sp, #0x30]
+00000001000739c8	stp	x29, x30, [sp, #0x40]
+00000001000739cc	add	x29, sp, #0x40
+00000001000739d0	mov	x19, x2
+00000001000739d4	mov	x21, x1
+00000001000739d8	mov	x20, x0
+00000001000739dc	mov	x0, x2
+00000001000739e0	bl	0x1000885e4 ; symbol stub for: _objc_retain
+00000001000739e4	tbz	w21, #0x0, 0x100073aa8
+00000001000739e8	adrp	x2, 94 ; 0x1000d1000
+00000001000739ec	add	x2, x2, #0x358 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000739f0	mov	x0, x19
+00000001000739f4	bl	"_objc_msgSend$objectForKeyedSubscript:"
+00000001000739f8	mov	x29, x29
+00000001000739fc	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073a00	mov	x21, x0
+0000000100073a04	bl	_objc_msgSend$boolValue
+0000000100073a08	tbz	w0, #0x0, 0x100073b18
+0000000100073a0c	ldr	x22, [x20, #0x20]
+0000000100073a10	ldr	x0, [x22, #0x8]
+0000000100073a14	adrp	x2, 105 ; 0x1000dc000
+0000000100073a18	add	x2, x2, #0x518 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073a1c	bl	"_objc_msgSend$objectForKeyedSubscript:"
+0000000100073a20	mov	x29, x29
+0000000100073a24	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073a28	mov	x23, x0
+0000000100073a2c	ldr	x8, [x20, #0x20]
+0000000100073a30	ldr	x0, [x8, #0x8]
+0000000100073a34	adrp	x2, 105 ; 0x1000dc000
+0000000100073a38	add	x2, x2, #0x538 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073a3c	bl	"_objc_msgSend$objectForKeyedSubscript:"
+0000000100073a40	mov	x29, x29
+0000000100073a44	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073a48	mov	x24, x0
+0000000100073a4c	adrp	x2, 101 ; 0x1000d8000
+0000000100073a50	add	x2, x2, #0x5f8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073a54	mov	x0, x19
+0000000100073a58	bl	"_objc_msgSend$objectForKeyedSubscript:"
+0000000100073a5c	mov	x29, x29
+0000000100073a60	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073a64	mov	x25, x0
+0000000100073a68	mov	x0, x22
+0000000100073a6c	mov	x2, x23
+0000000100073a70	mov	x3, x24
+0000000100073a74	mov	x4, x25
+0000000100073a78	bl	"_objc_msgSend$writeLicenseInfo:with:from:"
+0000000100073a7c	mov	x22, x0
+0000000100073a80	mov	x0, x25
+0000000100073a84	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073a88	mov	x0, x24
+0000000100073a8c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073a90	mov	x0, x23
+0000000100073a94	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073a98	mov	x0, x21
+0000000100073a9c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073aa0	tbz	w22, #0x0, 0x100073b20
+0000000100073aa4	b	0x100073b28
+0000000100073aa8	adrp	x8, 129 ; 0x1000f4000
+0000000100073aac	ldr	x21, [x8, #0x148] ; Objc class ref: _OBJC_CLASS_$_NSNumber
+0000000100073ab0	ldr	x8, [x20, #0x20]
+0000000100073ab4	ldr	x0, [x8, #0x8]
+0000000100073ab8	adrp	x22, 107 ; 0x1000de000
+0000000100073abc	add	x22, x22, #0x7f8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073ac0	mov	x2, x22
+0000000100073ac4	bl	"_objc_msgSend$objectForKeyedSubscript:"
+0000000100073ac8	mov	x29, x29
+0000000100073acc	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073ad0	mov	x23, x0
+0000000100073ad4	bl	_objc_msgSend$intValue
+0000000100073ad8	add	w2, w0, #0x1
+0000000100073adc	mov	x0, x21
+0000000100073ae0	bl	"_objc_msgSend$numberWithInt:"
+0000000100073ae4	mov	x29, x29
+0000000100073ae8	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073aec	mov	x21, x0
+0000000100073af0	ldr	x8, [x20, #0x20]
+0000000100073af4	ldr	x0, [x8, #0x8]
+0000000100073af8	mov	x2, x21
+0000000100073afc	mov	x3, x22
+0000000100073b00	bl	"_objc_msgSend$setObject:forKeyedSubscript:"
+0000000100073b04	mov	x0, x21
+0000000100073b08	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073b0c	mov	x0, x23
+0000000100073b10	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073b14	b	0x100073b28
+0000000100073b18	mov	x0, x21
+0000000100073b1c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073b20	ldr	x0, [x20, #0x20]
+0000000100073b24	bl	_objc_msgSend$unfillLicense
+0000000100073b28	mov	x0, x19
+0000000100073b2c	ldp	x29, x30, [sp, #0x40]
+0000000100073b30	ldp	x20, x19, [sp, #0x30]
+0000000100073b34	ldp	x22, x21, [sp, #0x20]
+0000000100073b38	ldp	x24, x23, [sp, #0x10]
+0000000100073b3c	ldp	x26, x25, [sp], #0x50
+0000000100073b40	b	0x1000885d8 ; symbol stub for: _objc_release
+
+-[LicenseManager deactivate:]:
+0000000100073b44	sub	sp, sp, #0x100
+0000000100073b48	stp	x28, x27, [sp, #0xa0]
+0000000100073b4c	stp	x26, x25, [sp, #0xb0]
+0000000100073b50	stp	x24, x23, [sp, #0xc0]
+0000000100073b54	stp	x22, x21, [sp, #0xd0]
+0000000100073b58	stp	x20, x19, [sp, #0xe0]
+0000000100073b5c	stp	x29, x30, [sp, #0xf0]
+0000000100073b60	add	x29, sp, #0xf0
+0000000100073b64	mov	x19, x2
+0000000100073b68	mov	x23, x0
+0000000100073b6c	adrp	x8, 89 ; 0x1000cc000
+0000000100073b70	ldr	x8, [x8, #0xe0] ; literal pool symbol address: ___stack_chk_guard
+0000000100073b74	ldr	x8, [x8]
+0000000100073b78	stur	x8, [x29, #-0x60]
+0000000100073b7c	mov	x0, x2
+0000000100073b80	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100073b84	ldr	x0, [x23, #0x18]
+0000000100073b88	bl	_objc_msgSend$boolValue
+0000000100073b8c	tbz	w0, #0x0, 0x100073dc8
+0000000100073b90	ldr	x0, [x23, #0x8]
+0000000100073b94	adrp	x2, 105 ; 0x1000dc000
+0000000100073b98	add	x2, x2, #0x518 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073b9c	bl	"_objc_msgSend$objectForKeyedSubscript:"
+0000000100073ba0	mov	x29, x29
+0000000100073ba4	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073ba8	mov	x20, x0
+0000000100073bac	mov	x0, x23
+0000000100073bb0	bl	_objc_msgSend$fingerPrintNew
+0000000100073bb4	mov	x29, x29
+0000000100073bb8	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073bbc	mov	x21, x0
+0000000100073bc0	ldr	x0, [x23, #0x8]
+0000000100073bc4	adrp	x27, 105 ; 0x1000dc000
+0000000100073bc8	add	x27, x27, #0x538 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073bcc	mov	x2, x27
+0000000100073bd0	bl	"_objc_msgSend$objectForKeyedSubscript:"
+0000000100073bd4	mov	x29, x29
+0000000100073bd8	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073bdc	mov	x22, x0
+0000000100073be0	ldr	x0, [x23, #0x8]
+0000000100073be4	adrp	x2, 107 ; 0x1000de000
+0000000100073be8	add	x2, x2, #0x8f8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073bec	bl	"_objc_msgSend$objectForKeyedSubscript:"
+0000000100073bf0	mov	x29, x29
+0000000100073bf4	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073bf8	mov	x24, x0
+0000000100073bfc	ldr	x0, [x23, #0x8]
+0000000100073c00	adrp	x2, 92 ; 0x1000cf000
+0000000100073c04	add	x2, x2, #0x678 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073c08	bl	"_objc_msgSend$objectForKeyedSubscript:"
+0000000100073c0c	mov	x29, x29
+0000000100073c10	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073c14	mov	x25, x0
+0000000100073c18	adrp	x8, 129 ; 0x1000f4000
+0000000100073c1c	ldr	x26, [x8, #0x720] ; Objc class ref: Crypto
+0000000100073c20	stp	x21, x20, [sp]
+0000000100073c24	stp	x20, x21, [sp, #0x78]
+0000000100073c28	str	x22, [sp, #0x88]
+0000000100073c2c	adrp	x8, 129 ; 0x1000f4000
+0000000100073c30	ldr	x0, [x8, #0x150] ; Objc class ref: _OBJC_CLASS_$_NSArray
+0000000100073c34	add	x2, sp, #0x78
+0000000100073c38	mov	w3, #0x3
+0000000100073c3c	bl	"_objc_msgSend$arrayWithObjects:count:"
+0000000100073c40	mov	x29, x29
+0000000100073c44	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073c48	mov	x28, x0
+0000000100073c4c	adrp	x2, 91 ; 0x1000ce000
+0000000100073c50	add	x2, x2, #0xaf8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073c54	bl	"_objc_msgSend$componentsJoinedByString:"
+0000000100073c58	mov	x29, x29
+0000000100073c5c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073c60	mov	x20, x0
+0000000100073c64	mov	x0, x26
+0000000100073c68	mov	x2, x20
+0000000100073c6c	bl	"_objc_msgSend$rawHash:"
+0000000100073c70	mov	x29, x29
+0000000100073c74	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073c78	mov	x21, x0
+0000000100073c7c	mov	x2, #0x0
+0000000100073c80	bl	"_objc_msgSend$base64EncodedStringWithOptions:"
+0000000100073c84	mov	x29, x29
+0000000100073c88	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073c8c	mov	x26, x0
+0000000100073c90	mov	x0, x21
+0000000100073c94	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073c98	mov	x0, x20
+0000000100073c9c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073ca0	mov	x0, x28
+0000000100073ca4	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073ca8	adrp	x8, 107 ; 0x1000de000
+0000000100073cac	add	x8, x8, #0x738 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073cb0	stp	x8, x27, [sp, #0x48]
+0000000100073cb4	stp	x24, x22, [sp, #0x60]
+0000000100073cb8	adrp	x8, 107 ; 0x1000de000
+0000000100073cbc	add	x8, x8, #0x798 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073cc0	str	x8, [sp, #0x58]
+0000000100073cc4	str	x26, [sp, #0x70]
+0000000100073cc8	adrp	x8, 129 ; 0x1000f4000
+0000000100073ccc	ldr	x0, [x8, #0x1a8] ; Objc class ref: _OBJC_CLASS_$_NSDictionary
+0000000100073cd0	add	x2, sp, #0x60
+0000000100073cd4	add	x3, sp, #0x48
+0000000100073cd8	mov	w4, #0x3
+0000000100073cdc	bl	"_objc_msgSend$dictionaryWithObjects:forKeys:count:"
+0000000100073ce0	mov	x29, x29
+0000000100073ce4	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073ce8	mov	x27, x0
+0000000100073cec	adrp	x8, 89 ; 0x1000cc000
+0000000100073cf0	ldr	x8, [x8, #0xd0] ; literal pool symbol address: __NSConcreteStackBlock
+0000000100073cf4	str	x8, [sp, #0x10]
+0000000100073cf8	adrp	x8, 45 ; 0x1000a0000
+0000000100073cfc	ldr	d0, [x8, #0xc78]
+0000000100073d00	str	d0, [sp, #0x18]
+0000000100073d04	adrp	x8, 0 ; 0x100073000
+0000000100073d08	add	x8, x8, #0xe20
+0000000100073d0c	adrp	x9, 91 ; 0x1000ce000
+0000000100073d10	add	x9, x9, #0x3b8
+0000000100073d14	stp	x8, x9, [sp, #0x20]
+0000000100073d18	mov	x0, x25
+0000000100073d1c	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100073d20	stp	x25, x23, [sp, #0x30]
+0000000100073d24	mov	x0, x19
+0000000100073d28	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100073d2c	str	x19, [sp, #0x40]
+0000000100073d30	adrp	x2, 107 ; 0x1000de000
+0000000100073d34	add	x2, x2, #0x978 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073d38	add	x5, sp, #0x10
+0000000100073d3c	mov	x0, x23
+0000000100073d40	mov	x3, x27
+0000000100073d44	mov	x4, #0x0
+0000000100073d48	bl	"_objc_msgSend$sendPost:data:host:callback:"
+0000000100073d4c	adrp	x0, 107 ; 0x1000de000
+0000000100073d50	add	x0, x0, #0x938 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073d54	mov	x2, x25
+0000000100073d58	bl	"_objc_msgSend$isEqualTo:"
+0000000100073d5c	tbnz	w0, #0x0, 0x100073d7c
+0000000100073d60	mov	x0, x23
+0000000100073d64	bl	_objc_msgSend$unfillLicense
+0000000100073d68	ldr	x8, [x19, #0x10]
+0000000100073d6c	mov	x0, x19
+0000000100073d70	mov	w1, #0x1
+0000000100073d74	mov	x2, #0x0
+0000000100073d78	blr	x8
+0000000100073d7c	ldr	x0, [sp, #0x40]
+0000000100073d80	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073d84	ldr	x0, [sp, #0x30]
+0000000100073d88	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073d8c	mov	x0, x27
+0000000100073d90	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073d94	mov	x0, x26
+0000000100073d98	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073d9c	mov	x0, x25
+0000000100073da0	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073da4	mov	x0, x24
+0000000100073da8	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073dac	mov	x0, x22
+0000000100073db0	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073db4	ldr	x0, [sp]
+0000000100073db8	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073dbc	ldr	x0, [sp, #0x8]
+0000000100073dc0	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073dc4	b	0x100073ddc
+0000000100073dc8	ldr	x8, [x19, #0x10]
+0000000100073dcc	mov	x0, x19
+0000000100073dd0	mov	w1, #0x1
+0000000100073dd4	mov	x2, #0x0
+0000000100073dd8	blr	x8
+0000000100073ddc	mov	x0, x19
+0000000100073de0	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100073de4	ldur	x8, [x29, #-0x60]
+0000000100073de8	adrp	x9, 89 ; 0x1000cc000
+0000000100073dec	ldr	x9, [x9, #0xe0] ; literal pool symbol address: ___stack_chk_guard
+0000000100073df0	ldr	x9, [x9]
+0000000100073df4	cmp	x9, x8
+0000000100073df8	b.ne	0x100073e1c
+0000000100073dfc	ldp	x29, x30, [sp, #0xf0]
+0000000100073e00	ldp	x20, x19, [sp, #0xe0]
+0000000100073e04	ldp	x22, x21, [sp, #0xd0]
+0000000100073e08	ldp	x24, x23, [sp, #0xc0]
+0000000100073e0c	ldp	x26, x25, [sp, #0xb0]
+0000000100073e10	ldp	x28, x27, [sp, #0xa0]
+0000000100073e14	add	sp, sp, #0x100
+0000000100073e18	ret
+0000000100073e1c	bl	0x10008826c ; symbol stub for: ___stack_chk_fail
+___29-[LicenseManager deactivate:]_block_invoke:
+0000000100073e20	stp	x22, x21, [sp, #-0x30]!
+0000000100073e24	stp	x20, x19, [sp, #0x10]
+0000000100073e28	stp	x29, x30, [sp, #0x20]
+0000000100073e2c	add	x29, sp, #0x20
+0000000100073e30	mov	x19, x2
+0000000100073e34	mov	x20, x1
+0000000100073e38	mov	x21, x0
+0000000100073e3c	mov	x0, x2
+0000000100073e40	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100073e44	ldr	x2, [x21, #0x20]
+0000000100073e48	adrp	x0, 107 ; 0x1000de000
+0000000100073e4c	add	x0, x0, #0x938 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073e50	bl	"_objc_msgSend$isEqualTo:"
+0000000100073e54	cbz	w0, 0x100073e78
+0000000100073e58	cbz	w20, 0x100073e64
+0000000100073e5c	ldr	x0, [x21, #0x28]
+0000000100073e60	bl	_objc_msgSend$unfillLicense
+0000000100073e64	ldr	x0, [x21, #0x30]
+0000000100073e68	ldr	x8, [x0, #0x10]
+0000000100073e6c	mov	x1, x20
+0000000100073e70	mov	x2, x19
+0000000100073e74	blr	x8
+0000000100073e78	mov	x0, x19
+0000000100073e7c	ldp	x29, x30, [sp, #0x20]
+0000000100073e80	ldp	x20, x19, [sp, #0x10]
+0000000100073e84	ldp	x22, x21, [sp], #0x30
+0000000100073e88	b	0x1000885d8 ; symbol stub for: _objc_release
+
+-[LicenseManager activate:with:callback:]:
+0000000100073e8c	mov	x5, x4
+0000000100073e90	mov	w4, #0x0
+0000000100073e94	b	"_objc_msgSend$activate:with:force:callback:"
+
+-[LicenseManager activate:with:force:callback:]:
+0000000100073e98	sub	sp, sp, #0x150
+0000000100073e9c	stp	x28, x27, [sp, #0xf0]
+0000000100073ea0	stp	x26, x25, [sp, #0x100]
+0000000100073ea4	stp	x24, x23, [sp, #0x110]
+0000000100073ea8	stp	x22, x21, [sp, #0x120]
+0000000100073eac	stp	x20, x19, [sp, #0x130]
+0000000100073eb0	stp	x29, x30, [sp, #0x140]
+0000000100073eb4	add	x29, sp, #0x140
+0000000100073eb8	mov	x21, x5
+0000000100073ebc	mov	x23, x4
+0000000100073ec0	mov	x20, x3
+0000000100073ec4	mov	x19, x2
+0000000100073ec8	mov	x22, x0
+0000000100073ecc	adrp	x8, 89 ; 0x1000cc000
+0000000100073ed0	ldr	x8, [x8, #0xe0] ; literal pool symbol address: ___stack_chk_guard
+0000000100073ed4	ldr	x8, [x8]
+0000000100073ed8	stur	x8, [x29, #-0x60]
+0000000100073edc	mov	x0, x2
+0000000100073ee0	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100073ee4	mov	x0, x20
+0000000100073ee8	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100073eec	mov	x0, x21
+0000000100073ef0	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100073ef4	mov	x0, x22
+0000000100073ef8	mov	x2, x19
+0000000100073efc	bl	"_objc_msgSend$validateEmail:"
+0000000100073f00	tbz	w0, #0x0, 0x100074100
+0000000100073f04	mov	x0, x22
+0000000100073f08	mov	x2, x20
+0000000100073f0c	bl	"_objc_msgSend$quickValidateLicense:"
+0000000100073f10	tbz	w0, #0x0, 0x100074110
+0000000100073f14	adrp	x8, 99 ; 0x1000d6000
+0000000100073f18	add	x8, x8, #0xff8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073f1c	str	x8, [sp, #0x60]
+0000000100073f20	mov	x0, x22
+0000000100073f24	bl	_objc_msgSend$version
+0000000100073f28	mov	x29, x29
+0000000100073f2c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073f30	str	x0, [sp, #0x10]
+0000000100073f34	adrp	x8, 105 ; 0x1000dc000
+0000000100073f38	add	x8, x8, #0x538 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073f3c	stp	x0, x20, [sp, #0xa0]
+0000000100073f40	adrp	x9, 105 ; 0x1000dc000
+0000000100073f44	add	x9, x9, #0x518 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073f48	stp	x8, x9, [sp, #0x68]
+0000000100073f4c	str	x19, [sp, #0xb0]
+0000000100073f50	adrp	x8, 107 ; 0x1000de000
+0000000100073f54	add	x8, x8, #0x738 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073f58	str	x8, [sp, #0x78]
+0000000100073f5c	mov	x0, x22
+0000000100073f60	bl	_objc_msgSend$deviceLabel
+0000000100073f64	mov	x29, x29
+0000000100073f68	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073f6c	mov	x26, x0
+0000000100073f70	str	x0, [sp, #0xb8]
+0000000100073f74	adrp	x8, 92 ; 0x1000cf000
+0000000100073f78	add	x8, x8, #0x198 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073f7c	str	x8, [sp, #0x80]
+0000000100073f80	mov	x0, x22
+0000000100073f84	bl	_objc_msgSend$fingerPrintNew
+0000000100073f88	mov	x29, x29
+0000000100073f8c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073f90	mov	x27, x0
+0000000100073f94	str	x0, [sp, #0xc0]
+0000000100073f98	adrp	x8, 107 ; 0x1000de000
+0000000100073f9c	add	x8, x8, #0x918 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073fa0	str	x8, [sp, #0x88]
+0000000100073fa4	adrp	x8, 129 ; 0x1000f4000
+0000000100073fa8	ldr	x0, [x8, #0x198] ; Objc class ref: Setting
+0000000100073fac	bl	_objc_msgSend$sharedInstance
+0000000100073fb0	mov	x29, x29
+0000000100073fb4	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073fb8	mov	x28, x0
+0000000100073fbc	bl	_objc_msgSend$getUserId
+0000000100073fc0	mov	x29, x29
+0000000100073fc4	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073fc8	mov	x24, x0
+0000000100073fcc	str	x0, [sp, #0xc8]
+0000000100073fd0	adrp	x8, 107 ; 0x1000de000
+0000000100073fd4	add	x8, x8, #0x9d8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100073fd8	str	x8, [sp, #0x90]
+0000000100073fdc	adrp	x8, 129 ; 0x1000f4000
+0000000100073fe0	ldr	x0, [x8, #0x148] ; Objc class ref: _OBJC_CLASS_$_NSNumber
+0000000100073fe4	mov	x2, x23
+0000000100073fe8	bl	"_objc_msgSend$numberWithBool:"
+0000000100073fec	mov	x29, x29
+0000000100073ff0	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100073ff4	mov	x25, x0
+0000000100073ff8	adrp	x8, 92 ; 0x1000cf000
+0000000100073ffc	add	x8, x8, #0x678 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100074000	str	x8, [sp, #0x98]
+0000000100074004	adrp	x8, 90 ; 0x1000ce000
+0000000100074008	add	x8, x8, #0xaf8 ; Objc cfstring ref: @"bad cfstring ref"
+000000010007400c	stp	x0, x8, [sp, #0xd0]
+0000000100074010	adrp	x8, 128 ; 0x1000f4000
+0000000100074014	ldr	x0, [x8, #0x1a8] ; Objc class ref: _OBJC_CLASS_$_NSDictionary
+0000000100074018	add	x2, sp, #0xa0
+000000010007401c	add	x3, sp, #0x60
+0000000100074020	mov	w4, #0x8
+0000000100074024	bl	"_objc_msgSend$dictionaryWithObjects:forKeys:count:"
+0000000100074028	mov	x29, x29
+000000010007402c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100074030	str	x0, [sp, #0x8]
+0000000100074034	mov	x0, x25
+0000000100074038	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007403c	mov	x0, x24
+0000000100074040	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100074044	mov	x0, x28
+0000000100074048	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007404c	mov	x0, x27
+0000000100074050	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100074054	mov	x0, x26
+0000000100074058	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007405c	ldr	x0, [sp, #0x10]
+0000000100074060	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100074064	adrp	x8, 88 ; 0x1000cc000
+0000000100074068	ldr	x8, [x8, #0xd0] ; literal pool symbol address: __NSConcreteStackBlock
+000000010007406c	str	x8, [sp, #0x18]
+0000000100074070	adrp	x8, 44 ; 0x1000a0000
+0000000100074074	ldr	d0, [x8, #0xc78]
+0000000100074078	str	d0, [sp, #0x20]
+000000010007407c	adrp	x8, 0 ; 0x100074000
+0000000100074080	add	x8, x8, #0x17c
+0000000100074084	adrp	x9, 90 ; 0x1000ce000
+0000000100074088	add	x9, x9, #0x3e8
+000000010007408c	stp	x8, x9, [sp, #0x28]
+0000000100074090	mov	x0, x21
+0000000100074094	bl	0x1000885e4 ; symbol stub for: _objc_retain
+0000000100074098	str	x21, [sp, #0x50]
+000000010007409c	str	x22, [sp, #0x38]
+00000001000740a0	mov	x0, x19
+00000001000740a4	bl	0x1000885e4 ; symbol stub for: _objc_retain
+00000001000740a8	str	x19, [sp, #0x40]
+00000001000740ac	mov	x0, x20
+00000001000740b0	bl	0x1000885e4 ; symbol stub for: _objc_retain
+00000001000740b4	str	x20, [sp, #0x48]
+00000001000740b8	strb	w23, [sp, #0x58]
+00000001000740bc	adrp	x2, 106 ; 0x1000de000
+00000001000740c0	add	x2, x2, #0x9f8 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000740c4	add	x5, sp, #0x18
+00000001000740c8	mov	x0, x22
+00000001000740cc	ldr	x22, [sp, #0x8]
+00000001000740d0	mov	x3, x22
+00000001000740d4	mov	x4, #0x0
+00000001000740d8	bl	"_objc_msgSend$sendPost:data:host:callback:"
+00000001000740dc	ldr	x0, [sp, #0x48]
+00000001000740e0	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000740e4	ldr	x0, [sp, #0x40]
+00000001000740e8	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000740ec	ldr	x0, [sp, #0x50]
+00000001000740f0	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000740f4	mov	x0, x22
+00000001000740f8	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000740fc	b	0x100074128
+0000000100074100	ldr	x8, [x21, #0x10]
+0000000100074104	adrp	x2, 106 ; 0x1000de000
+0000000100074108	add	x2, x2, #0x998 ; Objc cfstring ref: @"bad cfstring ref"
+000000010007410c	b	0x10007411c
+0000000100074110	ldr	x8, [x21, #0x10]
+0000000100074114	adrp	x2, 106 ; 0x1000de000
+0000000100074118	add	x2, x2, #0x9b8 ; Objc cfstring ref: @"bad cfstring ref"
+000000010007411c	mov	x0, x21
+0000000100074120	mov	w1, #0x0
+0000000100074124	blr	x8
+0000000100074128	mov	x0, x21
+000000010007412c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100074130	mov	x0, x20
+0000000100074134	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100074138	mov	x0, x19
+000000010007413c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100074140	ldur	x8, [x29, #-0x60]
+0000000100074144	adrp	x9, 88 ; 0x1000cc000
+0000000100074148	ldr	x9, [x9, #0xe0] ; literal pool symbol address: ___stack_chk_guard
+000000010007414c	ldr	x9, [x9]
+0000000100074150	cmp	x9, x8
+0000000100074154	b.ne	0x100074178
+0000000100074158	ldp	x29, x30, [sp, #0x140]
+000000010007415c	ldp	x20, x19, [sp, #0x130]
+0000000100074160	ldp	x22, x21, [sp, #0x120]
+0000000100074164	ldp	x24, x23, [sp, #0x110]
+0000000100074168	ldp	x26, x25, [sp, #0x100]
+000000010007416c	ldp	x28, x27, [sp, #0xf0]
+0000000100074170	add	sp, sp, #0x150
+0000000100074174	ret
+0000000100074178	bl	0x10008826c ; symbol stub for: ___stack_chk_fail
+___47-[LicenseManager activate:with:force:callback:]_block_invoke:
+000000010007417c	sub	sp, sp, #0x90
+0000000100074180	stp	x24, x23, [sp, #0x50]
+0000000100074184	stp	x22, x21, [sp, #0x60]
+0000000100074188	stp	x20, x19, [sp, #0x70]
+000000010007418c	stp	x29, x30, [sp, #0x80]
+0000000100074190	add	x29, sp, #0x80
+0000000100074194	mov	x19, x2
+0000000100074198	mov	x21, x1
+000000010007419c	mov	x20, x0
+00000001000741a0	mov	x0, x2
+00000001000741a4	bl	0x1000885e4 ; symbol stub for: _objc_retain
+00000001000741a8	tbz	w21, #0x0, 0x100074224
+00000001000741ac	mov	x0, x19
+00000001000741b0	bl	0x1000885e4 ; symbol stub for: _objc_retain
+00000001000741b4	adrp	x22, 102 ; 0x1000da000
+00000001000741b8	add	x22, x22, #0xd78 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000741bc	mov	x0, x19
+00000001000741c0	mov	x2, x22
+00000001000741c4	bl	"_objc_msgSend$objectForKeyedSubscript:"
+00000001000741c8	mov	x29, x29
+00000001000741cc	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000741d0	mov	x23, x0
+00000001000741d4	bl	_objc_msgSend$intValue
+00000001000741d8	mov	x21, x0
+00000001000741dc	mov	x0, x23
+00000001000741e0	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000741e4	mov	x0, x19
+00000001000741e8	mov	x2, x22
+00000001000741ec	bl	"_objc_msgSend$objectForKeyedSubscript:"
+00000001000741f0	mov	x29, x29
+00000001000741f4	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000741f8	mov	x22, x0
+00000001000741fc	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100074200	cbz	x22, 0x100074240
+0000000100074204	tbz	w21, #0x1f, 0x100074254
+0000000100074208	cmn	w21, #0x2
+000000010007420c	b.eq	0x1000742bc
+0000000100074210	cmn	w21, #0x1
+0000000100074214	b.ne	0x100074348
+0000000100074218	ldr	x0, [x20, #0x38]
+000000010007421c	ldr	x8, [x0, #0x10]
+0000000100074220	b	0x100074338
+0000000100074224	ldr	x0, [x20, #0x38]
+0000000100074228	ldr	x8, [x0, #0x10]
+000000010007422c	adrp	x2, 106 ; 0x1000de000
+0000000100074230	add	x2, x2, #0xa18 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100074234	mov	w1, #0x0
+0000000100074238	blr	x8
+000000010007423c	b	0x100074350
+0000000100074240	ldr	x0, [x20, #0x38]
+0000000100074244	ldr	x8, [x0, #0x10]
+0000000100074248	adrp	x2, 106 ; 0x1000de000
+000000010007424c	add	x2, x2, #0xa18 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100074250	b	0x100074340
+0000000100074254	cmp	w21, #0x1
+0000000100074258	b.eq	0x1000742d0
+000000010007425c	cbnz	w21, 0x100074348
+0000000100074260	ldp	x21, x22, [x20, #0x20]
+0000000100074264	ldr	x23, [x20, #0x30]
+0000000100074268	adrp	x2, 100 ; 0x1000d8000
+000000010007426c	add	x2, x2, #0x5f8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100074270	mov	x0, x19
+0000000100074274	bl	"_objc_msgSend$objectForKeyedSubscript:"
+0000000100074278	mov	x29, x29
+000000010007427c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100074280	mov	x24, x0
+0000000100074284	mov	x0, x21
+0000000100074288	mov	x2, x22
+000000010007428c	mov	x3, x23
+0000000100074290	mov	x4, x24
+0000000100074294	bl	"_objc_msgSend$writeLicenseInfo:with:from:"
+0000000100074298	mov	x21, x0
+000000010007429c	mov	x0, x24
+00000001000742a0	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000742a4	ldr	x0, [x20, #0x38]
+00000001000742a8	ldr	x8, [x0, #0x10]
+00000001000742ac	cbz	w21, 0x100074338
+00000001000742b0	adrp	x2, 90 ; 0x1000ce000
+00000001000742b4	add	x2, x2, #0xaf8 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000742b8	b	0x100074330
+00000001000742bc	ldr	x0, [x20, #0x38]
+00000001000742c0	ldr	x8, [x0, #0x10]
+00000001000742c4	adrp	x2, 106 ; 0x1000de000
+00000001000742c8	add	x2, x2, #0xad8 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000742cc	b	0x100074340
+00000001000742d0	ldrb	w8, [x20, #0x40]
+00000001000742d4	tbz	w8, #0x0, 0x100074370
+00000001000742d8	ldp	x21, x22, [x20, #0x20]
+00000001000742dc	ldr	x23, [x20, #0x30]
+00000001000742e0	adrp	x2, 100 ; 0x1000d8000
+00000001000742e4	add	x2, x2, #0x5f8 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000742e8	mov	x0, x19
+00000001000742ec	bl	"_objc_msgSend$objectForKeyedSubscript:"
+00000001000742f0	mov	x29, x29
+00000001000742f4	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000742f8	mov	x24, x0
+00000001000742fc	mov	x0, x21
+0000000100074300	mov	x2, x22
+0000000100074304	mov	x3, x23
+0000000100074308	mov	x4, x24
+000000010007430c	bl	"_objc_msgSend$writeLicenseInfo:with:from:"
+0000000100074310	mov	x21, x0
+0000000100074314	mov	x0, x24
+0000000100074318	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007431c	ldr	x0, [x20, #0x38]
+0000000100074320	ldr	x8, [x0, #0x10]
+0000000100074324	cbz	w21, 0x100074338
+0000000100074328	adrp	x2, 106 ; 0x1000de000
+000000010007432c	add	x2, x2, #0xab8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100074330	mov	w1, #0x1
+0000000100074334	b	0x100074344
+0000000100074338	adrp	x2, 106 ; 0x1000de000
+000000010007433c	add	x2, x2, #0x9b8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100074340	mov	w1, #0x0
+0000000100074344	blr	x8
+0000000100074348	mov	x0, x19
+000000010007434c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100074350	mov	x0, x19
+0000000100074354	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100074358	ldp	x29, x30, [sp, #0x80]
+000000010007435c	ldp	x20, x19, [sp, #0x70]
+0000000100074360	ldp	x22, x21, [sp, #0x60]
+0000000100074364	ldp	x24, x23, [sp, #0x50]
+0000000100074368	add	sp, sp, #0x90
+000000010007436c	ret
+0000000100074370	adrp	x8, 88 ; 0x1000cc000
+0000000100074374	ldr	x8, [x8, #0xd0] ; literal pool symbol address: __NSConcreteStackBlock
+0000000100074378	str	x8, [sp, #0x10]
+000000010007437c	adrp	x8, 44 ; 0x1000a0000
+0000000100074380	ldr	d0, [x8, #0xc78]
+0000000100074384	adrp	x8, 0 ; 0x100074000
+0000000100074388	add	x8, x8, #0x400
+000000010007438c	str	d0, [sp, #0x18]
+0000000100074390	adrp	x9, 88 ; 0x1000cc000
+0000000100074394	add	x9, x9, #0xe08
+0000000100074398	stp	x8, x9, [sp, #0x20]
+000000010007439c	ldr	x21, [x20, #0x38]
+00000001000743a0	mov	x0, x21
+00000001000743a4	bl	0x1000885e4 ; symbol stub for: _objc_retain
+00000001000743a8	str	x21, [sp, #0x48]
+00000001000743ac	ldr	x0, [x20, #0x28]
+00000001000743b0	ldr	q0, [x20, #0x20]
+00000001000743b4	str	q0, [sp]
+00000001000743b8	bl	0x1000885e4 ; symbol stub for: _objc_retain
+00000001000743bc	ldr	q0, [sp]
+00000001000743c0	str	q0, [sp, #0x30]
+00000001000743c4	ldr	x20, [x20, #0x30]
+00000001000743c8	mov	x0, x20
+00000001000743cc	bl	0x1000885e4 ; symbol stub for: _objc_retain
+00000001000743d0	str	x20, [sp, #0x40]
+00000001000743d4	adrp	x0, 88 ; 0x1000cc000
+00000001000743d8	ldr	x0, [x0, #0xf0] ; literal pool symbol address: __dispatch_main_q
+00000001000743dc	add	x1, sp, #0x10
+00000001000743e0	bl	0x100088320 ; symbol stub for: _dispatch_async
+00000001000743e4	ldr	x0, [sp, #0x40]
+00000001000743e8	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000743ec	ldr	x0, [sp, #0x38]
+00000001000743f0	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000743f4	ldr	x0, [sp, #0x48]
+00000001000743f8	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000743fc	b	0x100074348
+___47-[LicenseManager activate:with:force:callback:]_block_invoke_2:
+0000000100074400	stp	x22, x21, [sp, #-0x30]!
+0000000100074404	stp	x20, x19, [sp, #0x10]
+0000000100074408	stp	x29, x30, [sp, #0x20]
+000000010007440c	add	x29, sp, #0x20
+0000000100074410	mov	x20, x0
+0000000100074414	adrp	x8, 128 ; 0x1000f4000
+0000000100074418	ldr	x0, [x8, #0x1e0] ; Objc class ref: _OBJC_CLASS_$_NSAlert
+000000010007441c	bl	0x1000884e8 ; symbol stub for: _objc_alloc_init
+0000000100074420	mov	x19, x0
+0000000100074424	adrp	x22, 128 ; 0x1000f4000
+0000000100074428	ldr	x0, [x22, #0x1d0] ; Objc class ref: I18nUtils
+000000010007442c	adrp	x2, 106 ; 0x1000de000
+0000000100074430	add	x2, x2, #0xa38 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100074434	bl	"_objc_msgSend$getLocalizedWelcomeItem:"
+0000000100074438	mov	x29, x29
+000000010007443c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100074440	mov	x21, x0
+0000000100074444	mov	x0, x19
+0000000100074448	mov	x2, x21
+000000010007444c	bl	"_objc_msgSend$setMessageText:"
+0000000100074450	mov	x0, x21
+0000000100074454	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100074458	ldr	x0, [x22, #0x1d0]
+000000010007445c	adrp	x2, 93 ; 0x1000d1000
+0000000100074460	add	x2, x2, #0x638 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100074464	bl	"_objc_msgSend$getLocalizedPanelItem:"
+0000000100074468	mov	x29, x29
+000000010007446c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100074470	mov	x21, x0
+0000000100074474	mov	x0, x19
+0000000100074478	mov	x2, x21
+000000010007447c	bl	"_objc_msgSend$addButtonWithTitle:"
+0000000100074480	mov	x29, x29
+0000000100074484	bl	0x100088674 ; symbol stub for: _objc_unsafeClaimAutoreleasedReturnValue
+0000000100074488	mov	x0, x21
+000000010007448c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100074490	ldr	x0, [x22, #0x1d0]
+0000000100074494	adrp	x2, 92 ; 0x1000d0000
+0000000100074498	add	x2, x2, #0x2f8 ; Objc cfstring ref: @"bad cfstring ref"
+000000010007449c	bl	"_objc_msgSend$getLocalizedPanelItem:"
+00000001000744a0	mov	x29, x29
+00000001000744a4	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000744a8	mov	x21, x0
+00000001000744ac	mov	x0, x19
+00000001000744b0	mov	x2, x21
+00000001000744b4	bl	"_objc_msgSend$addButtonWithTitle:"
+00000001000744b8	mov	x29, x29
+00000001000744bc	bl	0x100088674 ; symbol stub for: _objc_unsafeClaimAutoreleasedReturnValue
+00000001000744c0	mov	x0, x21
+00000001000744c4	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000744c8	ldr	x0, [x22, #0x1d0]
+00000001000744cc	adrp	x2, 106 ; 0x1000de000
+00000001000744d0	add	x2, x2, #0xa58 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000744d4	bl	"_objc_msgSend$getLocalizedWelcomeItem:"
+00000001000744d8	mov	x29, x29
+00000001000744dc	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000744e0	mov	x21, x0
+00000001000744e4	mov	x0, x19
+00000001000744e8	mov	x2, x21
+00000001000744ec	bl	"_objc_msgSend$addButtonWithTitle:"
+00000001000744f0	mov	x29, x29
+00000001000744f4	bl	0x100088674 ; symbol stub for: _objc_unsafeClaimAutoreleasedReturnValue
+00000001000744f8	mov	x0, x21
+00000001000744fc	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100074500	mov	x0, x19
+0000000100074504	bl	_objc_msgSend$runModal
+0000000100074508	cmp	x0, #0x3e8
+000000010007450c	b.eq	0x100074534
+0000000100074510	cmp	x0, #0x3e9
+0000000100074514	b.ne	0x100074598
+0000000100074518	ldr	x0, [x20, #0x38]
+000000010007451c	ldr	x8, [x0, #0x10]
+0000000100074520	adrp	x2, 93 ; 0x1000d1000
+0000000100074524	add	x2, x2, #0xd8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100074528	mov	w1, #0x0
+000000010007452c	blr	x8
+0000000100074530	b	0x1000745d8
+0000000100074534	adrp	x8, 128 ; 0x1000f4000
+0000000100074538	ldr	x0, [x8, #0x198] ; Objc class ref: Setting
+000000010007453c	bl	_objc_msgSend$sharedInstance
+0000000100074540	mov	x29, x29
+0000000100074544	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100074548	mov	x20, x0
+000000010007454c	adrp	x2, 90 ; 0x1000ce000
+0000000100074550	add	x2, x2, #0xdb8 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100074554	bl	"_objc_msgSend$getBool:"
+0000000100074558	mov	x21, x0
+000000010007455c	mov	x0, x20
+0000000100074560	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100074564	adrp	x8, 128 ; 0x1000f4000
+0000000100074568	ldr	x0, [x8, #0x330] ; Objc class ref: _OBJC_CLASS_$_NSWorkspace
+000000010007456c	bl	_objc_msgSend$sharedWorkspace
+0000000100074570	mov	x29, x29
+0000000100074574	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100074578	mov	x20, x0
+000000010007457c	adrp	x8, 128 ; 0x1000f4000
+0000000100074580	ldr	x0, [x8, #0x130] ; Objc class ref: _OBJC_CLASS_$_NSURL
+0000000100074584	bl	0x1000884dc ; symbol stub for: _objc_alloc
+0000000100074588	cbz	w21, 0x1000745ac
+000000010007458c	adrp	x2, 106 ; 0x1000de000
+0000000100074590	add	x2, x2, #0xa78 ; Objc cfstring ref: @"bad cfstring ref"
+0000000100074594	b	0x1000745b4
+0000000100074598	ldp	x0, x2, [x20, #0x20]
+000000010007459c	ldp	x3, x5, [x20, #0x30]
+00000001000745a0	mov	w4, #0x1
+00000001000745a4	bl	"_objc_msgSend$activate:with:force:callback:"
+00000001000745a8	b	0x1000745d8
+00000001000745ac	adrp	x2, 106 ; 0x1000de000
+00000001000745b0	add	x2, x2, #0xa98 ; Objc cfstring ref: @"bad cfstring ref"
+00000001000745b4	bl	"_objc_msgSend$initWithString:"
+00000001000745b8	mov	x21, x0
+00000001000745bc	mov	x0, x20
+00000001000745c0	mov	x2, x21
+00000001000745c4	bl	"_objc_msgSend$openURL:"
+00000001000745c8	mov	x0, x21
+00000001000745cc	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000745d0	mov	x0, x20
+00000001000745d4	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000745d8	mov	x0, x19
+00000001000745dc	ldp	x29, x30, [sp, #0x20]
+00000001000745e0	ldp	x20, x19, [sp, #0x10]
+00000001000745e4	ldp	x22, x21, [sp], #0x30
+00000001000745e8	b	0x1000885d8 ; symbol stub for: _objc_release
+
+-[LicenseManager showWelcome]:
+00000001000745ec	sub	sp, sp, #0x130
+00000001000745f0	stp	x28, x27, [sp, #0xd0]
+00000001000745f4	stp	x26, x25, [sp, #0xe0]
+00000001000745f8	stp	x24, x23, [sp, #0xf0]
+00000001000745fc	stp	x22, x21, [sp, #0x100]
+0000000100074600	stp	x20, x19, [sp, #0x110]
+0000000100074604	stp	x29, x30, [sp, #0x120]
+0000000100074608	add	x29, sp, #0x120
+000000010007460c	mov	x19, x0
+0000000100074610	adrp	x8, 88 ; 0x1000cc000
+0000000100074614	ldr	x8, [x8, #0xe0] ; literal pool symbol address: ___stack_chk_guard
+0000000100074618	ldr	x8, [x8]
+000000010007461c	stur	x8, [x29, #-0x58]
+0000000100074620	adrp	x8, 128 ; 0x1000f4000
+0000000100074624	ldr	x0, [x8, #0x240] ; Objc class ref: _OBJC_CLASS_$_NSDate
+0000000100074628	bl	0x1000885c0 ; symbol stub for: _objc_opt_new
+000000010007462c	ldr	x8, [x19, #0x28]
+0000000100074630	str	x0, [x19, #0x28]
+0000000100074634	mov	x0, x8
+0000000100074638	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007463c	movi.2d	v0, #0000000000000000
+0000000100074640	stp	q0, q0, [sp, #0x20]
+0000000100074644	stp	q0, q0, [sp]
+0000000100074648	adrp	x8, 88 ; 0x1000cc000
+000000010007464c	ldr	x8, [x8, #0x110] ; literal pool symbol address: _NSApp
+0000000100074650	ldr	x0, [x8]
+0000000100074654	bl	_objc_msgSend$windows
+0000000100074658	mov	x29, x29
+000000010007465c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100074660	mov	x19, x0
+0000000100074664	mov	x2, sp
+0000000100074668	add	x3, sp, #0x48
+000000010007466c	mov	w4, #0x10
+0000000100074670	bl	"_objc_msgSend$countByEnumeratingWithState:objects:count:"
+0000000100074674	adrp	x24, 128 ; 0x1000f4000
+0000000100074678	cbz	x0, 0x10007470c
+000000010007467c	mov	x20, x0
+0000000100074680	ldr	x8, [sp, #0x10]
+0000000100074684	ldr	x25, [x8]
+0000000100074688	mov	x26, #0x0
+000000010007468c	ldr	x8, [sp, #0x10]
+0000000100074690	ldr	x8, [x8]
+0000000100074694	cmp	x8, x25
+0000000100074698	b.eq	0x1000746a4
+000000010007469c	mov	x0, x19
+00000001000746a0	bl	0x10008853c ; symbol stub for: _objc_enumerationMutation
+00000001000746a4	ldr	x8, [sp, #0x8]
+00000001000746a8	ldr	x21, [x8, x26, lsl #3]
+00000001000746ac	mov	x0, x21
+00000001000746b0	bl	_objc_msgSend$windowController
+00000001000746b4	mov	x29, x29
+00000001000746b8	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000746bc	mov	x22, x0
+00000001000746c0	ldr	x0, [x24, #0x710]
+00000001000746c4	bl	0x1000885a8 ; symbol stub for: _objc_opt_class
+00000001000746c8	mov	x1, x0
+00000001000746cc	mov	x0, x22
+00000001000746d0	bl	0x1000885b4 ; symbol stub for: _objc_opt_isKindOfClass
+00000001000746d4	mov	x23, x0
+00000001000746d8	mov	x0, x22
+00000001000746dc	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000746e0	tbnz	w23, #0x0, 0x10007472c
+00000001000746e4	add	x26, x26, #0x1
+00000001000746e8	cmp	x20, x26
+00000001000746ec	b.ne	0x10007468c
+00000001000746f0	mov	x2, sp
+00000001000746f4	add	x3, sp, #0x48
+00000001000746f8	mov	x0, x19
+00000001000746fc	mov	w4, #0x10
+0000000100074700	bl	"_objc_msgSend$countByEnumeratingWithState:objects:count:"
+0000000100074704	mov	x20, x0
+0000000100074708	cbnz	x0, 0x100074688
+000000010007470c	mov	x0, x19
+0000000100074710	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100074714	ldr	x0, [x24, #0x710]
+0000000100074718	bl	0x1000884e8 ; symbol stub for: _objc_alloc_init
+000000010007471c	mov	x19, x0
+0000000100074720	mov	x2, #0x0
+0000000100074724	bl	"_objc_msgSend$showWindow:"
+0000000100074728	b	0x100074738
+000000010007472c	mov	x0, x21
+0000000100074730	mov	x2, #0x0
+0000000100074734	bl	"_objc_msgSend$makeKeyAndOrderFront:"
+0000000100074738	mov	x0, x19
+000000010007473c	bl	0x1000885d8 ; symbol stub for: _objc_release
+0000000100074740	ldur	x8, [x29, #-0x58]
+0000000100074744	adrp	x9, 88 ; 0x1000cc000
+0000000100074748	ldr	x9, [x9, #0xe0] ; literal pool symbol address: ___stack_chk_guard
+000000010007474c	ldr	x9, [x9]
+0000000100074750	cmp	x9, x8
+0000000100074754	b.ne	0x100074778
+0000000100074758	ldp	x29, x30, [sp, #0x120]
+000000010007475c	ldp	x20, x19, [sp, #0x110]
+0000000100074760	ldp	x22, x21, [sp, #0x100]
+0000000100074764	ldp	x24, x23, [sp, #0xf0]
+0000000100074768	ldp	x26, x25, [sp, #0xe0]
+000000010007476c	ldp	x28, x27, [sp, #0xd0]
+0000000100074770	add	sp, sp, #0x130
+0000000100074774	ret
+0000000100074778	bl	0x10008826c ; symbol stub for: ___stack_chk_fail
+
+-[LicenseManager showLicenseIfNeeded]:
+000000010007477c	stp	x20, x19, [sp, #-0x20]!
+0000000100074780	stp	x29, x30, [sp, #0x10]
+0000000100074784	add	x29, sp, #0x10
+0000000100074788	mov	x19, x0
+000000010007478c	bl	_objc_msgSend$hasLicense
+0000000100074790	tbnz	w0, #0x0, 0x1000747a0
+0000000100074794	mov	x0, x19
+0000000100074798	bl	_objc_msgSend$shouldPreventLicensePanelShow
+000000010007479c	tbz	w0, #0x0, 0x1000747ac
+00000001000747a0	ldp	x29, x30, [sp, #0x10]
+00000001000747a4	ldp	x20, x19, [sp], #0x20
+00000001000747a8	ret
+00000001000747ac	mov	x0, x19
+00000001000747b0	mov	w2, #0x0
+00000001000747b4	ldp	x29, x30, [sp, #0x10]
+00000001000747b8	ldp	x20, x19, [sp], #0x20
+00000001000747bc	b	"_objc_msgSend$showLicense:"
+
+-[LicenseManager showLicense:]:
+00000001000747c0	sub	sp, sp, #0x130
+00000001000747c4	stp	x28, x27, [sp, #0xd0]
+00000001000747c8	stp	x26, x25, [sp, #0xe0]
+00000001000747cc	stp	x24, x23, [sp, #0xf0]
+00000001000747d0	stp	x22, x21, [sp, #0x100]
+00000001000747d4	stp	x20, x19, [sp, #0x110]
+00000001000747d8	stp	x29, x30, [sp, #0x120]
+00000001000747dc	add	x29, sp, #0x120
+00000001000747e0	mov	x19, x2
+00000001000747e4	mov	x20, x0
+00000001000747e8	adrp	x8, 88 ; 0x1000cc000
+00000001000747ec	ldr	x8, [x8, #0xe0] ; literal pool symbol address: ___stack_chk_guard
+00000001000747f0	ldr	x8, [x8]
+00000001000747f4	stur	x8, [x29, #-0x58]
+00000001000747f8	bl	_objc_msgSend$hasLicense
+00000001000747fc	tbnz	w0, #0x0, 0x10007481c
+0000000100074800	adrp	x8, 128 ; 0x1000f4000
+0000000100074804	ldr	x0, [x8, #0x240] ; Objc class ref: _OBJC_CLASS_$_NSDate
+0000000100074808	bl	0x1000885c0 ; symbol stub for: _objc_opt_new
+000000010007480c	ldr	x8, [x20, #0x28]
+0000000100074810	str	x0, [x20, #0x28]
+0000000100074814	mov	x0, x8
+0000000100074818	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007481c	movi.2d	v0, #0000000000000000
+0000000100074820	stp	q0, q0, [sp, #0x20]
+0000000100074824	stp	q0, q0, [sp]
+0000000100074828	adrp	x8, 88 ; 0x1000cc000
+000000010007482c	ldr	x8, [x8, #0x110] ; literal pool symbol address: _NSApp
+0000000100074830	ldr	x0, [x8]
+0000000100074834	bl	_objc_msgSend$windows
+0000000100074838	mov	x29, x29
+000000010007483c	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100074840	mov	x20, x0
+0000000100074844	mov	x2, sp
+0000000100074848	add	x3, sp, #0x48
+000000010007484c	mov	w4, #0x10
+0000000100074850	bl	"_objc_msgSend$countByEnumeratingWithState:objects:count:"
+0000000100074854	adrp	x25, 128 ; 0x1000f4000
+0000000100074858	cbz	x0, 0x1000748ec
+000000010007485c	mov	x21, x0
+0000000100074860	ldr	x8, [sp, #0x10]
+0000000100074864	ldr	x26, [x8]
+0000000100074868	mov	x27, #0x0
+000000010007486c	ldr	x8, [sp, #0x10]
+0000000100074870	ldr	x8, [x8]
+0000000100074874	cmp	x8, x26
+0000000100074878	b.eq	0x100074884
+000000010007487c	mov	x0, x20
+0000000100074880	bl	0x10008853c ; symbol stub for: _objc_enumerationMutation
+0000000100074884	ldr	x8, [sp, #0x8]
+0000000100074888	ldr	x22, [x8, x27, lsl #3]
+000000010007488c	mov	x0, x22
+0000000100074890	bl	_objc_msgSend$windowController
+0000000100074894	mov	x29, x29
+0000000100074898	bl	0x1000885fc ; symbol stub for: _objc_retainAutoreleasedReturnValue
+000000010007489c	mov	x23, x0
+00000001000748a0	ldr	x0, [x25, #0x740]
+00000001000748a4	bl	0x1000885a8 ; symbol stub for: _objc_opt_class
+00000001000748a8	mov	x1, x0
+00000001000748ac	mov	x0, x23
+00000001000748b0	bl	0x1000885b4 ; symbol stub for: _objc_opt_isKindOfClass
+00000001000748b4	mov	x24, x0
+00000001000748b8	mov	x0, x23
+00000001000748bc	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000748c0	tbnz	w24, #0x0, 0x100074918
+00000001000748c4	add	x27, x27, #0x1
+00000001000748c8	cmp	x21, x27
+00000001000748cc	b.ne	0x10007486c
+00000001000748d0	mov	x2, sp
+00000001000748d4	add	x3, sp, #0x48
+00000001000748d8	mov	x0, x20
+00000001000748dc	mov	w4, #0x10
+00000001000748e0	bl	"_objc_msgSend$countByEnumeratingWithState:objects:count:"
+00000001000748e4	mov	x21, x0
+00000001000748e8	cbnz	x0, 0x100074868
+00000001000748ec	mov	x0, x20
+00000001000748f0	bl	0x1000885d8 ; symbol stub for: _objc_release
+00000001000748f4	ldr	x0, [x25, #0x740]
+00000001000748f8	bl	0x1000884e8 ; symbol stub for: _objc_alloc_init
+00000001000748fc	mov	x20, x0
+0000000100074900	mov	x2, x19
+0000000100074904	bl	"_objc_msgSend$setShowDetail:"
+0000000100074908	mov	x0, x20
+000000010007490c	mov	x2, #0x0
+0000000100074910	bl	"_objc_msgSend$showWindow:"
+0000000100074914	b	0x100074924
+0000000100074918	mov	x0, x22
+000000010007491c	mov	x2, #0x0
+0000000100074920	bl	"_objc_msgSend$makeKeyAndOrderFront:"
+0000000100074924	mov	x0, x20
+0000000100074928	bl	0x1000885d8 ; symbol stub for: _objc_release
+000000010007492c	ldur	x8, [x29, #-0x58]
+0000000100074930	adrp	x9, 88 ; 0x1000cc000
+0000000100074934	ldr	x9, [x9, #0xe0] ; literal pool symbol address: ___stack_chk_guard
+0000000100074938	ldr	x9, [x9]
+000000010007493c	cmp	x9, x8
+0000000100074940	b.ne	0x100074964
+0000000100074944	ldp	x29, x30, [sp, #0x120]
+0000000100074948	ldp	x20, x19, [sp, #0x110]
+000000010007494c	ldp	x22, x21, [sp, #0x100]
+0000000100074950	ldp	x24, x23, [sp, #0xf0]
+0000000100074954	ldp	x26, x25, [sp, #0xe0]
+0000000100074958	ldp	x28, x27, [sp, #0xd0]
+000000010007495c	add	sp, sp, #0x130
+0000000100074960	ret
+0000000100074964	bl	0x10008826c ; symbol stub for: ___stack_chk_fail
+
+-[LicenseManager .cxx_destruct]:
+0000000100074968	stp	x20, x19, [sp, #-0x20]!
+000000010007496c	stp	x29, x30, [sp, #0x10]
+0000000100074970	add	x29, sp, #0x10
+0000000100074974	mov	x19, x0
+0000000100074978	add	x0, x0, #0x28
+000000010007497c	mov	x1, #0x0
+0000000100074980	bl	0x100088638 ; symbol stub for: _objc_storeStrong
+0000000100074984	add	x0, x19, #0x20
+0000000100074988	mov	x1, #0x0
+000000010007498c	bl	0x100088638 ; symbol stub for: _objc_storeStrong
+0000000100074990	add	x0, x19, #0x18
+0000000100074994	mov	x1, #0x0
+0000000100074998	bl	0x100088638 ; symbol stub for: _objc_storeStrong
+000000010007499c	add	x0, x19, #0x10
+00000001000749a0	mov	x1, #0x0
+00000001000749a4	bl	0x100088638 ; symbol stub for: _objc_storeStrong
+00000001000749a8	add	x0, x19, #0x8
+00000001000749ac	mov	x1, #0x0
+00000001000749b0	ldp	x29, x30, [sp, #0x10]
+00000001000749b4	ldp	x20, x19, [sp], #0x20
+00000001000749b8	b	0x100088638 ; symbol stub for: _objc_storeStrong

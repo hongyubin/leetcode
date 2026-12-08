@@ -8,6 +8,10 @@ package com.hyb.algorithm.search;
  **/
 public class Search {
 
+
+
+	
+
 	public static void main(String[] args) {
 		int[] arr = new int[]{1,2,3,4,5,6,7,9,9,9,10};
 //		int bsearch = bsearch(arr, 9);
